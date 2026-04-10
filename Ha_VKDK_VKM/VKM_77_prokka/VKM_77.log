@@ -1,0 +1,108 @@
+[22:00:09] This is prokka 1.14.6
+[22:00:09] Written by Torsten Seemann <torsten.seemann@gmail.com>
+[22:00:09] Homepage is https://github.com/tseemann/prokka
+[22:00:09] Local time is Sun Jan 18 22:00:09 2026
+[22:00:09] You are datnguyen
+[22:00:09] Operating system is linux
+[22:00:09] You have BioPerl 1.7.8
+[22:00:09] System has 80 cores.
+[22:00:09] Will use maximum of 40 cores.
+[22:00:09] Annotating as >>> Viruses <<<
+[22:00:09] Generating locus_tag from 'VKM_77.fas' contents.
+[22:00:09] Setting --locustag MHDFHDLB from MD5 61df1d5bef037a9a0f87bb769f2dc672
+[22:00:09] Creating new output folder: VKM_77_prokka
+[22:00:09] Running: mkdir -p VKM_77_prokka
+[22:00:09] Using filename prefix: VKM_77.XXX
+[22:00:09] Setting HMMER_NCPU=1
+[22:00:09] Writing log to: VKM_77_prokka/VKM_77.log
+[22:00:09] Command: /home/datnguyen/anaconda3/envs/prokka/bin/prokka --outdir VKM_77_prokka --prefix VKM_77 --kingdom Viruses --cpus 40 VKM_77.fas
+[22:00:09] Appending to PATH: /home/datnguyen/anaconda3/envs/prokka/bin
+[22:00:09] Looking for 'aragorn' - found /home/datnguyen/anaconda3/envs/prokka/bin/aragorn
+[22:00:09] Determined aragorn version is 001002 from 'ARAGORN v1.2.41 Dean Laslett'
+[22:00:09] Looking for 'barrnap' - found /home/datnguyen/anaconda3/envs/prokka/bin/barrnap
+[22:00:09] Determined barrnap version is 000009 from 'barrnap 0.9'
+[22:00:09] Looking for 'blastp' - found /home/datnguyen/anaconda3/envs/prokka/bin/blastp
+[22:00:09] Determined blastp version is 002015 from 'blastp: 2.15.0+'
+[22:00:09] Looking for 'cmpress' - found /home/datnguyen/anaconda3/envs/prokka/bin/cmpress
+[22:00:09] Determined cmpress version is 001001 from '# INFERNAL 1.1.5 (Sep 2023)'
+[22:00:09] Looking for 'cmscan' - found /home/datnguyen/anaconda3/envs/prokka/bin/cmscan
+[22:00:09] Determined cmscan version is 001001 from '# INFERNAL 1.1.5 (Sep 2023)'
+[22:00:09] Looking for 'egrep' - found /usr/bin/egrep
+[22:00:09] Looking for 'find' - found /usr/bin/find
+[22:00:09] Looking for 'grep' - found /usr/bin/grep
+[22:00:09] Looking for 'hmmpress' - found /home/datnguyen/anaconda3/envs/prokka/bin/hmmpress
+[22:00:09] Determined hmmpress version is 003004 from '# HMMER 3.4 (Aug 2023); http://hmmer.org/'
+[22:00:09] Looking for 'hmmscan' - found /home/datnguyen/anaconda3/envs/prokka/bin/hmmscan
+[22:00:09] Determined hmmscan version is 003004 from '# HMMER 3.4 (Aug 2023); http://hmmer.org/'
+[22:00:09] Looking for 'java' - found /home/datnguyen/anaconda3/envs/prokka/bin/java
+[22:00:09] Looking for 'makeblastdb' - found /home/datnguyen/anaconda3/envs/prokka/bin/makeblastdb
+[22:00:10] Determined makeblastdb version is 002015 from 'makeblastdb: 2.15.0+'
+[22:00:10] Looking for 'minced' - found /home/datnguyen/anaconda3/envs/prokka/bin/minced
+[22:00:10] Determined minced version is 004002 from 'minced 0.4.2'
+[22:00:10] Looking for 'parallel' - found /home/datnguyen/anaconda3/envs/prokka/bin/parallel
+[22:00:10] Determined parallel version is 20240322 from 'GNU parallel 20240322'
+[22:00:10] Looking for 'prodigal' - found /home/datnguyen/anaconda3/envs/prokka/bin/prodigal
+[22:00:10] Determined prodigal version is 002006 from 'Prodigal V2.6.3: February, 2016'
+[22:00:10] Looking for 'prokka-genbank_to_fasta_db' - found /home/datnguyen/anaconda3/envs/prokka/bin/prokka-genbank_to_fasta_db
+[22:00:10] Looking for 'sed' - found /usr/bin/sed
+[22:00:10] Looking for 'tbl2asn' - found /home/datnguyen/anaconda3/envs/prokka/bin/tbl2asn
+[22:00:10] Determined tbl2asn version is 025008 from 'tbl2asn 25.8   arguments:'
+[22:00:10] Using genetic code table 1.
+[22:00:10] Loading and checking input file: VKM_77.fas
+[22:00:10] Wrote 1 contigs totalling 3029 bp.
+[22:00:10] Predicting tRNAs and tmRNAs
+[22:00:10] Running: aragorn -l -gc1  -w VKM_77_prokka\/VKM_77\.fna
+[22:00:10] Found 0 tRNAs
+[22:00:10] Disabling rRNA search: --kingdom=Viruses or --norrna=0
+[22:00:10] Skipping ncRNA search, enable with --rfam if desired.
+[22:00:10] Total of 0 tRNA + rRNA features
+[22:00:10] Searching for CRISPR repeats
+[22:00:10] Found 0 CRISPRs
+[22:00:10] Predicting coding sequences
+[22:00:10] Contigs total 3029 bp, so using meta mode
+[22:00:10] Running: prodigal -i VKM_77_prokka\/VKM_77\.fna -c -m -g 1 -p meta -f sco -q
+[22:00:10] Found 2 CDS
+[22:00:10] Connecting features back to sequences
+[22:00:10] Not using genus-specific database. Try --usegenus to enable it.
+[22:00:10] Annotating CDS, please be patient.
+[22:00:10] Will use 40 CPUs for similarity searching.
+[22:00:10] There are still 2 unannotated CDS left (started with 2)
+[22:00:10] Will use blast to search against /home/datnguyen/anaconda3/envs/prokka/db/kingdom/Viruses/sprot with 40 CPUs
+[22:00:10] Running: cat VKM_77_prokka\/VKM_77\.sprot\.tmp\.1565412\.faa | parallel --gnu --plain -j 40 --block 8 --recstart '>' --pipe blastp -query - -db /home/datnguyen/anaconda3/envs/prokka/db/kingdom/Viruses/sprot -evalue 1e-09 -qcov_hsp_perc 80 -num_threads 1 -num_descriptions 1 -num_alignments 1 -seg no > VKM_77_prokka\/VKM_77\.sprot\.tmp\.1565412\.blast 2> /dev/null
+[22:00:11] Deleting unwanted file: VKM_77_prokka/VKM_77.sprot.tmp.1565412.faa
+[22:00:11] Deleting unwanted file: VKM_77_prokka/VKM_77.sprot.tmp.1565412.blast
+[22:00:11] Found 2 unique /gene codes.
+[22:00:11] Fixed 0 colliding /gene names.
+[22:00:11] Adding /locus_tag identifiers
+[22:00:11] Assigned 2 locus_tags to CDS and RNA features.
+[22:00:11] Writing outputs to VKM_77_prokka/
+[22:00:11] Generating annotation statistics file
+[22:00:11] Generating Genbank and Sequin files
+[22:00:11] Running: tbl2asn -V b -a r10k -l paired-ends -M n -N 1 -y 'Annotated using prokka 1.14.6 from https://github.com/tseemann/prokka' -Z VKM_77_prokka\/VKM_77\.err -i VKM_77_prokka\/VKM_77\.fsa 2> /dev/null
+[22:00:11] Deleting unwanted file: VKM_77_prokka/errorsummary.val
+[22:00:11] Deleting unwanted file: VKM_77_prokka/VKM_77.dr
+[22:00:11] Deleting unwanted file: VKM_77_prokka/VKM_77.fixedproducts
+[22:00:11] Deleting unwanted file: VKM_77_prokka/VKM_77.ecn
+[22:00:11] Deleting unwanted file: VKM_77_prokka/VKM_77.val
+[22:00:11] Repairing broken .GBK output that tbl2asn produces...
+[22:00:11] Running: sed 's/COORDINATES: profile/COORDINATES:profile/' < VKM_77_prokka\/VKM_77\.gbf > VKM_77_prokka\/VKM_77\.gbk
+[22:00:11] Deleting unwanted file: VKM_77_prokka/VKM_77.gbf
+[22:00:11] Output files:
+[22:00:11] VKM_77_prokka/VKM_77.fna
+[22:00:11] VKM_77_prokka/VKM_77.tsv
+[22:00:11] VKM_77_prokka/VKM_77.gff
+[22:00:11] VKM_77_prokka/VKM_77.sqn
+[22:00:11] VKM_77_prokka/VKM_77.log
+[22:00:11] VKM_77_prokka/VKM_77.txt
+[22:00:11] VKM_77_prokka/VKM_77.faa
+[22:00:11] VKM_77_prokka/VKM_77.err
+[22:00:11] VKM_77_prokka/VKM_77.gbk
+[22:00:11] VKM_77_prokka/VKM_77.tbl
+[22:00:11] VKM_77_prokka/VKM_77.fsa
+[22:00:11] VKM_77_prokka/VKM_77.ffn
+[22:00:11] Annotation finished successfully.
+[22:00:11] Walltime used: 0.03 minutes
+[22:00:11] If you use this result please cite the Prokka paper:
+[22:00:11] Seemann T (2014) Prokka: rapid prokaryotic genome annotation. Bioinformatics. 30(14):2068-9.
+[22:00:11] Type 'prokka --citation' for more details.
+[22:00:11] Thank you, come again.

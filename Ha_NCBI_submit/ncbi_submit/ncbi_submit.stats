@@ -1,0 +1,9 @@
+Total messages:		2
+
+=================================================================
+2 ERROR-level messages exist
+
+SEQ_INST.BadProteinStart:	1
+SEQ_FEAT.StartCodon:	1
+
+=================================================================

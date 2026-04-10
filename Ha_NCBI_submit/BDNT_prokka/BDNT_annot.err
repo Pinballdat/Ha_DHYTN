@@ -1,0 +1,147 @@
+Discrepancy Report Results
+
+Summary
+DISC_PROTEIN_NAMES:All proteins have same name "hypothetical protein"
+DISC_SOURCE_QUALS_ASNDISC:strain (all present, all same)
+DISC_SOURCE_QUALS_ASNDISC:taxname (all present, all same)
+DISC_FEATURE_COUNT:gene: 19 present
+DISC_FEATURE_COUNT:CDS: 19 present
+DISC_COUNT_NUCLEOTIDES:9 nucleotide Bioseqs are present
+OVERLAPPING_GENES:4 genes overlap another gene on the same strand.
+DISC_QUALITY_SCORES:Quality scores are missing on all sequences.
+ONCALLER_COMMENT_PRESENT:9 comment descriptors were found (all same)
+MISSING_GENOMEASSEMBLY_COMMENTS:9 bioseqs are missing GenomeAssembly structured comments
+MOLTYPE_NOT_MRNA:9 molecule types are not set as mRNA.
+TECHNIQUE_NOT_TSA:9 technique are not set as TSA
+MISSING_STRUCTURED_COMMENT:9 sequences do not include structured comments.
+MISSING_PROJECT:28 sequences do not include project.
+DISC_INCONSISTENT_MOLINFO_TECH:Molinfo Technique Report (some missing, all same)
+
+
+Detailed Report
+
+DiscRep_ALL:DISC_PROTEIN_NAMES::All proteins have same name "hypothetical protein"
+
+DiscRep_ALL:DISC_SOURCE_QUALS_ASNDISC::strain (all present, all same)
+DiscRep_SUB:DISC_SOURCE_QUALS_ASNDISC::9 sources have 'strain' for strain
+DiscRep_ALL:DISC_SOURCE_QUALS_ASNDISC::taxname (all present, all same)
+DiscRep_SUB:DISC_SOURCE_QUALS_ASNDISC::9 sources have 'Genus species' for taxname
+DiscRep_ALL:DISC_FEATURE_COUNT::gene: 19 present
+DiscRep_ALL:DISC_FEATURE_COUNT::CDS: 19 present
+DiscRep_ALL:DISC_COUNT_NUCLEOTIDES::9 nucleotide Bioseqs are present
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_1 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_2 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_3 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_4 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_5 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_6 (length 3029)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_7 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_8 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_9 (length 3030)
+
+DiscRep_ALL:OVERLAPPING_GENES::4 genes overlap another gene on the same strand.
+BDNT_prokka/BDNT_annot:Gene	EOGNIMBH_00007	EOGNIMBH_4:87-1250	EOGNIMBH_00007
+BDNT_prokka/BDNT_annot:Gene	EOGNIMBH_00008	EOGNIMBH_4:1243-1488	EOGNIMBH_00008
+BDNT_prokka/BDNT_annot:Gene	EOGNIMBH_00012	EOGNIMBH_6:87-1250	EOGNIMBH_00012
+BDNT_prokka/BDNT_annot:Gene	EOGNIMBH_00013	EOGNIMBH_6:1243-2058	EOGNIMBH_00013
+
+DiscRep_ALL:DISC_QUALITY_SCORES::Quality scores are missing on all sequences.
+
+DiscRep_ALL:ONCALLER_COMMENT_PRESENT::9 comment descriptors were found (all same)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_1:Annotated using prokka 1.14.6 from https://github.com/tseemann/prokka
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_2:Annotated using prokka 1.14.6 from https://github.com/tseemann/prokka
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_3:Annotated using prokka 1.14.6 from https://github.com/tseemann/prokka
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_4:Annotated using prokka 1.14.6 from https://github.com/tseemann/prokka
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_5:Annotated using prokka 1.14.6 from https://github.com/tseemann/prokka
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_6:Annotated using prokka 1.14.6 from https://github.com/tseemann/prokka
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_7:Annotated using prokka 1.14.6 from https://github.com/tseemann/prokka
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_8:Annotated using prokka 1.14.6 from https://github.com/tseemann/prokka
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_9:Annotated using prokka 1.14.6 from https://github.com/tseemann/prokka
+
+DiscRep_ALL:MISSING_GENOMEASSEMBLY_COMMENTS::9 bioseqs are missing GenomeAssembly structured comments
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_1 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_2 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_3 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_4 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_5 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_6 (length 3029)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_7 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_8 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_9 (length 3030)
+
+DiscRep_ALL:MOLTYPE_NOT_MRNA::9 molecule types are not set as mRNA.
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_1 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_2 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_3 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_4 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_5 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_6 (length 3029)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_7 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_8 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_9 (length 3030)
+
+DiscRep_ALL:TECHNIQUE_NOT_TSA::9 technique are not set as TSA
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_1 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_2 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_3 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_4 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_5 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_6 (length 3029)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_7 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_8 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_9 (length 3030)
+
+DiscRep_ALL:MISSING_STRUCTURED_COMMENT::9 sequences do not include structured comments.
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_1 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_2 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_3 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_4 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_5 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_6 (length 3029)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_7 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_8 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_9 (length 3030)
+
+DiscRep_ALL:MISSING_PROJECT::28 sequences do not include project.
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_1 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_00001 (length 387)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_00002 (length 81)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_2 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_00003 (length 387)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_00004 (length 81)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_3 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_00005 (length 387)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_00006 (length 81)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_4 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_00007 (length 387)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_00008 (length 81)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_00009 (length 81)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_5 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_00010 (length 387)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_00011 (length 81)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_6 (length 3029)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_00012 (length 387)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_00013 (length 271)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_7 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_00014 (length 402)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_00015 (length 81)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_8 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_00016 (length 387)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_00017 (length 81)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_9 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_00018 (length 387)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_00019 (length 81)
+
+DiscRep_ALL:DISC_INCONSISTENT_MOLINFO_TECH::Molinfo Technique Report (some missing, all same)
+DiscRep_SUB:DISC_INCONSISTENT_MOLINFO_TECH::technique (all missing)
+DiscRep_SUB:DISC_INCONSISTENT_MOLINFO_TECH::9 Molinfos are missing field technique
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_1 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_2 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_3 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_4 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_5 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_6 (length 3029)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_7 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_8 (length 3030)
+BDNT_prokka/BDNT_annot:Prokka:EOGNIMBH_9 (length 3030)
+

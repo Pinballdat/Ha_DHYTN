@@ -1,0 +1,98 @@
+LOCUS       GLPOCKHJ_1              3030 bp    DNA     linear       28-NOV-2025
+DEFINITION  Genus species strain strain.
+ACCESSION   
+VERSION
+KEYWORDS    .
+SOURCE      Genus species
+  ORGANISM  Genus species
+            Unclassified.
+COMMENT     Annotated using prokka 1.14.6 from
+            https://github.com/tseemann/prokka.
+FEATURES             Location/Qualifiers
+     source          1..3030
+                     /organism="Genus species"
+                     /mol_type="genomic DNA"
+                     /strain="strain"
+     gene            42..1250
+                     /gene="NS1"
+                     /locus_tag="GLPOCKHJ_00001"
+     CDS             42..1250
+                     /gene="NS1"
+                     /locus_tag="GLPOCKHJ_00001"
+                     /EC_number="3.1.21.-"
+                     /inference="ab initio prediction:Prodigal:002006"
+                     /inference="similar to AA sequence:UniProtKB:Q9PZT1"
+                     /codon_start=1
+                     /product="Initiator protein NS1"
+                     /protein_id="Prokka:GLPOCKHJ_00001"
+                     /translation="-
+                     PTSTFLLHTDFEQVLCIKDNKIVKLLLCQNYDPLLVGQHVLKWIDKKCGKKNTLWFYG
+                     PPSTGKTNLAMAIAKSVPVYGMVNWNNENFPFNDVAGKSLVVWDEGIIKSTIVEAAKA
+                     ILGGQPTRVDQKMRGSVAVPGVPVVITSNGDITFVVSGNTTTTVHAKALKERMVKLNF
+                     TVRCSPDMGLLTEADVQQWLTWCNAQSWDHYENWAINYTFDFPGINADALHPDLQTTP
+                     IVTDTSISSSGGESSEELSESSFFNLITPGAWNTETPRSSTPIPGTSSGESSVGSPVS
+                     SEVVAASWEEAFYTPLADQFRELLVGVDYVWDGVRGLPVCCVQHINNSGGGLGLCPHC
+                     INVGAWYNGWKFREFTPDLVRCSCHVGASNPFSVLTCKKCAYLSGLQSFVDYE"
+     gene            1493..1738
+                     /locus_tag="GLPOCKHJ_00002"
+     CDS             1493..1738
+                     /locus_tag="GLPOCKHJ_00002"
+                     /inference="ab initio prediction:Prodigal:002006"
+                     /codon_start=1
+                     /product="hypothetical protein"
+                     /protein_id="Prokka:GLPOCKHJ_00002"
+                     /translation="MDSYLTTPMPYHPVTVMQNLEEKMQYYLVKTYTSLGKLAYNYPV
+                     LTMLGLAMSYKLGPRKVLLTVLQGFMTLGIANWLSWE"
+ORIGIN      
+        1 aaagtgcact aaaactagca atttataaag caactaattt agtgcctact agcacatttt
+       61 tattgcatac agactttgag caggttctgt gtattaaaga caataaaatt gttaaattgt
+      121 tactttgtca aaactatgac cccctattgg tggggcagca tgtgttaaag tggattgata
+      181 aaaaatgtgg caagaaaaat acactgtggt tttatgggcc gccaagtaca ggaaaaacaa
+      241 acttggcaat ggccattgct aaaagtgttc cagtatatgg catggttaac tggaataatg
+      301 aaaactttcc atttaatgat gtagcaggga aaagcttggt ggtctgggat gaaggtatta
+      361 ttaagtctac aattgtagaa gctgcaaaag ccattttagg cgggcaacct accagggtag
+      421 atcaaaaaat gcgtggaagt gtagctgtgc ctggagtacc tgtggttata accagcaatg
+      481 gtgacattac ttttgttgta agcgggaaca ctacaacaac tgtacatgct aaagccttaa
+      541 aagagcgcat ggtaaagtta aactttactg taagatgcag ccctgacatg gggttactaa
+      601 cagaggctga tgtacaacag tggcttacat ggtgtaatgc acaaagctgg gaccactatg
+      661 aaaactgggc aataaactac acttttgatt tccctggaat taatgcagat gccctccacc
+      721 cagacctcca aaccacccca attgtcacag acaccagtat cagcagcagt ggtggtgaaa
+      781 gctctgaaga actcagtgaa agcagctttt ttaacctcat caccccaggc gcctggaaca
+      841 ctgaaacccc gcgctctagt acgcccatcc ccgggaccag ttcaggagaa tcatctgtcg
+      901 gaagcccagt ttcctccgaa gttgtagctg catcgtggga agaagccttc tacacacctt
+      961 tggcagacca gtttcgtgaa ctgttagttg gggttgatta tgtgtgggac ggtgtaaggg
+     1021 gattacctgt gtgttgtgtg cagcatatta acaatagtgg gggaggcttg ggactttgtc
+     1081 cccattgcat taatgtaggg gcttggtata atggatggaa atttcgagaa tttaccccag
+     1141 atttggtgcg gtgtagctgc catgtgggag cttctaatcc cttttctgtg ctaacctgca
+     1201 aaaaatgtgc ttacctgtct ggattgcaaa gctttgtaga ttatgagtaa agaaagtggc
+     1261 aaatggtggg aaagtgatga caaatttgct aaagctgtgt atcggcagtt tgtggaattt
+     1321 tatgaaaagc ttactggaac agacttagag cttattcaaa tattaaaaga tcattacaat
+     1381 atttctttag ataatcccct agaaaaccca tcctctctgt ttgacttagt tactcgtatt
+     1441 aaaaataacc ttaaaaactc tccagactta tatagtcatc attttcaaag tcatggacag
+     1501 ttatctgacc acccccatgc cttatcatcc agtaacagtc atgcagaacc tagaggagaa
+     1561 aatgcagtat tatctagtga agacttacac aagcctgggc aagttagcgt acaactaccc
+     1621 ggtactaact atgttgggcc tggcaatgag ctacaagctg ggcccccgca aagtgctgtt
+     1681 gacagtgctg caaggattca tgactttagg tatagccaac tggctaagtt gggaataaat
+     1741 ccatatactc attggactgt agcagatgaa gagcttttaa aaaatataaa aaatgaaact
+     1801 gggtttcaag cacaagtagt aaaagactac tttactttaa aaggtgcagc tgcccctgtg
+     1861 gctcattttc aaggaagttt gccggaagtt cccgcttaca acgcctcaga aaaataccca
+     1921 agcatgactt cagttaattc tgcagaagcc agcactggtg caggaggggg gggcagtaat
+     1981 cctgttaaga gcatgtggat cgagggggcc acttttagtg ccaactctgt aacttgtaca
+     2041 ttttgtagac agtttttaat tccatatgaa ccagagcacc attataaagt gttttctccc
+     2101 gcagcaagta gctgccacaa tgccagtgga aaggaggcaa aggtttgcac cattagtccc
+     2161 ataatgggat actcaacccc atggagatat ttagatttta atgctttaaa tttgtttttt
+     2221 tcacctttag aatttcagca tttagttgaa aactatggaa gtatagctcc tgatgcttta
+     2281 actgtaacca tatcagaaat tgctgttaag gatgttacag acaaaactgg agggggagta
+     2341 caagttactg acagcactac cgggcgccta tgcgtgttag tagaccatga atacaagtac
+     2401 ccatatgtgt tagggcaagg tcaggacact ttagccccag aacttcctat ttgggtatac
+     2461 tttccccctc aatatgctta cttgacagta ggagatgtta acacacaagg aatttctgga
+     2521 gacagcaaaa aattagccag tgaagaatca gcattttatg ttttggaaca cagttctttt
+     2581 cagcttttag gtacaggagg tacagcaact atgtcctata agtttcctcc agtgccccca
+     2641 gaaaatttag agggctgcag tcaacacttt tatgaaatgt acaatccctt atacggatct
+     2701 cgcttagggg tccctgacac attaggaggt gacccaaaat ttagatcttt aacacatgaa
+     2761 gaccatgcaa ttcagcccca aaactttatg ccagggccac tagtaaactc agtgtctaca
+     2821 aaggagggag acagctctag tactggagct gcaaaagcct taacaggcct tagcacaggt
+     2881 acctctcaga acactagaat atccttacgc cctgggccag tgtctcagcc atatcaccac
+     2941 tgggacacag ataaatatgt cacaggaata aatgccattt ctcatgatca gaccacatat
+     3001 ggtgatgcgg aagataaaga gtatcagcaa
+//

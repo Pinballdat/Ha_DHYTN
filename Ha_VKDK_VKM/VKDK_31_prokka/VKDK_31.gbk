@@ -1,0 +1,90 @@
+LOCUS       VKDK                    3029 bp    DNA     linear       18-JAN-2026
+DEFINITION  Genus species strain strain.
+ACCESSION   
+VERSION
+KEYWORDS    .
+SOURCE      Genus species
+  ORGANISM  Genus species
+            Unclassified.
+COMMENT     Annotated using prokka 1.14.6 from
+            https://github.com/tseemann/prokka.
+FEATURES             Location/Qualifiers
+     source          1..3029
+                     /organism="Genus species"
+                     /mol_type="genomic DNA"
+                     /strain="strain"
+     CDS             86..1249
+                     /gene="NS1"
+                     /locus_tag="MHKFNNEI_00001"
+                     /EC_number="3.1.21.-"
+                     /inference="ab initio prediction:Prodigal:002006"
+                     /inference="similar to AA sequence:UniProtKB:Q9PZT1"
+                     /codon_start=1
+                     /product="Initiator protein NS1"
+                     /translation="MCIKDNKIVKLLLCQNYDPLLVGQHVLKWIDKKCGKKNTLWFYG
+                     PPSTGKTNLAMAIAKSVPVYGMVNWNNENFPFNDVAGKSLVVWDEGIIKSTIVEAAKA
+                     ILGGQPTRVDQKMRGSVAVPGVPVVITSNGDITFVVSGNTTTTVHAKALKERMVKLNF
+                     TVRCSPDMGLLTEADVQQWLTWCNAQSWDHYENWAINYTFDFPGINADALHPDLQTTP
+                     IVTDTSISSSGGESSEELSESSFFNLITPGAWNTETPRSSTPIPGTSSGESSVGSPVS
+                     SEVVAASWEEAFYTPLADQFRELLVGVDYVWDGVRGLPVCCVQHINNSGGGLGLCPHC
+                     INVGAWYNGWKFREFTPDLVRCSCHVGASNPFSVLTCKKCAYLSGLQSFVDYE"
+     CDS             1492..1737
+                     /locus_tag="MHKFNNEI_00002"
+                     /inference="ab initio prediction:Prodigal:002006"
+                     /codon_start=1
+                     /product="hypothetical protein"
+                     /translation="MDSYLTTPMPYHPVTVMQNLEEKMQYYLVKTYTSLGKLAYNYPV
+                     LTMLGLAMSYKLGPRKVLLTVLQGFMTLGIANWLSWE"
+ORIGIN      
+        1 aaagtgcact aaactagcaa tttataaagc aactaattta gtgcttacta gcacattttt
+       61 attgcataca gactttgagc aggttatgtg tattaaagac aataaaattg ttaaattgtt
+      121 actttgtcaa aactatgacc ccctattggt ggggcagcat gtgttaaagt ggattgataa
+      181 aaaatgtggc aagaaaaata cactgtggtt ttatgggccg ccaagtacag gaaaaacaaa
+      241 cttggcaatg gccattgcta aaagtgttcc agtatatggt atggttaact ggaataatga
+      301 aaactttcca tttaatgatg tagcagggaa aagcttggtg gtctgggatg aaggtattat
+      361 taagtctaca attgtagaag ctgcaaaagc cattttaggc gggcaaccta ccagggtaga
+      421 tcaaaaaatg cgtggaagtg tagctgtgcc tggagtacct gtggttataa ccagcaatgg
+      481 tgacattact tttgttgtaa gcgggaacac tacaacaact gtacatgcta aagccttaaa
+      541 agagcgcatg gtaaagttaa actttactgt aagatgcagc cctgacatgg ggttactaac
+      601 agaggctgat gtacaacagt ggcttacatg gtgtaatgca caaagctggg accactatga
+      661 aaactgggca ataaactaca cttttgattt ccctggaatt aatgcagatg ccctccaccc
+      721 agacctccaa accaccccaa ttgtcacaga caccagtatc agcagcagtg gtggtgaaag
+      781 ctctgaagaa ctcagtgaaa gcagcttttt taacctcatc accccaggcg cctggaacac
+      841 tgaaaccccg cgctctagta cgcccatccc cgggaccagt tcaggagaat catctgtcgg
+      901 aagcccagtt tcctccgaag ttgtagctgc atcgtgggaa gaagccttct acacaccttt
+      961 ggcagaccag tttcgtgaac tgttagttgg ggttgattat gtgtgggacg gtgtaagggg
+     1021 tttacctgtg tgttgtgtgc agcatattaa caatagtggg ggaggcttgg gactttgtcc
+     1081 ccattgcatt aatgtagggg cttggtataa tggatggaaa tttcgagaat ttaccccaga
+     1141 tttggtgcgg tgtagctgcc atgtgggagc ttctaatccc ttttctgtgc taacctgcaa
+     1201 aaaatgtgct tacctgtctg gattgcaaag ctttgtagat tatgagtaaa gaaagtggca
+     1261 aatggtggga aagtgatgat aaatttgcta aagctgtgta tcagcagttt gtggaatttt
+     1321 atgaaaagct tactggaaca gacttagagc ttattcaaat attaaaagat cattacaata
+     1381 tttctttaga taatccccta gaaaacccat cctctctgtt tgacttagtt gctcgtatta
+     1441 aaaataacct taaaaactct ccagacttat atagtcatca ttttcaaagt catggacagt
+     1501 tatctgacca cccccatgcc ttatcatcca gtaacagtca tgcagaacct agaggagaaa
+     1561 atgcagtatt atctagtgaa gacttacaca agcctgggca agttagcgta caactacccg
+     1621 gtactaacta tgttgggcct ggcaatgagc tacaagctgg gcccccgcaa agtgctgttg
+     1681 acagtgctgc aaggattcat gactttaggt atagccaact ggctaagttg ggaataaatc
+     1741 catatactca ttggactgta gcagatgaag agcttttaaa aaatataaaa aatgaaactg
+     1801 ggtttcaagc acaagtagta aaagactact ttactttaaa aggtgcagct gcccctgtgg
+     1861 cccattttca aggaagtttg ccggaagttc ccgcttacaa cgcctcagaa aaatacccaa
+     1921 gcatgacttc agttaattct gcagaagcca gcactggtgc aggagggggg ggcagtaatc
+     1981 ctgttaagag catgtggagt gagggggcca cttttagtgc caactctgta acttgtacat
+     2041 tttctagaca gtttttaatt ccatatgacc cagagcacca ttataaggtg ttttctcccg
+     2101 cagcaagtag ctgccacaat gccagtggaa aggaggcaaa ggtttgcacc attagtccca
+     2161 taatgggata ctcaacccca tggagatatt tagattttaa tgctttaaat ttgttttttt
+     2221 cacctttaga atttcagcat ttaattgaaa actatggaag tatagctcct gatgctttaa
+     2281 ctgtaaccat atcagaaatt gctgttaagg atgttacaga caaaactgga gggggagtac
+     2341 aagttactga cagcactacc gggcgcctat gcatgttagt agaccatgaa tacaagtacc
+     2401 catatgtgtt agggcaaggt caggacactt tagccccaga acttcctatt tgggtatact
+     2461 ttccccctca atatgcttac ttgacagtag gagatgttaa cacacaagga atttctggag
+     2521 acagcaaaaa attagcaagt gaagaatcag cattttatgt tttggaacac agttcttttc
+     2581 agcttttagg tacaggaggt acagcaacta tgtcctataa gtttcctcca gtgcccccag
+     2641 aaaatttaga gggctgcagt caacactttt atgaaatgta caatccctta tacggatctc
+     2701 gcttaggggt ccctgacaca ttaggaggtg acccaaaatt tagatcttta acacatgaag
+     2761 accatgcaat tcagccccaa aactttatgc cagggccact agtaaactca gtgtctacaa
+     2821 aggagggaga cagctctagt actggagctg caaaagcctt aacaggcctt agcacaggta
+     2881 cctctcagaa cactagaata tccttacgcc ctgggccagt gtctcagcca tatcaccact
+     2941 gggacacaga taaatatgtc acaggaataa atgccatttc tcatggtcag accacatatg
+     3001 gtaatgctga agataaagag tatcagcaa
+//

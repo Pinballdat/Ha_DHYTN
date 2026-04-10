@@ -1,0 +1,2 @@
+Error: valid [SEQ_INST.BadProteinStart] gap symbol at start of protein sequence (EOGNIMBH_00014 - hypothetical protein) BIOSEQ: gnl|Prokka|EOGNIMBH_00014: raw, aa len= 402
+Error: valid [SEQ_FEAT.StartCodon] Illegal start codon used. Wrong genetic code [1] or protein should be partial FEATURE: CDS: hypothetical protein <27>  [gnl|Prokka|EOGNIMBH_7:42-1250] [gnl|Prokka|EOGNIMBH_7: raw, dna len= 3030] -> [gnl|Prokka|EOGNIMBH_00014]

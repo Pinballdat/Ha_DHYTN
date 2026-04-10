@@ -1,0 +1,5 @@
+locus_tag	ftype	length_bp	gene	EC_number	COG	product
+EKOKJMBN_00001	gene	1164	NS1			
+EKOKJMBN_00001	CDS	1164	NS1	3.1.21.-		Initiator protein NS1
+EKOKJMBN_00002	gene	921	vp			
+EKOKJMBN_00002	CDS	921	vp	3.1.1.4		Minor capsid protein VP1

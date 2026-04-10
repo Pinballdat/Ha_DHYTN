@@ -1,0 +1,4 @@
+organism: Genus species strain 
+contigs: 1
+bases: 3025
+CDS: 2

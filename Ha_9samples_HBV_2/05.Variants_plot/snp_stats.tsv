@@ -1,0 +1,28 @@
+POS	Number of variants	Percentage of variants	Base tham chiếu	Base đột biến	Loại đột biến	Vị trí acid amin đột biến	Acid amin tham chiếu	Acid amin đột biến	24	26	39	50	53	71	130	170	175
+513	1	1/9	C	A	synonymous	171	Thr	Thr	0	0	1	0	0	0	0	0	0
+516	1	1/9	C	T	synonymous	172	Ser	Ser	0	0	0	0	0	0	0	1	0
+519	6	6/9	C	G	synonymous	173	Thr	Thr	0	0	0	1	1	1	1	1	1
+530	3	3/9	A	G	missense	177	Lys	Arg	1	1	1	0	0	0	0	0	0
+531	5	5/9	A	G	synonymous	177	Lys	Lys	0	0	0	1	1	1	1	0	1
+534	1	1/9	C	A	synonymous	178	Thr	Thr	0	0	0	0	0	0	0	1	0
+542	4	4/9	C	T	missense	181	Thr	Ile	0	0	0	0	1	1	1	0	1
+555	1	1/9	A	C	synonymous	185	Gly	Gly	0	0	0	0	0	0	0	1	0
+557	1	1/9	C	A	missense	186	Thr	Asn	0	0	0	0	0	0	0	1	0
+566	1	1/9	T	A	missense	189	Phe	Tyr	0	0	0	0	0	0	0	1	0
+573	-	-	A	T	synonymous	191	Ser	Ser	0	0	0	- (W)	1	1	1	0	1
+585	1	1/9	A	C	synonymous	195	Thr	Thr	0	0	0	0	0	0	0	1	0
+592	5	5/9	A	T	missense	198	Thr	Ser	0	0	0	1	1	1	1	0	1
+603	6	6/9	C	T	synonymous	201	Asn	Asn	0	0	0	1	1	1	1	1	1
+609	5	5/9	C	T	synonymous	203	Thr	Thr	0	0	0	1	1	1	1	0	1
+630	1	1/9	T	C	synonymous	210	Ser	Ser	0	0	1	0	0	0	0	0	0
+638	1	1/9	T	C	missense	213	Phe	Ser	1	0	0	0	0	0	0	0	0
+644	5	5/9	A	G	missense	215	Lys	Arg	0	0	0	1	1	1	1	0	1
+647	6	6/9	A	T	missense	216	Tyr	Phe	0	0	0	1	1	1	1	1	1
+668	1	1/9	T	C	missense	223	Val	Ala	0	0	0	0	0	0	0	1	0
+678	6	6/9	T	C	synonymous	226	Ser	Ser	0	0	0	1	1	1	1	1	1
+695	1	1/9	T	C	missense	232	Val	Ala	0	0	0	1	0	0	0	0	0
+735	5	5/9	C	T	synonymous	245	Val	Val	0	0	0	1	1	1	1	0	1
+764	7	7/9	T	A	missense	255	Phe	Tyr	1	1	0	1	1	1	1	1	0
+765	1	1/9	T	C	synonymous	255	Phe	Phe	0	0	1	0	0	0	0	0	0
+771	1	1/9	G	T	synonymous	257	Gly	Gly	1	0	0	0	0	0	0	0	0
+773	1	1/9	C	G	missense	258	Pro	Arg	0	0	0	1	0	0	0	0	0

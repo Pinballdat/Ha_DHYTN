@@ -1,0 +1,17 @@
+Module	Section	Sample Name	Source
+FastQC	all_sections	130_HBV-24F	/home/datnguyen/Downloads/Ha_HBV_010126/04.FASTQ_data_QC/130_HBV-24F_fastqc.zip
+FastQC	all_sections	24_HBV-24F	/home/datnguyen/Downloads/Ha_HBV_010126/04.FASTQ_data_QC/24_HBV-24F_fastqc.zip
+FastQC	all_sections	26_HBV-24F	/home/datnguyen/Downloads/Ha_HBV_010126/04.FASTQ_data_QC/26_HBV-24F_fastqc.zip
+FastQC	all_sections	35_HBV-24F	/home/datnguyen/Downloads/Ha_HBV_010126/04.FASTQ_data_QC/35_HBV-24F_fastqc.zip
+FastQC	all_sections	53_HBV-24F	/home/datnguyen/Downloads/Ha_HBV_010126/04.FASTQ_data_QC/53_HBV-24F_fastqc.zip
+FastQC	all_sections	163_HBV-24F	/home/datnguyen/Downloads/Ha_HBV_010126/04.FASTQ_data_QC/163_HBV-24F_fastqc.zip
+FastQC	all_sections	177_HBV-24F	/home/datnguyen/Downloads/Ha_HBV_010126/04.FASTQ_data_QC/177_HBV-24F_fastqc.zip
+FastQC	all_sections	50_HBV-24F	/home/datnguyen/Downloads/Ha_HBV_010126/04.FASTQ_data_QC/50_HBV-24F_fastqc.zip
+FastQC	all_sections	175_HBV-24F	/home/datnguyen/Downloads/Ha_HBV_010126/04.FASTQ_data_QC/175_HBV-24F_fastqc.zip
+FastQC	all_sections	39_HBV-24F	/home/datnguyen/Downloads/Ha_HBV_010126/04.FASTQ_data_QC/39_HBV-24F_fastqc.zip
+FastQC	all_sections	180_HBV-24F	/home/datnguyen/Downloads/Ha_HBV_010126/04.FASTQ_data_QC/180_HBV-24F_fastqc.zip
+FastQC	all_sections	128_HBV-24F	/home/datnguyen/Downloads/Ha_HBV_010126/04.FASTQ_data_QC/128_HBV-24F_fastqc.zip
+FastQC	all_sections	71_HBV-24F	/home/datnguyen/Downloads/Ha_HBV_010126/04.FASTQ_data_QC/71_HBV-24F_fastqc.zip
+FastQC	all_sections	156_HBV-24F	/home/datnguyen/Downloads/Ha_HBV_010126/04.FASTQ_data_QC/156_HBV-24F_fastqc.zip
+FastQC	all_sections	170_HBV-24F	/home/datnguyen/Downloads/Ha_HBV_010126/04.FASTQ_data_QC/170_HBV-24F_fastqc.zip
+FastQC	all_sections	122_HBV-24F	/home/datnguyen/Downloads/Ha_HBV_010126/04.FASTQ_data_QC/122_HBV-24F_fastqc.zip

@@ -1,0 +1,17 @@
+.	Basic Statistics	Per Base Sequence Quality	Per Sequence Quality Scores	Per Base Sequence Content	Per Sequence GC Content	Per Base N Content	Sequence Length Distribution	Sequence Duplication Levels	Overrepresented Sequences	Adapter Content
+122_HBV-24F	1	1	1	0.25	1	1	1	1	0.25	1
+128_HBV-24F	1	1	1	0.25	1	1	1	1	0.25	1
+130_HBV-24F	1	1	1	0.25	1	1	1	1	0.25	1
+156_HBV-24F	1	1	1	0.25	1	1	1	1	0.25	1
+163_HBV-24F	1	1	1	0.25	1	1	1	1	0.25	1
+170_HBV-24F	1	1	1	0.25	1	1	1	1	0.25	1
+175_HBV-24F	1	1	1	0.25	1	1	1	1	0.25	1
+177_HBV-24F	1	1	1	0.25	1	1	1	1	0.25	1
+180_HBV-24F	1	1	1	0.25	1	1	1	1	0.25	1
+24_HBV-24F	1	1	1	0.25	1	1	1	1	0.25	1
+26_HBV-24F	1	1	1	0.25	1	1	1	1	0.25	1
+35_HBV-24F	1	1	1	0.25	1	1	1	1	0.25	1
+39_HBV-24F	1	1	1	0.25	1	1	1	1	0.25	1
+50_HBV-24F	1	1	1	0.25	1	1	1	1	0.25	1
+53_HBV-24F	1	1	1	0.25	1	1	1	1	0.25	1
+71_HBV-24F	1	1	1	0.25	1	1	1	1	0.25	1

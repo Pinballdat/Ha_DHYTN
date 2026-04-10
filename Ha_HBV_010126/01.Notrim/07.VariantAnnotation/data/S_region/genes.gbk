@@ -1,0 +1,146 @@
+LOCUS       NC_003977                681 bp    DNA     linear   VRL 25-MAR-2021
+DEFINITION  Hepatitis B virus (strain ayw) genome.
+ACCESSION   NC_003977 REGION: 157..837
+VERSION     NC_003977.2:157-837
+DBLINK      BioProject: PRJNA485481
+KEYWORDS    RefSeq; antigen; core antigen; genome; signal peptide.
+SOURCE      Hepatitis B virus
+  ORGANISM  Hepatitis B virus
+            Viruses; Riboviria; Pararnavirae; Artverviricota; Revtraviricetes;
+            Blubervirales; Hepadnaviridae; Orthohepadnavirus; Orthohepadnavirus
+            hominoidei.
+REFERENCE   1  (bases 1 to 681)
+  AUTHORS   Abraham,T.M. and Loeb,D.D.
+  TITLE     The topology of hepatitis B virus pregenomic RNA promotes its
+            replication
+  JOURNAL   J. Virol. 81 (21), 11577-11584 (2007)
+   PUBMED   17699570
+REFERENCE   2  (bases 1 to 681)
+  AUTHORS   Chen,A., Kao,Y.F. and Brown,C.M.
+  TITLE     Translation of the first upstream ORF in the hepatitis B virus
+            pregenomic RNA modulates translation at the core and polymerase
+            initiation codons
+  JOURNAL   Nucleic Acids Res. 33 (4), 1169-1181 (2005)
+   PUBMED   15731337
+  REMARK    Publication Status: Online-Only
+REFERENCE   3  (bases 1 to 681)
+  AUTHORS   Galibert,F., Mandart,E., Fitoussi,F., Tiollais,P. and Charnay,P.
+  TITLE     Nucleotide sequence of the hepatitis B virus genome (subtype ayw)
+            cloned in E. coli
+  JOURNAL   Nature 281 (5733), 646-650 (1979)
+   PUBMED   399327
+REFERENCE   4  (bases 1 to 681)
+  CONSRTM   NCBI Genome Project
+  TITLE     Direct Submission
+  JOURNAL   Submitted (20-OCT-2015) National Center for Biotechnology
+            Information, NIH, Bethesda, MD 20894, USA
+COMMENT     VALIDATED REFSEQ: This record has undergone validation or
+            preliminary review. The reference sequence is identical to V01460.
+            
+            On Oct 23, 2015 this sequence version replaced NC_003977.1.
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..681
+                     /organism="Hepatitis B virus"
+                     /mol_type="genomic DNA"
+                     /strain="ayw"
+                     /db_xref="taxon:10407"
+     gene            <1..>681
+                     /gene="P"
+                     /locus_tag="HBVgp1"
+                     /db_xref="GeneID:944565"
+     CDS             <1..>681
+                     /gene="P"
+                     /locus_tag="HBVgp1"
+                     /note="reverse transcriptase; DNA polymerase; P protein;
+                     P; HP; protein P; polymerase with reverse; transcriptase
+                     and RNAses H activit"
+                     /codon_start=3
+                     /product="polymerase"
+                     /protein_id="YP_009173866.1"
+                     /db_xref="GeneID:944565"
+                     /translation="MPLSYQHFRRLLLLDDEAGPLEEELPRLADEGLNRRVAEDLNLG
+                     NLNVSIPWTHKVGNFTGLYSSTVPVFNPHWKTPSFPNIHLHQDIIKKCEQFVGPLTVN
+                     EKRRLQLIMPARFYPKVTKYLPLDKGIKPYYPEHLVNHYFQTRHYLHTLWKAGILYKR
+                     ETTHSASFCGSPYSWEQDLQHGAESFHQQSSGILSRPPVGSSLQSKHRKSRLGLQSQQ
+                     GHLARRQQGRSWSIRAGFHPTARRPFGVEPSGSGHTTNFASKSASCLHQSPVRKAAYP
+                     AVSTFEKHSSSGHAVEFHNLPPNSARSQSERPVFPCWWLQFRNSKPCSDYCLSLIVNL
+                     LEDWGPCAEHGEHHIRIPRTPSRVTGGVFLVDKNPHNTAESRLVVDFSQFSRGNYRVS
+                     WPKFAVPNLQSLTNLLSSNLSWLSLDVSAAFYHLPLHPAAMPHLLVGSSGLSRYVARL
+                     SSNSRILNNQHGTMPDLHDYCSRNLYVSLLLLYQTFGRKLHLYSHPIILGFRKIPMGV
+                     GLSPFLLAQFTSAICSVVRRAFPHCLAFSYMDDVVLGAKSVQHLESLFTAVTNFLLSL
+                     GIHLNPNKTKRWGYSLNFMGYVIGCYGSLPQEHIIQKIKECFRKLPINRPIDWKVCQR
+                     IVGLLGFAAPFTQCGYPALMPLYACIQSKQAFTFSPTYKAFLCKQYLNLYPVARQRPG
+                     LCQVFADATPTGWGLVMGHQRMRGTFSAPLPIHTAELLAACFARSRSGANIIGTDNSV
+                     VLSRKYTSFPWLLGCAANWILRGTSFVYVPSALNPADDPSRGRLGLSRPLLRLPFRPT
+                     TGRTSLYADSPSVPSHLPDRVHFASPLHVAWRPP"
+     gene            <1..>681
+                     /gene="S"
+                     /locus_tag="HBVgp2"
+                     /db_xref="GeneID:944569"
+     CDS             <1..>681
+                     /gene="S"
+                     /locus_tag="HBVgp2"
+                     /note="long surface protein; PreS1; L protein; LHBs; large
+                     S protein; pre-S1/pre-S2/S regions; L glycoprotein;
+                     L-HBsAG; LHBs"
+                     /codon_start=1
+                     /product="large envelope protein"
+                     /protein_id="YP_009173869.1"
+                     /db_xref="GeneID:944569"
+                     /translation="MGQNLSTSNPLGFFPDHQLDPAFRANTANPDWDFNPNKDTWPDA
+                     NKVGAGAFGLGFTPPHGGLLGWSPQAQGILQTLPANPPPASTNRQSGRQPTPLSPPLR
+                     NTHPQAMQWNSTTFHQTLQDPRVRGLYFPAGGSSSGTVNPVLTTASPLSSIFSRIGDP
+                     ALNMENITSGFLGPLLVLQAGFFLLTRILTIPQSLDSWWTSLNFLGGTTVCLGQNSQS
+                     PTSNHSPTSCPPTCPGYRWMCLRRFIIFLFILLLCLIFLLVLLDYQGMLPVCPLIPGS
+                     STTSTGPCRTCMTTAQGTSMYPSCCCTKPSDGNCTCIPIPSSWAFGKFLWEWASARFS
+                     WLSLLVPFVQWFVGLSPTVWLSVIWMMWYWGPSLYSILSPFLPLLPIFFCLWVYI"
+     CDS             <1..>681
+                     /gene="S"
+                     /locus_tag="HBVgp2"
+                     /note="middle surface protein; PreS2; M protein; MHBs;
+                     middle S protein; pre-S2/S"
+                     /codon_start=1
+                     /product="middle envelope protein"
+                     /protein_id="YP_009173870.1"
+                     /db_xref="GeneID:944569"
+                     /translation="MQWNSTTFHQTLQDPRVRGLYFPAGGSSSGTVNPVLTTASPLSS
+                     IFSRIGDPALNMENITSGFLGPLLVLQAGFFLLTRILTIPQSLDSWWTSLNFLGGTTV
+                     CLGQNSQSPTSNHSPTSCPPTCPGYRWMCLRRFIIFLFILLLCLIFLLVLLDYQGMLP
+                     VCPLIPGSSTTSTGPCRTCMTTAQGTSMYPSCCCTKPSDGNCTCIPIPSSWAFGKFLW
+                     EWASARFSWLSLLVPFVQWFVGLSPTVWLSVIWMMWYWGPSLYSILSPFLPLLPIFFC
+                     LWVYI"
+     CDS             1..681
+                     /gene="P"
+                     /locus_tag="HBVgp1"
+                     /note="small surface protein; S; HBs antigen; SHBs; S
+                     protein; S glycoprotein; S-HBsAg, SHB, small S protein; S
+                     gene product, putative"
+                     /codon_start=1
+                     /product="small envelope protein"
+                     /protein_id="YP_009173871.1"
+                     /db_xref="GeneID:944565"
+                     /translation="MENITSGFLGPLLVLQAGFFLLTRILTIPQSLDSWWTSLNFLGG
+                     TTVCLGQNSQSPTSNHSPTSCPPTCPGYRWMCLRRFIIFLFILLLCLIFLLVLLDYQG
+                     MLPVCPLIPGSSTTSTGPCRTCMTTAQGTSMYPSCCCTKPSDGNCTCIPIPSSWAFGK
+                     FLWEWASARFSWLSLLVPFVQWFVGLSPTVWLSVIWMMWYWGPSLYSILSPFLPLLPI
+                     FFCLWVYI"
+     mRNA            <1..>681
+                     /product="pgRNA"
+                     /note="pre-genomic RNA; encodes core and polymerase;
+                     template for reverse transcription"
+                     /citation=[1]
+ORIGIN      
+        1 atggagaaca tcacatcagg attcctagga ccccttctcg tgttacaggc ggggtttttc
+       61 ttgttgacaa gaatcctcac aataccgcag agtctagact cgtggtggac ttctctcaat
+      121 tttctagggg gaactaccgt gtgtcttggc caaaattcgc agtccccaac ctccaatcac
+      181 tcaccaacct cttgtcctcc aacttgtcct ggttatcgct ggatgtgtct gcggcgtttt
+      241 atcatcttcc tcttcatcct gctgctatgc ctcatcttct tgttggttct tctggactat
+      301 caaggtatgt tgcccgtttg tcctctaatt ccaggatcct caacaaccag cacgggacca
+      361 tgccggacct gcatgactac tgctcaagga acctctatgt atccctcctg ttgctgtacc
+      421 aaaccttcgg acggaaattg cacctgtatt cccatcccat catcctgggc tttcggaaaa
+      481 ttcctatggg agtgggcctc agcccgtttc tcctggctca gtttactagt gccatttgtt
+      541 cagtggttcg tagggctttc ccccactgtt tggctttcag ttatatggat gatgtggtat
+      601 tgggggccaa gtctgtacag catcttgagt ccctttttac cgctgttacc aattttcttt
+      661 tgtctttggg tatacattta a
+//

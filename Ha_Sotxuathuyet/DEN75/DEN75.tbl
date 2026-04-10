@@ -1,0 +1,23 @@
+>Feature gnl|Prokka|OFHOPKEN_1
+63	1250	gene
+			gene	NS1
+			locus_tag	OFHOPKEN_00001
+63	1250	CDS
+			EC_number	3.1.21.-
+			gene	NS1
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:Q9PZT1
+			locus_tag	OFHOPKEN_00001
+			product	Initiator protein NS1
+			protein_id	gnl|Prokka|OFHOPKEN_00001
+1243	2085	gene
+			gene	vp
+			locus_tag	OFHOPKEN_00002
+1243	2085	CDS
+			EC_number	3.1.1.4
+			gene	vp
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:Q9PZT0
+			locus_tag	OFHOPKEN_00002
+			product	Minor capsid protein VP1
+			protein_id	gnl|Prokka|OFHOPKEN_00002

@@ -1,0 +1,127 @@
+[16:46:03] This is prokka 1.14.6
+[16:46:03] Written by Torsten Seemann <torsten.seemann@gmail.com>
+[16:46:03] Homepage is https://github.com/tseemann/prokka
+[16:46:03] Local time is Sun Nov  2 16:46:03 2025
+[16:46:03] You are datnguyen
+[16:46:03] Operating system is linux
+[16:46:03] You have BioPerl 1.7.8
+[16:46:03] System has 80 cores.
+[16:46:03] Will use maximum of 40 cores.
+[16:46:03] Annotating as >>> Bacteria <<<
+[16:46:03] Generating locus_tag from 'BDNT_sequences.fasta' contents.
+[16:46:03] Setting --locustag EOGNIMBH from MD5 e80726b1f9f54de0bf65332957be518f
+[16:46:03] Enabling options to ensure Genbank/ENA/DDJB submission compliance.
+[16:46:03] Creating new output folder: BDNT_prokka
+[16:46:03] Running: mkdir -p BDNT_prokka
+[16:46:03] Using filename prefix: BDNT_annot.XXX
+[16:46:03] Setting HMMER_NCPU=1
+[16:46:03] Writing log to: BDNT_prokka/BDNT_annot.log
+[16:46:03] Command: /home/datnguyen/anaconda3/envs/prokka/bin/prokka --outdir ./ --prefix BDNT_annot --compliant --cpus 40 BDNT_sequences.fasta --outdir BDNT_prokka
+[16:46:03] Appending to PATH: /home/datnguyen/anaconda3/envs/prokka/bin
+[16:46:03] Looking for 'aragorn' - found /home/datnguyen/anaconda3/envs/prokka/bin/aragorn
+[16:46:03] Determined aragorn version is 001002 from 'ARAGORN v1.2.41 Dean Laslett'
+[16:46:04] Looking for 'barrnap' - found /home/datnguyen/anaconda3/envs/prokka/bin/barrnap
+[16:46:05] Determined barrnap version is 000009 from 'barrnap 0.9'
+[16:46:05] Looking for 'blastp' - found /home/datnguyen/anaconda3/envs/prokka/bin/blastp
+[16:46:07] Determined blastp version is 002015 from 'blastp: 2.15.0+'
+[16:46:07] Looking for 'cmpress' - found /home/datnguyen/anaconda3/envs/prokka/bin/cmpress
+[16:46:08] Determined cmpress version is 001001 from '# INFERNAL 1.1.5 (Sep 2023)'
+[16:46:08] Looking for 'cmscan' - found /home/datnguyen/anaconda3/envs/prokka/bin/cmscan
+[16:46:09] Determined cmscan version is 001001 from '# INFERNAL 1.1.5 (Sep 2023)'
+[16:46:09] Looking for 'egrep' - found /usr/bin/egrep
+[16:46:09] Looking for 'find' - found /usr/bin/find
+[16:46:09] Looking for 'grep' - found /usr/bin/grep
+[16:46:09] Looking for 'hmmpress' - found /home/datnguyen/anaconda3/envs/prokka/bin/hmmpress
+[16:46:09] Determined hmmpress version is 003004 from '# HMMER 3.4 (Aug 2023); http://hmmer.org/'
+[16:46:09] Looking for 'hmmscan' - found /home/datnguyen/anaconda3/envs/prokka/bin/hmmscan
+[16:46:10] Determined hmmscan version is 003004 from '# HMMER 3.4 (Aug 2023); http://hmmer.org/'
+[16:46:10] Looking for 'java' - found /home/datnguyen/anaconda3/envs/prokka/bin/java
+[16:46:10] Looking for 'makeblastdb' - found /home/datnguyen/anaconda3/envs/prokka/bin/makeblastdb
+[16:46:10] Determined makeblastdb version is 002015 from 'makeblastdb: 2.15.0+'
+[16:46:11] Looking for 'minced' - found /home/datnguyen/anaconda3/envs/prokka/bin/minced
+[16:46:13] Determined minced version is 004002 from 'minced 0.4.2'
+[16:46:13] Looking for 'parallel' - found /home/datnguyen/anaconda3/envs/prokka/bin/parallel
+[16:46:17] Determined parallel version is 20240322 from 'GNU parallel 20240322'
+[16:46:17] Looking for 'prodigal' - found /home/datnguyen/anaconda3/envs/prokka/bin/prodigal
+[16:46:17] Determined prodigal version is 002006 from 'Prodigal V2.6.3: February, 2016'
+[16:46:17] Looking for 'prokka-genbank_to_fasta_db' - found /home/datnguyen/anaconda3/envs/prokka/bin/prokka-genbank_to_fasta_db
+[16:46:17] Looking for 'sed' - found /usr/bin/sed
+[16:46:17] Looking for 'tbl2asn' - found /home/datnguyen/anaconda3/envs/prokka/bin/tbl2asn
+[16:46:18] Determined tbl2asn version is 025008 from 'tbl2asn 25.8   arguments:'
+[16:46:18] Using genetic code table 11.
+[16:46:18] Loading and checking input file: BDNT_sequences.fasta
+[16:46:18] Wrote 9 contigs totalling 27269 bp.
+[16:46:18] Predicting tRNAs and tmRNAs
+[16:46:18] Running: aragorn -l -gc11  -w BDNT_prokka\/BDNT_annot\.fna
+[16:46:18] Found 0 tRNAs
+[16:46:18] Predicting Ribosomal RNAs
+[16:46:18] Running Barrnap with 40 threads
+[16:46:20] Found 0 rRNAs
+[16:46:20] Skipping ncRNA search, enable with --rfam if desired.
+[16:46:20] Total of 0 tRNA + rRNA features
+[16:46:20] Searching for CRISPR repeats
+[16:46:21] Found 0 CRISPRs
+[16:46:21] Predicting coding sequences
+[16:46:21] Contigs total 27269 bp, so using meta mode
+[16:46:21] Running: prodigal -i BDNT_prokka\/BDNT_annot\.fna -c -m -g 11 -p meta -f sco -q
+[16:46:22] Found 19 CDS
+[16:46:22] Connecting features back to sequences
+[16:46:22] Not using genus-specific database. Try --usegenus to enable it.
+[16:46:22] Annotating CDS, please be patient.
+[16:46:22] Will use 40 CPUs for similarity searching.
+[16:46:22] There are still 19 unannotated CDS left (started with 19)
+[16:46:22] Will use blast to search against /home/datnguyen/anaconda3/envs/prokka/db/kingdom/Bacteria/IS with 40 CPUs
+[16:46:22] Running: cat BDNT_prokka\/BDNT_annot\.IS\.tmp\.2702799\.faa | parallel --gnu --plain -j 40 --block 57 --recstart '>' --pipe blastp -query - -db /home/datnguyen/anaconda3/envs/prokka/db/kingdom/Bacteria/IS -evalue 1e-30 -qcov_hsp_perc 90 -num_threads 1 -num_descriptions 1 -num_alignments 1 -seg no > BDNT_prokka\/BDNT_annot\.IS\.tmp\.2702799\.blast 2> /dev/null
+[16:46:27] Deleting unwanted file: BDNT_prokka/BDNT_annot.IS.tmp.2702799.faa
+[16:46:27] Deleting unwanted file: BDNT_prokka/BDNT_annot.IS.tmp.2702799.blast
+[16:46:28] There are still 19 unannotated CDS left (started with 19)
+[16:46:28] Will use blast to search against /home/datnguyen/anaconda3/envs/prokka/db/kingdom/Bacteria/AMR with 40 CPUs
+[16:46:28] Running: cat BDNT_prokka\/BDNT_annot\.AMR\.tmp\.2702799\.faa | parallel --gnu --plain -j 40 --block 57 --recstart '>' --pipe blastp -query - -db /home/datnguyen/anaconda3/envs/prokka/db/kingdom/Bacteria/AMR -evalue 1e-300 -qcov_hsp_perc 90 -num_threads 1 -num_descriptions 1 -num_alignments 1 -seg no > BDNT_prokka\/BDNT_annot\.AMR\.tmp\.2702799\.blast 2> /dev/null
+[16:46:28] Deleting unwanted file: BDNT_prokka/BDNT_annot.AMR.tmp.2702799.faa
+[16:46:28] Deleting unwanted file: BDNT_prokka/BDNT_annot.AMR.tmp.2702799.blast
+[16:46:28] There are still 19 unannotated CDS left (started with 19)
+[16:46:28] Will use blast to search against /home/datnguyen/anaconda3/envs/prokka/db/kingdom/Bacteria/sprot with 40 CPUs
+[16:46:28] Running: cat BDNT_prokka\/BDNT_annot\.sprot\.tmp\.2702799\.faa | parallel --gnu --plain -j 40 --block 57 --recstart '>' --pipe blastp -query - -db /home/datnguyen/anaconda3/envs/prokka/db/kingdom/Bacteria/sprot -evalue 1e-09 -qcov_hsp_perc 80 -num_threads 1 -num_descriptions 1 -num_alignments 1 -seg no > BDNT_prokka\/BDNT_annot\.sprot\.tmp\.2702799\.blast 2> /dev/null
+[16:46:29] Deleting unwanted file: BDNT_prokka/BDNT_annot.sprot.tmp.2702799.faa
+[16:46:29] Deleting unwanted file: BDNT_prokka/BDNT_annot.sprot.tmp.2702799.blast
+[16:46:29] There are still 19 unannotated CDS left (started with 19)
+[16:46:29] Will use hmmer3 to search against /home/datnguyen/anaconda3/envs/prokka/db/hmm/HAMAP.hmm with 40 CPUs
+[16:46:29] Running: cat BDNT_prokka\/BDNT_annot\.HAMAP\.hmm\.tmp\.2702799\.faa | parallel --gnu --plain -j 40 --block 57 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/datnguyen/anaconda3/envs/prokka/db/hmm/HAMAP.hmm /dev/stdin > BDNT_prokka\/BDNT_annot\.HAMAP\.hmm\.tmp\.2702799\.hmmer3 2> /dev/null
+[16:46:39] Deleting unwanted file: BDNT_prokka/BDNT_annot.HAMAP.hmm.tmp.2702799.faa
+[16:46:39] Deleting unwanted file: BDNT_prokka/BDNT_annot.HAMAP.hmm.tmp.2702799.hmmer3
+[16:46:39] Labelling remaining 19 proteins as 'hypothetical protein'
+[16:46:39] Found 0 unique /gene codes.
+[16:46:39] Fixed 0 colliding /gene names.
+[16:46:39] Adding /locus_tag identifiers
+[16:46:39] Assigned 19 locus_tags to CDS and RNA features.
+[16:46:39] Writing outputs to BDNT_prokka/
+[16:46:39] Generating annotation statistics file
+[16:46:39] Generating Genbank and Sequin files
+[16:46:39] Running: tbl2asn -V b -a r10k -l paired-ends -M n -N 1 -y 'Annotated using prokka 1.14.6 from https://github.com/tseemann/prokka' -Z BDNT_prokka\/BDNT_annot\.err -i BDNT_prokka\/BDNT_annot\.fsa 2> /dev/null
+[16:46:42] Deleting unwanted file: BDNT_prokka/errorsummary.val
+[16:46:42] Deleting unwanted file: BDNT_prokka/BDNT_annot.dr
+[16:46:42] Deleting unwanted file: BDNT_prokka/BDNT_annot.fixedproducts
+[16:46:42] Deleting unwanted file: BDNT_prokka/BDNT_annot.ecn
+[16:46:42] Deleting unwanted file: BDNT_prokka/BDNT_annot.val
+[16:46:42] Repairing broken .GBK output that tbl2asn produces...
+[16:46:42] Running: sed 's/COORDINATES: profile/COORDINATES:profile/' < BDNT_prokka\/BDNT_annot\.gbf > BDNT_prokka\/BDNT_annot\.gbk
+[16:46:42] Deleting unwanted file: BDNT_prokka/BDNT_annot.gbf
+[16:46:42] Output files:
+[16:46:42] BDNT_prokka/BDNT_annot.txt
+[16:46:42] BDNT_prokka/BDNT_annot.gff
+[16:46:42] BDNT_prokka/BDNT_annot.fna
+[16:46:42] BDNT_prokka/BDNT_annot.err
+[16:46:42] BDNT_prokka/BDNT_annot.ffn
+[16:46:42] BDNT_prokka/BDNT_annot.log
+[16:46:42] BDNT_prokka/BDNT_annot.tsv
+[16:46:42] BDNT_prokka/BDNT_annot.sqn
+[16:46:42] BDNT_prokka/BDNT_annot.fsa
+[16:46:42] BDNT_prokka/BDNT_annot.faa
+[16:46:42] BDNT_prokka/BDNT_annot.tbl
+[16:46:42] BDNT_prokka/BDNT_annot.gbk
+[16:46:42] Annotation finished successfully.
+[16:46:42] Walltime used: 0.65 minutes
+[16:46:42] If you use this result please cite the Prokka paper:
+[16:46:42] Seemann T (2014) Prokka: rapid prokaryotic genome annotation. Bioinformatics. 30(14):2068-9.
+[16:46:42] Type 'prokka --citation' for more details.
+[16:46:42] Share and enjoy!

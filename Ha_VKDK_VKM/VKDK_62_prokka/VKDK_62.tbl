@@ -1,0 +1,19 @@
+>Feature VKDK
+87	1250	CDS
+			EC_number	3.1.21.-
+			gene	NS1
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:Q9PZT1
+			locus_tag	OCHBCNIA_00001
+			product	Initiator protein NS1
+1243	1524	CDS
+			EC_number	3.1.1.4
+			gene	vp
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:Q9PZT0
+			locus_tag	OCHBCNIA_00002
+			product	Minor capsid protein VP1
+1557	1733	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	OCHBCNIA_00003
+			product	hypothetical protein

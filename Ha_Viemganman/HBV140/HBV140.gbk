@@ -1,0 +1,105 @@
+LOCUS       PNDNBABP_1              3029 bp    DNA     linear       28-NOV-2025
+DEFINITION  Genus species strain strain.
+ACCESSION   
+VERSION
+KEYWORDS    .
+SOURCE      Genus species
+  ORGANISM  Genus species
+            Unclassified.
+COMMENT     Annotated using prokka 1.14.6 from
+            https://github.com/tseemann/prokka.
+FEATURES             Location/Qualifiers
+     source          1..3029
+                     /organism="Genus species"
+                     /mol_type="genomic DNA"
+                     /strain="strain"
+     gene            87..1250
+                     /gene="NS1"
+                     /locus_tag="PNDNBABP_00001"
+     CDS             87..1250
+                     /gene="NS1"
+                     /locus_tag="PNDNBABP_00001"
+                     /EC_number="3.1.21.-"
+                     /inference="ab initio prediction:Prodigal:002006"
+                     /inference="similar to AA sequence:UniProtKB:Q9PZT1"
+                     /codon_start=1
+                     /product="Initiator protein NS1"
+                     /protein_id="Prokka:PNDNBABP_00001"
+                     /translation="MCIKDNKIVKLLLCQNYDPLLVGQHVLKWIDKKCGKKNTLWFYG
+                     PPSTGKTNLAMAIAKSVPVYGMVNWNNENFPFNDVAGKSLVVWDEGIIKSTIVEAAKA
+                     ILGGQPTRVDQKMRGSVAVPGVPVVITSNGDITFVVSGNTTTTVHAKALKERMVKLNF
+                     TVRCSPDMGLLTEADVQQWLTWCNAQSWDHYENWAINYTFDFPGINADALHPDLQTTP
+                     IVTDTSISSSGGESSEELSESSFFNLITPGAWNTETPRSSTPIPGTSSGESFIGSSVS
+                     SEAVAASWEEAFYTPLADQFRELLVGVDYVWDGVRGLPVCCVQHINNSGGGLGLCPHC
+                     INVGAWYNGWKFREFTPDLVRCSCHVGASNPFSVLTCKKCAYLSGLQSFVDYE"
+     gene            1243..2163
+                     /gene="vp"
+                     /locus_tag="PNDNBABP_00002"
+     CDS             1243..2163
+                     /gene="vp"
+                     /locus_tag="PNDNBABP_00002"
+                     /EC_number="3.1.1.4"
+                     /inference="ab initio prediction:Prodigal:002006"
+                     /inference="similar to AA sequence:UniProtKB:Q9PZT0"
+                     /codon_start=1
+                     /product="Minor capsid protein VP1"
+                     /protein_id="Prokka:PNDNBABP_00002"
+                     /translation="MSKESGKWWESDDKFAKAVYQQFVEFYEKVTGTDLELIQILKDH
+                     YNISLDHPLENPSSLFDLVARIKNNLKNSPDLYSHHFQSHGQLSDHPHTLSSSSSHAE
+                     PRGENAVLSSEDLHKPGQVSVQLPGTNYVGPGNELQAGPPQSAVDSAARIHDFRYSQL
+                     AKLGINPYTHWTVADEELLKNIKNETGFQAQVVKDYFTLKGAAAPVAHFQGSLPEVPA
+                     YNASEKYPSMTSVNSAEASTGAGGGGSNPAKSMWSEGATFTANSVTCTFSRQFLIPYD
+                     PEHHYKLFSPQLVAATMPVERRQRFAPLVP"
+ORIGIN      
+        1 aaagtgcact aaaattagcg atttataaag caactaattt ggtgcctact agcacatttt
+       61 tattgcatac agactttgag caggtaatgt gtattaaaga caataaaatt gttaaattgt
+      121 tactttgtca aaactatgac cccctattgg tggggcagca tgtgttaaag tggattgata
+      181 aaaaatgtgg caagaaaaat acactgtggt tttatgggcc gccaagtaca ggaaaaacaa
+      241 acttggcaat ggccattgct aaaagtgttc cagtatatgg catggttaac tggaataatg
+      301 aaaactttcc atttaatgat gtagcaggaa aaagcttggt ggtctgggat gaaggtatta
+      361 ttaagtctac aattgtagaa gctgcaaaag ccattttagg cgggcaaccc accagggtag
+      421 atcaaaaaat gcgtggaagt gtagctgtgc ctggagtacc tgtggttata accagcaatg
+      481 gtgacattac ttttgttgta agtgggaaca ctacaacaac tgtacatgct aaagccttaa
+      541 aagagcgaat ggtaaagtta aactttactg taagatgcag ccctgacatg gggttactaa
+      601 cagaggctga tgtacaacag tggcttacat ggtgtaatgc acaaagctgg gaccactatg
+      661 aaaactgggc aataaactac acttttgatt tccctggaat taatgcagat gccctccacc
+      721 cagacctcca aaccacccca attgtcacag acaccagtat cagcagcagt ggtggtgaaa
+      781 gctctgaaga actcagtgaa agcagctttt ttaacctcat caccccaggc gcctggaaca
+      841 ctgaaacccc gcgctctagt acgcccatcc ccgggaccag ttcaggagaa tcatttatcg
+      901 gaagctcagt ttcctccgaa gctgtagctg catcgtggga agaagccttc tacacacctt
+      961 tggcagacca gtttcgtgaa ctgttagttg gggttgatta tgtgtgggac ggtgtaaggg
+     1021 gtttacctgt gtgttgtgtg caacatatta acaatagtgg gggaggcttg ggactttgtc
+     1081 cccactgcat taatgtaggg gcttggtata atggatggaa atttcgagaa tttaccccag
+     1141 atttggtgcg gtgtagctgc catgtgggag cttctaatcc cttttctgtg ctaacctgta
+     1201 aaaaatgtgc ctacctgtct ggattgcaaa gctttgtaga ttatgagtaa agaaagtggc
+     1261 aaatggtggg aaagtgatga taaatttgct aaagctgtgt atcagcaatt tgtagaattt
+     1321 tatgaaaagg ttactggaac agacttagag ctcattcaaa tattaaaaga tcattataat
+     1381 atttctttag atcatcccct agaaaaccca tcctctttgt ttgacttagt tgctcgtatt
+     1441 aaaaataacc ttaaaaactc tccagactta tatagtcatc attttcaaag tcatggacag
+     1501 ttatctgacc acccccatac cttatcatcc agtagcagtc atgcagaacc tagaggagaa
+     1561 aatgcagtat tatctagtga agacttacac aagcctgggc aagttagcgt acaactaccc
+     1621 ggtactaact atgttgggcc tggcaatgag ctacaagctg ggcccccgca aagtgctgtt
+     1681 gacagtgctg caaggattca tgactttagg tatagccaac tggctaagtt gggaataaat
+     1741 ccatatactc attggactgt agcagatgaa gagcttttaa aaaatataaa aaatgaaact
+     1801 gggtttcaag cacaagtagt aaaagactac tttactttaa aaggtgcagc tgcccctgtg
+     1861 gcccattttc aaggaagttt gccggaagtt cccgcttaca acgcctcaga aaaataccca
+     1921 agcatgactt cagttaattc tgcagaagcc agcactggtg caggaggggg tggcagtaat
+     1981 cctgccaaaa gcatgtggag tgagggggcc acttttactg ccaactctgt aacttgtaca
+     2041 ttttctagac agtttttaat tccatatgac ccagagcacc attataaatt gttttccccg
+     2101 cagctagtag ctgccacaat gccagtggaa aggaggcaaa ggtttgcacc attagtccca
+     2161 taatgggata ctcaacccca tggagatatt tagattttaa tgctttaaat ttattttttt
+     2221 cacctttaga gtttcagcac ttaattgaaa attatggaag tatagctcct gatgctttaa
+     2281 ctgtaactat atcagaaatt gctgttaagg atgttacaga caaaactgga gggggggtgc
+     2341 aggttactga cagcactaca gggcgcctat gcatgttagt agaccatgaa tacaagtacc
+     2401 catatgtgtt agggcaaggt caggatactt tagccccaga acttcctatt tgggtctact
+     2461 ttccccctca atatgcttac ttaacagtag gagatgtaaa cacacaagga atctctggag
+     2521 acagcaaaaa attagcaagt gaagaatcag cattttatgt cttggaacac agttcttttc
+     2581 agcttttagg tacaggaggt acagcaacta tgtcttataa gtttcctcca gtgcccccag
+     2641 aaaatttaga gggctgcagt caacactttt atgaaatgta taatccctta tacggatccc
+     2701 gcttaggggt tcctgacaca ttaggaggtg acccaaaatt tagatcttta acacatgaag
+     2761 accatgcaat tcagccacaa aactttatgc cagggccact agtaaactca gtgtctacaa
+     2821 aggagggaga tagctctaat actggagctg gaaaggcctt aacaggcctt agcacaggta
+     2881 cctcgcaaaa cactagaatt tccttacgcc ctgggccagt gtctcagcca taccatcact
+     2941 gggacacaga caaatatgtc acaggaataa atgccatctc tcatggtcag accacttatg
+     3001 gtaacgctga agacaaagag tatcagcaa
+//

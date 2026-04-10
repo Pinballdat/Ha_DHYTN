@@ -1,0 +1,59 @@
+LOCUS       DQ141628                 846 bp    DNA     linear   VRL 26-JUL-2016
+DEFINITION  Hepatitis B virus isolate EIH44AJava preS2/S protein gene, partial
+            cds.
+ACCESSION   DQ141628
+VERSION     DQ141628.1
+KEYWORDS    .
+SOURCE      Hepatitis B virus
+  ORGANISM  Hepatitis B virus
+            Viruses; Riboviria; Pararnavirae; Artverviricota; Revtraviricetes;
+            Blubervirales; Hepadnaviridae; Orthohepadnavirus; Orthohepadnavirus
+            hominoidei.
+REFERENCE   1  (bases 1 to 846)
+  AUTHORS   Nurainy,N., Muljono,D.H., Sudoyo,H. and Marzuki,S.
+  TITLE     Genetic study of hepatitis B virus in Indonesia reveals a new
+            subgenotype of genotype B in east Nusa Tenggara
+  JOURNAL   Arch. Virol. 153 (6), 1057-1065 (2008)
+   PUBMED   18463783
+  REMARK    Erratum:[Arch Virol. 2008;153(8):1631-2]
+REFERENCE   2  (bases 1 to 846)
+  AUTHORS   Nurainy,N., Muljono,D.H., Sudoyo,H. and Marzuki,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (25-JUL-2005) Hepatitis, Eijkman Institute for Molecular
+            Biology, Jl Diponegoro 69, Jakarta, DKI Jakarta 10430, Indonesia
+FEATURES             Location/Qualifiers
+     source          1..846
+                     /organism="Hepatitis B virus"
+                     /proviral
+                     /mol_type="genomic DNA"
+                     /isolate="EIH44AJava"
+                     /db_xref="taxon:10407"
+                     /geo_loc_name="Indonesia"
+                     /note="genotype: B"
+     CDS             <1..846
+                     /codon_start=1
+                     /product="preS2/S protein"
+                     /protein_id="ABA18670.1"
+                     /translation="VRWNSPTFHQTLQDPRVRALYFPAGGSSSGTVNPVQNTASSISS
+                     ILSKTGDPVPNMENIASGLLGPLLVLQAGFFSLTKILTIPQSLDSWWTSLNFLGGTPV
+                     CLGQNSQSQISSHSPTCCPPICPGYRWMCLRRFIIFLCILLLCLIFLLVLLDYQGMLP
+                     VCPLIPGSSTTSTGPCKTCTTPAQGTSMFPSCCCTKPTDGNCTCIPIPSSWAFAKYLW
+                     EWASVRFSWLSLLVPFVQWFVGLSPTVWLSVIWMMWFWGPSLYNILSPFMPLLPIFFC
+                     LWVYI"
+ORIGIN      
+        1 gtgcggtgga actcccccac gttccaccaa actcttcaag atcccagagt cagggctctg
+       61 tactttcctg ctggtggctc cagttcagga acagtaaacc ctgttcagaa cactgcctct
+      121 tccatatcgt caatcttatc gaagactggg gaccctgtgc cgaacatgga gaacatcgca
+      181 tcaggactcc taggacccct gctcgtgtta caggcggggt ttttctcgtt gacaaaaatc
+      241 ctcacaatac cacagagtct agactcgtgg tggacttctc tcaattttct agggggaaca
+      301 cccgtgtgtc ttggccaaaa ttcgcagtcc caaatctcca gtcactcacc aacttgttgt
+      361 cctccaattt gtcctggtta tcgctggatg tgtctgcggc gttttatcat cttcctctgc
+      421 atcctgctgc tatgcctcat cttcttgttg gttcttctgg actatcaagg tatgttgccc
+      481 gtttgtcctc taattccagg atcatcaacc accagcaccg gaccatgcaa aacctgcacg
+      541 actcctgctc aaggaacctc tatgtttccc tcatgttgct gtacaaaacc tacggacgga
+      601 aactgcacct gtattcccat cccatcatct tgggctttcg caaaatacct atgggagtgg
+      661 gcctcagtcc gtttctcttg gctcagttta ctagtgccat ttgttcagtg gttcgtaggg
+      721 ctttccccca ctgtctggct ttcagttata tggatgatgt ggttttgggg gccaagtctg
+      781 tacaacatct tgagtccctt tatgccgctg ttaccaattt tcttttgtct ttgggtatac
+      841 atttaa
+//

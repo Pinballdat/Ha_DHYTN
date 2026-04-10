@@ -1,0 +1,109 @@
+[15:48:47] This is prokka 1.14.6
+[15:48:47] Written by Torsten Seemann <torsten.seemann@gmail.com>
+[15:48:47] Homepage is https://github.com/tseemann/prokka
+[15:48:47] Local time is Sun Nov 30 15:48:47 2025
+[15:48:47] You are datnguyen
+[15:48:47] Operating system is linux
+[15:48:47] You have BioPerl 1.7.8
+[15:48:47] System has 80 cores.
+[15:48:47] Will use maximum of 20 cores.
+[15:48:47] Annotating as >>> Viruses <<<
+[15:48:47] Generating locus_tag from 'THDK-18.fas' contents.
+[15:48:47] Setting --locustag BGDFFMBP from MD5 b0dff6b941efb9168135883e984f579c
+[15:48:47] Enabling options to ensure Genbank/ENA/DDJB submission compliance.
+[15:48:47] Creating new output folder: THDK-18
+[15:48:47] Running: mkdir -p THDK\-18
+[15:48:47] Using filename prefix: THDK-18.XXX
+[15:48:47] Setting HMMER_NCPU=1
+[15:48:47] Writing log to: THDK-18/THDK-18.log
+[15:48:47] Command: /home/datnguyen/anaconda3/envs/prokka/bin/prokka --prefix THDK-18 --compliant --kingdom Viruses --cpus 20 THDK-18.fas
+[15:48:47] Appending to PATH: /home/datnguyen/anaconda3/envs/prokka/bin
+[15:48:47] Looking for 'aragorn' - found /home/datnguyen/anaconda3/envs/prokka/bin/aragorn
+[15:48:47] Determined aragorn version is 001002 from 'ARAGORN v1.2.41 Dean Laslett'
+[15:48:47] Looking for 'barrnap' - found /home/datnguyen/anaconda3/envs/prokka/bin/barrnap
+[15:48:47] Determined barrnap version is 000009 from 'barrnap 0.9'
+[15:48:47] Looking for 'blastp' - found /home/datnguyen/anaconda3/envs/prokka/bin/blastp
+[15:48:47] Determined blastp version is 002015 from 'blastp: 2.15.0+'
+[15:48:47] Looking for 'cmpress' - found /home/datnguyen/anaconda3/envs/prokka/bin/cmpress
+[15:48:47] Determined cmpress version is 001001 from '# INFERNAL 1.1.5 (Sep 2023)'
+[15:48:47] Looking for 'cmscan' - found /home/datnguyen/anaconda3/envs/prokka/bin/cmscan
+[15:48:47] Determined cmscan version is 001001 from '# INFERNAL 1.1.5 (Sep 2023)'
+[15:48:47] Looking for 'egrep' - found /usr/bin/egrep
+[15:48:47] Looking for 'find' - found /usr/bin/find
+[15:48:47] Looking for 'grep' - found /usr/bin/grep
+[15:48:47] Looking for 'hmmpress' - found /home/datnguyen/anaconda3/envs/prokka/bin/hmmpress
+[15:48:47] Determined hmmpress version is 003004 from '# HMMER 3.4 (Aug 2023); http://hmmer.org/'
+[15:48:47] Looking for 'hmmscan' - found /home/datnguyen/anaconda3/envs/prokka/bin/hmmscan
+[15:48:47] Determined hmmscan version is 003004 from '# HMMER 3.4 (Aug 2023); http://hmmer.org/'
+[15:48:47] Looking for 'java' - found /home/datnguyen/anaconda3/envs/prokka/bin/java
+[15:48:47] Looking for 'makeblastdb' - found /home/datnguyen/anaconda3/envs/prokka/bin/makeblastdb
+[15:48:47] Determined makeblastdb version is 002015 from 'makeblastdb: 2.15.0+'
+[15:48:47] Looking for 'minced' - found /home/datnguyen/anaconda3/envs/prokka/bin/minced
+[15:48:47] Determined minced version is 004002 from 'minced 0.4.2'
+[15:48:47] Looking for 'parallel' - found /home/datnguyen/anaconda3/envs/prokka/bin/parallel
+[15:48:47] Determined parallel version is 20240322 from 'GNU parallel 20240322'
+[15:48:47] Looking for 'prodigal' - found /home/datnguyen/anaconda3/envs/prokka/bin/prodigal
+[15:48:47] Determined prodigal version is 002006 from 'Prodigal V2.6.3: February, 2016'
+[15:48:47] Looking for 'prokka-genbank_to_fasta_db' - found /home/datnguyen/anaconda3/envs/prokka/bin/prokka-genbank_to_fasta_db
+[15:48:47] Looking for 'sed' - found /usr/bin/sed
+[15:48:47] Looking for 'tbl2asn' - found /home/datnguyen/anaconda3/envs/prokka/bin/tbl2asn
+[15:48:47] Determined tbl2asn version is 025008 from 'tbl2asn 25.8   arguments:'
+[15:48:47] Using genetic code table 1.
+[15:48:47] Loading and checking input file: THDK-18.fas
+[15:48:47] Wrote 1 contigs totalling 3029 bp.
+[15:48:47] Predicting tRNAs and tmRNAs
+[15:48:47] Running: aragorn -l -gc1  -w THDK\-18\/THDK\-18\.fna
+[15:48:47] Found 0 tRNAs
+[15:48:47] Disabling rRNA search: --kingdom=Viruses or --norrna=0
+[15:48:47] Skipping ncRNA search, enable with --rfam if desired.
+[15:48:47] Total of 0 tRNA + rRNA features
+[15:48:47] Searching for CRISPR repeats
+[15:48:47] Found 0 CRISPRs
+[15:48:47] Predicting coding sequences
+[15:48:47] Contigs total 3029 bp, so using meta mode
+[15:48:47] Running: prodigal -i THDK\-18\/THDK\-18\.fna -c -m -g 1 -p meta -f sco -q
+[15:48:47] Found 2 CDS
+[15:48:47] Connecting features back to sequences
+[15:48:47] Not using genus-specific database. Try --usegenus to enable it.
+[15:48:47] Annotating CDS, please be patient.
+[15:48:47] Will use 20 CPUs for similarity searching.
+[15:48:47] There are still 2 unannotated CDS left (started with 2)
+[15:48:47] Will use blast to search against /home/datnguyen/anaconda3/envs/prokka/db/kingdom/Viruses/sprot with 20 CPUs
+[15:48:47] Running: cat THDK\-18\/THDK\-18\.sprot\.tmp\.2646215\.faa | parallel --gnu --plain -j 20 --block 16 --recstart '>' --pipe blastp -query - -db /home/datnguyen/anaconda3/envs/prokka/db/kingdom/Viruses/sprot -evalue 1e-09 -qcov_hsp_perc 80 -num_threads 1 -num_descriptions 1 -num_alignments 1 -seg no > THDK\-18\/THDK\-18\.sprot\.tmp\.2646215\.blast 2> /dev/null
+[15:48:48] Deleting unwanted file: THDK-18/THDK-18.sprot.tmp.2646215.faa
+[15:48:48] Deleting unwanted file: THDK-18/THDK-18.sprot.tmp.2646215.blast
+[15:48:48] Found 2 unique /gene codes.
+[15:48:48] Fixed 0 colliding /gene names.
+[15:48:48] Adding /locus_tag identifiers
+[15:48:48] Assigned 2 locus_tags to CDS and RNA features.
+[15:48:48] Writing outputs to THDK-18/
+[15:48:48] Generating annotation statistics file
+[15:48:48] Generating Genbank and Sequin files
+[15:48:48] Running: tbl2asn -V b -a r10k -l paired-ends -M n -N 1 -y 'Annotated using prokka 1.14.6 from https://github.com/tseemann/prokka' -Z THDK\-18\/THDK\-18\.err -i THDK\-18\/THDK\-18\.fsa 2> /dev/null
+[15:48:48] Deleting unwanted file: THDK-18/errorsummary.val
+[15:48:48] Deleting unwanted file: THDK-18/THDK-18.dr
+[15:48:48] Deleting unwanted file: THDK-18/THDK-18.fixedproducts
+[15:48:48] Deleting unwanted file: THDK-18/THDK-18.ecn
+[15:48:48] Deleting unwanted file: THDK-18/THDK-18.val
+[15:48:48] Repairing broken .GBK output that tbl2asn produces...
+[15:48:48] Running: sed 's/COORDINATES: profile/COORDINATES:profile/' < THDK\-18\/THDK\-18\.gbf > THDK\-18\/THDK\-18\.gbk
+[15:48:48] Deleting unwanted file: THDK-18/THDK-18.gbf
+[15:48:48] Output files:
+[15:48:48] THDK-18/THDK-18.gff
+[15:48:48] THDK-18/THDK-18.tbl
+[15:48:48] THDK-18/THDK-18.fna
+[15:48:48] THDK-18/THDK-18.txt
+[15:48:48] THDK-18/THDK-18.err
+[15:48:48] THDK-18/THDK-18.ffn
+[15:48:48] THDK-18/THDK-18.faa
+[15:48:48] THDK-18/THDK-18.fsa
+[15:48:48] THDK-18/THDK-18.tsv
+[15:48:48] THDK-18/THDK-18.log
+[15:48:48] THDK-18/THDK-18.gbk
+[15:48:48] THDK-18/THDK-18.sqn
+[15:48:48] Annotation finished successfully.
+[15:48:48] Walltime used: 0.02 minutes
+[15:48:48] If you use this result please cite the Prokka paper:
+[15:48:48] Seemann T (2014) Prokka: rapid prokaryotic genome annotation. Bioinformatics. 30(14):2068-9.
+[15:48:48] Type 'prokka --citation' for more details.
+[15:48:48] Share and enjoy!

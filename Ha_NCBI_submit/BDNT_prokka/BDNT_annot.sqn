@@ -1,0 +1,2655 @@
+Seq-entry ::= set {
+  class genbank ,
+  seq-set {
+    set {
+      class nuc-prot ,
+      descr {
+        source {
+          org {
+            taxname "Genus species" ,
+            orgname {
+              mod {
+                {
+                  subtype strain ,
+                  subname "strain" } } ,
+              gcode 11 } } } ,
+        comment "Annotated using prokka 1.14.6 from
+ https://github.com/tseemann/prokka" ,
+        user {
+          type
+            str "NcbiCleanup" ,
+          data {
+            {
+              label
+                str "method" ,
+              data
+                str "SeriousSeqEntryCleanup" } ,
+            {
+              label
+                str "version" ,
+              data
+                int 8 } ,
+            {
+              label
+                str "month" ,
+              data
+                int 11 } ,
+            {
+              label
+                str "day" ,
+              data
+                int 2 } ,
+            {
+              label
+                str "year" ,
+              data
+                int 2025 } } } ,
+        create-date
+          std {
+            year 2025 ,
+            month 11 ,
+            day 2 } } ,
+      seq-set {
+        seq {
+          id {
+            general {
+              db "Prokka" ,
+              tag
+                str "EOGNIMBH_1" } } ,
+          descr {
+            molinfo {
+              biomol genomic } } ,
+          inst {
+            repr raw ,
+            mol dna ,
+            length 3030 ,
+            seq-data
+              iupacna "AAAGTGCACTAAAACTAGCAATTTATAAAGCAACTAATTTAGTGCCTACTAGCAC
+ATTTTTATTGCATACAGACTTTGAGCAGGTTATGTGTATTAAAGACAATAAAATTGTTAAATTGTTACTTTGTCAAAA
+CTATGACCCCCTATTGGTGGGGCAGCATGTGTTAAAGTGGATTGATAAAAAATGTGGCAAGAAAAATACACTGTGGTT
+TTATGGGCCGCCAAGTACAGGAAAAACAAACTTGGCAATGGCCATTGCTAAAAGTGTTCCAGTATATGGCATGGTTAA
+CTGGAATAATGAAAACTTTCCATTTAATGATGTAGCAGGGAAAAGCTTGGTGGTCTGGGATGAAGGTATTATTAAGTC
+TACAATTGTAGAAGCTGCAAAAGCCATTTTAGGCGGGCAACCTACCAGGGTAGATCAAAAAATGCGTGGAAGTGTAGC
+TGTGCCTGGAGTACCTGTGGTTATAACCAGCAATGGTGACATTACTTTTGTTGTAAGCGGGAACACTACAACAACTGT
+ACATGCTAAAGCCTTAAAAGAGCGCATGGTAAAGTTAAACTTTACTGTAAGATGCAGCCCTGACATGGGGTTACTAAC
+AGAGGCTGATGTACAACAGTGGCTTACATGGTGTAATGCACAAAGCTGGGACCACTATGAAAACTGGGCAATAAACTA
+CACTTTTGATTTCCCTGGAATTAATGCAGATGCCCTCCACCCAGACCTCCAAACCACCCCAATTGTCACAGACACCAG
+TATCAGCAGCAGCGGTGGTGAAAGCTCTGAAGAACTCAGTGAAAGCAGCTTTTTTAACCTCATCACCCCAGGCGCCTG
+GAACACTGAAACCCCGCGCTCTAGTACGCCCATCCCCGGGACCAGTTCAGGAGAATCATCTGTCGGAAGCCCAGTTTC
+CTCCGAAGTTGTAACTGCATCGTGGGAAGAAGCCTTCTACACACCTTTGGCAGACCAGTTTCGTGAACTGTTAGTTGG
+GGTTGATTATGTGTGGGACGGTATAAGGGGTTTACCTGTGTGTTGTGTGCAGCATATTAACAATAGTGGGGGAGGCTT
+GGGACTTTGTCCCCATTGCATTAATGTAGGGGCTTGGTATAATGGATGGAAATTTCGAGAATTTACCCCAGATTTGGT
+GCGGTGTAGCTGCCATGTGGGAGCTTCTAATCCCTTTTCTGTGCTAACCTGCAAAAAATGTGCTTACCTGTCTGGATT
+GCAAAGCTTTGTAGATTATGAGTAAAGAAAGTGGCAAATGGTGGGAAAGTGATGATAAATTTGCTAAAGCTGTGTATC
+AGCAGTTTGTGGAATTTTATGAAAAGCTTACTGGAACAGACTTAGAGCTTATTCAAATATTAAAAGATCATTACAATA
+TTTCTTTAGATAATCCCCTAGAAAACCCATCCTCTCTGTTTGACTTAGTTGCTCGTATTAAAAATAACCTTAAAAACT
+CTCCAGACTTATATAGTCATCATTTTCAAAGTCATGGACAGTTATCTGACCACCCCCATGCCTTATCATCCAGTAACA
+GTCATGCAGAACCTAGAGGAGAAAATGCAGTATTATCTAGTGAAGACTTACACAAGCCTGGGCAAGTTAGCGTACAAC
+TACCCGGTACTAACTATGTTGGGCCTGGCAATGAGCTACAAGCTGGGCCCCCGCAAAGTGCTGTTGACAGTGCTGCAA
+GGATTCATGACTTTAGGTATAGCCAACTGGCTAAGTTGGGAATAAATCCATATACTCATTGGACTGTAGCAGATGAAG
+AGCTTTTAAAAAATATAAAGAATGAAACTGGGTTTCAAGCACAAGTAGTAAAAGACTACTTTACTTTAAAAGGTGCAG
+CTGCCCCTGTGGCCCATTTTCAAGGAAGTTTGCCGGAAGTTCCCGCTTACAACGCCTCAGAAAAATACCCAAGCATGA
+CTTCAGTTAATTCTGCAGAAGCCAGCACTGGTGCAGGAGGGGGGGGCAGTAATCCTGTTAAGAGCATGTGGAGTGAGG
+GGGCCACTTTTAGTGCCAACTCTGTAACTTGTACATTTTCTAGACAGTTTTTAATTCCTTATGACCCAGAGCACCATT
+ATAAGGTGTTTTCTCCCGCAGCAAGTAGCTGCCACAATGCCAGTGGAAAGGAGGCAAAGGTTTGCACCATTAGTCCCA
+TAATGGGATACTCAACCCCATGGAGATATTTAGATTTTAATGCTTTAAATTTGTTTTTTTCACCTTTAGAATTTCAGC
+ATTTAATTGAAAACTATGGAAGTATAGCTCCTGATGCTTTAACTGTAACCATATCAGAAATTGCTGTTAAGGATGTTA
+CAGACAAAACTGGAGGGGGAGTACAAGTTACTGACAGCACTACCGGGCGCCTATGCATGTTAGTAGACCATGAATACA
+AGTACCCATATGTGTTAGGGCAAGGTCAGGACACTTTAGCCCCAGAACTTCCTATTTGGGTATACTTTCCCCCTCAAT
+ATGCTTACTTGACAGTAGGAGATGTTAACACACAAGGAATTTCTGGAGACAGCAAAAAATTAGCAAGTGAAGAATCAG
+CATTTTATGTTTTGGAACACAGTTCTTTTCAGCTTTTAGGTACAGGAGGTACAGCAACTATGTCCTATAAGTTTCCTC
+CAGTGCCCCCAGAAAATTTAGAGGGCTGCAGTCAACACTTTTATGAAATGTACAATCCCTTATACGGATCTCGCTTAG
+GGGTCCCTGACACATTAGGAGGTGACCCAAAATTTAGATCTTTAACACATGAAGACCATGCAATTCAGCCCCAAAACT
+TTATGCCAGGGCCACTAGTAAACTCAGTGTCTACAAAGGAGGGAGACAGCTCTAGTACTGGAGCTGCAAAAGCCTTAA
+CAGGCCTTAGCACAGGTACCTCTCAGAACACTAGAATATCCTTACGCCCTGGGCCAGTGTCTCAGCCATATCACCACT
+GGGACACAGATAAATATGTCACAGGAATAAATGCCATTTCTCATGGTCAGACCACATATGGTAATGCTGAAGATAAAG
+AGTATCAGCAA" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 3 ,
+                    data
+                      gene {
+                        locus-tag "EOGNIMBH_00001" } ,
+                    location
+                      int {
+                        from 86 ,
+                        to 1249 ,
+                        strand plus ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_1" } } } ,
+                  {
+                    id
+                      local
+                        id 4 ,
+                    data
+                      gene {
+                        locus-tag "EOGNIMBH_00002" } ,
+                    location
+                      int {
+                        from 1492 ,
+                        to 1737 ,
+                        strand plus ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_1" } } } } } } } ,
+        seq {
+          id {
+            general {
+              db "Prokka" ,
+              tag
+                str "EOGNIMBH_00001" } } ,
+          descr {
+            title "hypothetical protein EOGNIMBH_00001 [Genus species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 387 ,
+            seq-data
+              ncbieaa "MCIKDNKIVKLLLCQNYDPLLVGQHVLKWIDKKCGKKNTLWFYGPPSTGKTNLAM
+AIAKSVPVYGMVNWNNENFPFNDVAGKSLVVWDEGIIKSTIVEAAKAILGGQPTRVDQKMRGSVAVPGVPVVITSNGD
+ITFVVSGNTTTTVHAKALKERMVKLNFTVRCSPDMGLLTEADVQQWLTWCNAQSWDHYENWAINYTFDFPGINADALH
+PDLQTTPIVTDTSISSSGGESSEELSESSFFNLITPGAWNTETPRSSTPIPGTSSGESSVGSPVSSEVVTASWEEAFY
+TPLADQFRELLVGVDYVWDGIRGLPVCCVQHINNSGGGLGLCPHCINVGAWYNGWKFREFTPDLVRCSCHVGASNPFS
+VLTCKKCAYLSGLQSFVDYE" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 5 ,
+                    data
+                      prot {
+                        name {
+                          "hypothetical protein" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 386 ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_00001" } } } } } } } ,
+        seq {
+          id {
+            general {
+              db "Prokka" ,
+              tag
+                str "EOGNIMBH_00002" } } ,
+          descr {
+            title "hypothetical protein EOGNIMBH_00002 [Genus species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 81 ,
+            seq-data
+              ncbieaa "MDSYLTTPMPYHPVTVMQNLEEKMQYYLVKTYTSLGKLAYNYPVLTMLGLAMSYK
+LGPRKVLLTVLQGFMTLGIANWLSWE" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 6 ,
+                    data
+                      prot {
+                        name {
+                          "hypothetical protein" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 80 ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_00002" } } } } } } } } ,
+      annot {
+        {
+          data
+            ftable {
+              {
+                id
+                  local
+                    id 1 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 11 } } ,
+                product
+                  whole
+                    general {
+                      db "Prokka" ,
+                      tag
+                        str "EOGNIMBH_00001" } ,
+                location
+                  int {
+                    from 86 ,
+                    to 1249 ,
+                    strand plus ,
+                    id
+                      general {
+                        db "Prokka" ,
+                        tag
+                          str "EOGNIMBH_1" } } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } } } ,
+              {
+                id
+                  local
+                    id 2 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 11 } } ,
+                product
+                  whole
+                    general {
+                      db "Prokka" ,
+                      tag
+                        str "EOGNIMBH_00002" } ,
+                location
+                  int {
+                    from 1492 ,
+                    to 1737 ,
+                    strand plus ,
+                    id
+                      general {
+                        db "Prokka" ,
+                        tag
+                          str "EOGNIMBH_1" } } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } } } } } } } ,
+    set {
+      class nuc-prot ,
+      descr {
+        source {
+          org {
+            taxname "Genus species" ,
+            orgname {
+              mod {
+                {
+                  subtype strain ,
+                  subname "strain" } } ,
+              gcode 11 } } } ,
+        comment "Annotated using prokka 1.14.6 from
+ https://github.com/tseemann/prokka" ,
+        user {
+          type
+            str "NcbiCleanup" ,
+          data {
+            {
+              label
+                str "method" ,
+              data
+                str "SeriousSeqEntryCleanup" } ,
+            {
+              label
+                str "version" ,
+              data
+                int 8 } ,
+            {
+              label
+                str "month" ,
+              data
+                int 11 } ,
+            {
+              label
+                str "day" ,
+              data
+                int 2 } ,
+            {
+              label
+                str "year" ,
+              data
+                int 2025 } } } ,
+        create-date
+          std {
+            year 2025 ,
+            month 11 ,
+            day 2 } } ,
+      seq-set {
+        seq {
+          id {
+            general {
+              db "Prokka" ,
+              tag
+                str "EOGNIMBH_2" } } ,
+          descr {
+            molinfo {
+              biomol genomic } } ,
+          inst {
+            repr raw ,
+            mol dna ,
+            length 3030 ,
+            seq-data
+              iupacna "AAAGTGCACTAAAACTAGCAATTTATAAAGCAACTAATTTAGTGCCTACTAGCAC
+ATTTTTATTGCATACAGACTTTGAGCAGGTTATGTGTATTAAAGACAATAAAATTGTTAAACTGTTACTTTGTCAAAA
+CTATGACCCCCTATTGGTGGGGCAGCATGTGTTAAAGTGGATTGATAAAAAATGTGGCAAGAAAAATACACTGTGGTT
+TTATGGGCCGCCAAGTACAGGAAAAACAAACTTGGCAATGGCCATTGCTAAAAGTGTTCCAGTATATGGCATGGTTAA
+CTGGAATAATGAAAACTTTCCATTTAATGATGTAGCAGGGAAAAGCTTGGTGGTCTGGGATGAAGGTATTATTAAGTC
+TACAATTGTAGAAGCTGCAAAAGCCATTTTAGGCGGGCAACCTACCAGGGTAGATCAAAAAATGCGTGGAAGTGTAGC
+TGTGCCTGGAGTACCTGTGGTTATAACCAGCAATGGTGACATTACTTTTGTTGTAAGCGGGAACACTACAACAACTGT
+ACATGCTAAAGCCTTAAAAGAGCGCATGGTAAAGTTAAACTTTACTGTAAGATGCAGCCCTGACATGGGGTTACTAAC
+AGAGGCTGATGTACAACAGTGGCTTACATGGTGTAATGCACAAAGCTGGGACCACTATGAAAACTGGGCAATAAACTA
+CACTTTTGATTTCCCTGGAATTAATGCAGATGCCCTCCACCCAGACCTCCAAACCACCCCAATTGTCACAGACACCAG
+TATCAGCAGCAGTGGTGGTGAAAGCTCTGAAGAACTCAGTGAAAGCAGCTTTTTTAACCTCATCACCCCAGGCGCCTG
+GAACACTGAAACCCCGCGCTCTAGTACGCCCATCCCCGGGACCAGTTCAGGAGAATCATCTGTCGGAAGCCCAGTTTC
+CTCCGAAGTTGTAGCTGCATCGTGGGAAGAAGCCTTCTACACACCTTTGGCAGACCAGTTTCGTGAACTGTTAGTTGG
+GGTTGATTATGTGTGGGACGGTGTAAGGGGATTACCTGTGTGTTGTGTGCAGCATATTAACAATAGTGGGGGAGGCTT
+GGGACTTTGTCCCCATTGCATTAATGTAGGGGCTTGGTATAATGGATGGAAATTTCGAGAATTTACCCCAGATTTGGT
+GCGGTGTAGCTGCCATGTGGGAGCTTCTAATCCCTTTTCTGTGCTAACCTGCAAAAAATGTGCTTACCTGTCTGGATT
+GCAAAGCTTTGTAGATTATGAGTAAAGAAAGTGGCAAATGGTGGGAAAGTGATGACAAATTTGCTAAAGCTGTGTATC
+AGCAGTTTGTGGAATTTTATGAAAAGCTTACTGGAACAGACTTAGAGCTTATTCAAATATTAAAAGATCATTACAATA
+TTTCTTTAGATAATCCCCTAGAAAACCCATCCTCTCTGTTTGACTTAGTTACTCGTATTAAAAATAACCTTAAAAACT
+CTCCAGACTTATATAGTCATCATTTTCAAAGTCATGGACAGTTATCTGACCACCCCCATGCCTTATCATCCAGTAACA
+GTCATGCAGAACCTAGAGGAGAAAATGCAGTATTATCTAGTGAAGACTTACACAAGCCTGGGCAAGTTAGCGTACAAC
+TACCCGGTACTAACTATGTTGGGCCTGGCAATGAGCTACAAGCTGGGCCCCCGCAAAGTGCTGTTGACAGTGCTGCAA
+GGATTCATGACTTTAGGTATAGCCAACTGGCTAAGTTGGGAATAAATCCATATACTCATTGGACTGTAGCAGATGAAG
+AGCTTTTAAAAAATATAAAAAATGAAACTGGGTTTCAAGCACAAGTAGTAAAAGACTACTTTACTTTAAAAGGTGCAG
+CTGCCCCTGTGGCTCATTTTCAAGGAAGTTTGCCGGAAGTTCCCGCTTACAACGCCTCAGAAAAATACCCAAGCATGA
+CTTCAGTTAATTCTGCAGAAGCCAGCACTGGTGCAGGAGGGGGGGGCAGTAATCCTGTTAAGAGCATGTGGATTGAGG
+GGGCCACTTTTAGTGCCAACTCTGTAACTTGTACATTTTGTAGACAGTTTTTAATTCCTTATGAACCAGAGCACCGTT
+ATAAGGTGTTTTCTCCCGCAGCAAGTAGCTGCCACAATGCCAGTGGAAAGGAGGCAAAGGTTTGCACCATTAGTCCCA
+TAATGGGATACTCAACCCCATGGAGATATTTAGATTTTAATGCTTTAAATTTGTTTTTTTCACCTTTAGAATTTCAGC
+ATTTAATTGAAAACTATGGAAGTATAGCTCCTGATGCTTTAACTGTAACCATATCAGAAATTGCTGTTAAGGATGTTA
+CAGACAAAACTGGAGGGGGAGTACAAGTTACTGACAGCACTACCGGGCGCCTATGCATGTTAGTAGACCATGAATACA
+AGTACCCATATGTGTTAGGGCAAGGTCAGGACACTTTAGCCCCAGAACTTCCTATCTGGGTATACTTTCCCCCTCAAT
+ATGCTTACTTGACAGTAGGAGACGTTAACACACAAGGAATTTCTGGAGACAGCAAAAAATTAGCCAGTGAAGAATCAG
+CATTTTATGTTTTGGAACACAGTTCTTTTCAGCTTTTAGGTACAGGAGGTACAGCAACTATGTCCTATAAGTTTCCTC
+CAGTGCCCCCAGAAAATTTAGAGGGCTGCAGTCAACACTTTTATGAAATGTACAATCCCTTATACGGATCTCGCTTAG
+GGGTCCCTGACACATTAGGAGGTGACCCAAAATTTAGATCTTTAACACATGAAGACCATGCAATTCAGCCCCAAAACT
+TTATGCCAGGGCCACTAGTAAACTCAGTGTCTACAAAGGAGGGAGACAGCTCTAGTACTGGAGCTGCAAAAGCCTTAA
+CAGGCCTTAGCACAGGTACCTCTCAGAACACTAGAATATCCTTACGCCCTGGGCCAGTGTCTCAGCCATATCACCACT
+GGGACACAGATAAATATGTCACAGGAATAAATGCCATTTCTCATGGTCAGACCACATATGGTAATGCGGAAGATAAAG
+AGTATCAGCAA" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 9 ,
+                    data
+                      gene {
+                        locus-tag "EOGNIMBH_00003" } ,
+                    location
+                      int {
+                        from 86 ,
+                        to 1249 ,
+                        strand plus ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_2" } } } ,
+                  {
+                    id
+                      local
+                        id 10 ,
+                    data
+                      gene {
+                        locus-tag "EOGNIMBH_00004" } ,
+                    location
+                      int {
+                        from 1492 ,
+                        to 1737 ,
+                        strand plus ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_2" } } } } } } } ,
+        seq {
+          id {
+            general {
+              db "Prokka" ,
+              tag
+                str "EOGNIMBH_00003" } } ,
+          descr {
+            title "hypothetical protein EOGNIMBH_00003 [Genus species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 387 ,
+            seq-data
+              ncbieaa "MCIKDNKIVKLLLCQNYDPLLVGQHVLKWIDKKCGKKNTLWFYGPPSTGKTNLAM
+AIAKSVPVYGMVNWNNENFPFNDVAGKSLVVWDEGIIKSTIVEAAKAILGGQPTRVDQKMRGSVAVPGVPVVITSNGD
+ITFVVSGNTTTTVHAKALKERMVKLNFTVRCSPDMGLLTEADVQQWLTWCNAQSWDHYENWAINYTFDFPGINADALH
+PDLQTTPIVTDTSISSSGGESSEELSESSFFNLITPGAWNTETPRSSTPIPGTSSGESSVGSPVSSEVVAASWEEAFY
+TPLADQFRELLVGVDYVWDGVRGLPVCCVQHINNSGGGLGLCPHCINVGAWYNGWKFREFTPDLVRCSCHVGASNPFS
+VLTCKKCAYLSGLQSFVDYE" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 11 ,
+                    data
+                      prot {
+                        name {
+                          "hypothetical protein" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 386 ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_00003" } } } } } } } ,
+        seq {
+          id {
+            general {
+              db "Prokka" ,
+              tag
+                str "EOGNIMBH_00004" } } ,
+          descr {
+            title "hypothetical protein EOGNIMBH_00004 [Genus species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 81 ,
+            seq-data
+              ncbieaa "MDSYLTTPMPYHPVTVMQNLEEKMQYYLVKTYTSLGKLAYNYPVLTMLGLAMSYK
+LGPRKVLLTVLQGFMTLGIANWLSWE" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 12 ,
+                    data
+                      prot {
+                        name {
+                          "hypothetical protein" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 80 ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_00004" } } } } } } } } ,
+      annot {
+        {
+          data
+            ftable {
+              {
+                id
+                  local
+                    id 7 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 11 } } ,
+                product
+                  whole
+                    general {
+                      db "Prokka" ,
+                      tag
+                        str "EOGNIMBH_00003" } ,
+                location
+                  int {
+                    from 86 ,
+                    to 1249 ,
+                    strand plus ,
+                    id
+                      general {
+                        db "Prokka" ,
+                        tag
+                          str "EOGNIMBH_2" } } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } } } ,
+              {
+                id
+                  local
+                    id 8 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 11 } } ,
+                product
+                  whole
+                    general {
+                      db "Prokka" ,
+                      tag
+                        str "EOGNIMBH_00004" } ,
+                location
+                  int {
+                    from 1492 ,
+                    to 1737 ,
+                    strand plus ,
+                    id
+                      general {
+                        db "Prokka" ,
+                        tag
+                          str "EOGNIMBH_2" } } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } } } } } } } ,
+    set {
+      class nuc-prot ,
+      descr {
+        source {
+          org {
+            taxname "Genus species" ,
+            orgname {
+              mod {
+                {
+                  subtype strain ,
+                  subname "strain" } } ,
+              gcode 11 } } } ,
+        comment "Annotated using prokka 1.14.6 from
+ https://github.com/tseemann/prokka" ,
+        user {
+          type
+            str "NcbiCleanup" ,
+          data {
+            {
+              label
+                str "method" ,
+              data
+                str "SeriousSeqEntryCleanup" } ,
+            {
+              label
+                str "version" ,
+              data
+                int 8 } ,
+            {
+              label
+                str "month" ,
+              data
+                int 11 } ,
+            {
+              label
+                str "day" ,
+              data
+                int 2 } ,
+            {
+              label
+                str "year" ,
+              data
+                int 2025 } } } ,
+        create-date
+          std {
+            year 2025 ,
+            month 11 ,
+            day 2 } } ,
+      seq-set {
+        seq {
+          id {
+            general {
+              db "Prokka" ,
+              tag
+                str "EOGNIMBH_3" } } ,
+          descr {
+            molinfo {
+              biomol genomic } } ,
+          inst {
+            repr raw ,
+            mol dna ,
+            length 3030 ,
+            seq-data
+              iupacna "AAAGTGCACTAAAACTAGCAATTTATAAAGCAACTAATTTAGTGCCTACTAGCAC
+ATTTTTATTGCATACAGACTTTGAGCAGGTTATGTGTATTAAAGACAATAAAATTGTTAAATTGTTACTTTGTCAAAA
+CTATGACCCCCTATTGGTGGGGCAGCATGTGTTAAAGTGGATTGATAAAAAATGTGGCAAGAAAAATACACTGTGGTT
+TTATGGGCCGCCAAGTACAGGAAAAACAAACTTGGCAATGGCCATTGCTAAAAGTGTTCCAGTATATGGCATGGTTAA
+CTGGAATAATGAAAACTTTCCATTTAATGATGTAGCAGGGAAAAGCTTGGTGGTCTGGGATGAAGGTATTATTAAGTC
+TACAATTGTAGAAGCTGCAAAAGCCATTTTAGGCGGGCAACCTACCAGGGTAGATCAAAAAATGCGTGGAAGTGTAGC
+TGTGCCTGGAGTACCTGTGGTTATAACCAGCAATGGTGACATTACTTTTGTTGTAAGCGGGAACACTACAACAACTGT
+ACATGCTAAAGCCTTAAAAGAGCGCATGGTAAAGTTAAACTTTACTGTAAGATGCAGCCCTGACATGGGGTTACTAAC
+AGAGGCTGATGTACAACAGTGGCTTACATGGTGTAATGCACAAAGCTGGGACCACTATGAAAACTGGGCAATAAACTA
+CACTTTTGATTTCCCTGGAATTAATGCAGATGCCCTCCACCCAGACCTCCAAACCACCCCAATTGTCACAGACACCAG
+TATCAGCAGCAGTGGTGGTGAAAGCTCTGAAGAACTCAGTGAAAGCAGCTTTTTTAACCTCATCACCCCAGGCGCCTG
+GAACACTGAAACCCCGCGCTCTAGTACGCCCATCCCCGGGACCAGTTCAGGAGAATCATCTGTCGGAAGCCCAGTTTC
+CTCCGAAGTTGTAACTGCATCGTGGGAAGAAGCCTTCTACACACCTTTGGCAGACCAGTTTCGTGAACTGTTAGTTGG
+GGTTGATTATGTGTGGGACGGTATAAGGGGTTTACCTGTGTGTTGTGTGCAGCATATTAACAATAGTGGGGGAGGCTT
+GGGACTTTGTCCCCATTGCATTAATGTAGGGGCTTGGTATAATGGATGGAAATTTCGAGAATTTACCCCAGATTTGGT
+GCGGTGTAGCTGCCATGTGGGAGCTTCTAATCCCTTTTCTGTGCTAACCTGCAAAAAATGTGCTTACCTGTCTGGATT
+GCAAAGCTTTGTAGATTATGAGTAAAGAAAGTGGCAAATGGTGGGAAAGTGATGATAAATTTGCTAAAGCTGTGTATC
+AGCAGTTTGTGGAATTTTATGAAAAGCTTACTGGAACAGACTTAGAGCTTATTCAAATATTAAAAGATCATTACAATA
+TTTCTTTAGATAATCCCCTAGAAAACCCATCCTCTCTGTTTGACTTAGTTGCTCGTATTAAAAATAACCTTAAAAACT
+CTCCAGACTTATATAGTCATCATTTTCAAAGTCATGGACAGTTATCTGACCACCCCCATGCCTTATCATCCAGTAACA
+GTCATGCAGAACCTAGAGGAGAAAATGCAGTATTATCTAGTGAAGACTTACACAAGCCTGGGCAAGTTAGCGTACAAC
+TACCCGGTACTAACTATGTTGGGCCTGGCAATGAGCTACAAGCTGGGCCCCCGCAAAGTGCTGTTGACAGTGCTGCAA
+GGATTCATGACTTTAGGTATAGCCAACTGGCTAAGTTGGGAATAAATCCATATACTCATTGGACTGTAGCAGATGAAG
+AGCTTTTAAAAAATATAAAGAATGAAACTGGGTTTCAAGCACAAGTAGTAAAAGACTACTTTACTTTAAAAGGTGCAG
+CTGCCCCTGTGGCCCATTTTCAAGGAAGTTTGCCGGAAGTTCCCGCTTACAACGCCTCAGAAAAATACCCAAGCATGA
+CTTCAGTTAATTCTGCAGAAGCCAGCACTGGTGCAGGAGGGGGGGGCAGTAATCCTGTTAAGAGCATGTGGAGTGAGG
+GGGCCACTTTTAGTGCCAACTCTGTAACTTGTACATTTTCTAGACAGTTTTTAATTCCATATGACCCAGAGCACCATT
+ATAAGGTGTTTTCTCCCGCAGCAAGTAGCTGCCACAATGCCAGTGGAAAGGAGGCAAAGGTTTGCACCATTAGTCCCA
+TAATGGGATACTCAACCCCATGGAGATATTTAGATTTTAATGCTTTAAATTTGTTTTTTTCACCTTTAGAATTTCAGC
+ATTTAATTGAAAACTATGGAAGTATAGCTCCTGATGCTTTAACTGTAACCATATCAGAAATTGCTGTTAAGGATGTTA
+CAGACAAAACTGGAGGGGGAGTACAAGTTACTGACAGCACTACCGGGCGCCTATGCATGTTAGTAGACCATGAATACA
+AGTACCCATATGTGTTAGGGCAAGGTCAGGACACTTTAGCCCCAGAACTTCCTATTTGGGTATACTTTCCCCCTCAAT
+ATGCTTACTTGACAGTAGGAGATGTTAACACACAAGGAATTTCTGGAGACAGCAAAAAATTAGCAAGTGAAGAATCAG
+CATTTTATGTTTTGGAACACAGTTCTTTTCAGCTTTTAGGTACAGGAGGTACAGCAACTATGTCCTATAAGTTTCCTC
+CAGTGCCCCCAGAAAATTTAGAGGGCTGCAGTCAACACTTTTATGAAATGTACAATCCCTTATACGGATCTCGCTTAG
+GGGTCCCTGACACATTAGGAGGTGACCCAAAATTTAGATCTTTAACACATGAAGACCATGCAATTCAGCCCCAAAACT
+TTATGCCAGGGCCACTAGTAAACTCAGTGTCTACAAAGGAGGGAGACAGCTCTAGTACTGGAGCTGCAAAAGCCTTAA
+CAGGCCTTAGCACAGGTACCTCTCAGAACACTAGAATATCCTTACGCCCTGGGCCAGTGTCTCAGCCATATCACCACT
+GGGACACAGATAAATATGTCACAGGAATAAATGCCATTTCTCATGGTCAGACCACATATGGTAATGCTGAAGATAAAG
+AGTATCAGCAA" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 15 ,
+                    data
+                      gene {
+                        locus-tag "EOGNIMBH_00005" } ,
+                    location
+                      int {
+                        from 86 ,
+                        to 1249 ,
+                        strand plus ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_3" } } } ,
+                  {
+                    id
+                      local
+                        id 16 ,
+                    data
+                      gene {
+                        locus-tag "EOGNIMBH_00006" } ,
+                    location
+                      int {
+                        from 1492 ,
+                        to 1737 ,
+                        strand plus ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_3" } } } } } } } ,
+        seq {
+          id {
+            general {
+              db "Prokka" ,
+              tag
+                str "EOGNIMBH_00005" } } ,
+          descr {
+            title "hypothetical protein EOGNIMBH_00005 [Genus species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 387 ,
+            seq-data
+              ncbieaa "MCIKDNKIVKLLLCQNYDPLLVGQHVLKWIDKKCGKKNTLWFYGPPSTGKTNLAM
+AIAKSVPVYGMVNWNNENFPFNDVAGKSLVVWDEGIIKSTIVEAAKAILGGQPTRVDQKMRGSVAVPGVPVVITSNGD
+ITFVVSGNTTTTVHAKALKERMVKLNFTVRCSPDMGLLTEADVQQWLTWCNAQSWDHYENWAINYTFDFPGINADALH
+PDLQTTPIVTDTSISSSGGESSEELSESSFFNLITPGAWNTETPRSSTPIPGTSSGESSVGSPVSSEVVTASWEEAFY
+TPLADQFRELLVGVDYVWDGIRGLPVCCVQHINNSGGGLGLCPHCINVGAWYNGWKFREFTPDLVRCSCHVGASNPFS
+VLTCKKCAYLSGLQSFVDYE" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 17 ,
+                    data
+                      prot {
+                        name {
+                          "hypothetical protein" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 386 ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_00005" } } } } } } } ,
+        seq {
+          id {
+            general {
+              db "Prokka" ,
+              tag
+                str "EOGNIMBH_00006" } } ,
+          descr {
+            title "hypothetical protein EOGNIMBH_00006 [Genus species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 81 ,
+            seq-data
+              ncbieaa "MDSYLTTPMPYHPVTVMQNLEEKMQYYLVKTYTSLGKLAYNYPVLTMLGLAMSYK
+LGPRKVLLTVLQGFMTLGIANWLSWE" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 18 ,
+                    data
+                      prot {
+                        name {
+                          "hypothetical protein" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 80 ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_00006" } } } } } } } } ,
+      annot {
+        {
+          data
+            ftable {
+              {
+                id
+                  local
+                    id 13 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 11 } } ,
+                product
+                  whole
+                    general {
+                      db "Prokka" ,
+                      tag
+                        str "EOGNIMBH_00005" } ,
+                location
+                  int {
+                    from 86 ,
+                    to 1249 ,
+                    strand plus ,
+                    id
+                      general {
+                        db "Prokka" ,
+                        tag
+                          str "EOGNIMBH_3" } } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } } } ,
+              {
+                id
+                  local
+                    id 14 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 11 } } ,
+                product
+                  whole
+                    general {
+                      db "Prokka" ,
+                      tag
+                        str "EOGNIMBH_00006" } ,
+                location
+                  int {
+                    from 1492 ,
+                    to 1737 ,
+                    strand plus ,
+                    id
+                      general {
+                        db "Prokka" ,
+                        tag
+                          str "EOGNIMBH_3" } } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } } } } } } } ,
+    set {
+      class nuc-prot ,
+      descr {
+        source {
+          org {
+            taxname "Genus species" ,
+            orgname {
+              mod {
+                {
+                  subtype strain ,
+                  subname "strain" } } ,
+              gcode 11 } } } ,
+        comment "Annotated using prokka 1.14.6 from
+ https://github.com/tseemann/prokka" ,
+        user {
+          type
+            str "NcbiCleanup" ,
+          data {
+            {
+              label
+                str "method" ,
+              data
+                str "SeriousSeqEntryCleanup" } ,
+            {
+              label
+                str "version" ,
+              data
+                int 8 } ,
+            {
+              label
+                str "month" ,
+              data
+                int 11 } ,
+            {
+              label
+                str "day" ,
+              data
+                int 2 } ,
+            {
+              label
+                str "year" ,
+              data
+                int 2025 } } } ,
+        create-date
+          std {
+            year 2025 ,
+            month 11 ,
+            day 2 } } ,
+      seq-set {
+        seq {
+          id {
+            general {
+              db "Prokka" ,
+              tag
+                str "EOGNIMBH_4" } } ,
+          descr {
+            molinfo {
+              biomol genomic } } ,
+          inst {
+            repr raw ,
+            mol dna ,
+            length 3030 ,
+            seq-data
+              iupacna "AAAGTGCACTAAAACTAGCAATTTATAAAGCAACTAATTTAGTGCCTACTAGTAC
+ATTTTTATTGCATTCAGACTTTGAGCACGTTATGTGTATTAAAGACAATAAAATAGTTAAATTGTTACTTTGTCAAAA
+CTATGACCCCCTATTGGTGGGGCAGCATGTGTTAAAGTGGATTGATAAAAAATGTGGCAAGAAAAATACACTGTGGTT
+TTATGGGCCGCCAAGTACAGGAAAAACAAACTTGGCAATGGCCATTGCTAAAAGTGTTCCAGTATATGGCATGGTTAA
+CTGGAATAATGAAAACTTTCCATTTAATGATGTGGCAGGGAAAAGCTTGGTGGTCTGGGATGAAGGTATTATTAAGTC
+CACAATTGTAGAAGCTGCAAAAGCCATTTTAGGCGGGCAACCTACCAGGGTAGATCAAAAAATGCGTGGAAGTGTAGC
+TGTGCCTGGAGTACCTGTGGTTATAACCAGCAATGGTGACATTACTTTTGTTGTAAGCGGGAACACTACAACAACTGT
+ACATGCTAAAGCCTTAAAAGAGCGCATGGTAAAGTTAAACTTTACTGTAAGATGCAGCCCTGACATGGGGTTACTAAC
+AGAGGCTGATGTACAACAGTGGCTTACATGGTGTAATGCACAAAGCTGGGACCACTATGAAAACTGGGCAATAAACTA
+CACTTTTGATTTCCCTGGAATTAATGCAGATGCCCTCCACCCAGACCTCCAAACCACCCCAATTGTCACAGACACCAG
+TATCAGCAGCAGTGGTGGTGAAAGCTCTGAAGAACTCAGTGAAAGCAGCTTTTTTAACCTCATCACCCCAGGCGCCTG
+GAACACTGAAACCCCGCGCTCTAGTACGCCCATCCCCGGGACCAGTTCAGGAGAATCATTTGTCGGAAGCCCAGTTTC
+CTCCGAAGTTGTAGCTGCATCGTGGGAAGAAGCCTTTTACACACCTTTGGCAGACCAGTTTCGTGAACTGTTAGTTGG
+GGTTGATTATGTGTGGGACGGTGTAAGGGGTTTACCTGTGTGTTGTGTGCAGCATATTAACAATAGTGGGGGAGGCTT
+GGGACTTTGTCCCCATTGCATTAATGTAGGGGCTTGGTATAATGGATGGAAATTTCGAGAATTTACCCCAGATTTGGT
+GCGGTGTAGCTGCCATGTGGGAGCTTCTAATCCCTTTTCTGTGCTAACCTGCAAAAAATGTGCTTACCTGTCTGGATT
+GCAAAGCTTTGTAGATTATGAGTAAAGAAAGTGGCAAATGGTGGGAAAGTGATGATAAATTTGCTAAAGCTGTGTATC
+AGCAATTTGTGGAATTTTATGAAAAGCTTACTGGAACAGACTTAGAGCTTATTCAAATATTAAAAGATCATTACAATA
+TTTCTTTAGATAATCCCCTAGAAAACCCATCCTCTCTGTTTGACTTAGTTGCTCGTATTAAAAATAACCTTAAAAACT
+CTCCAGACTTATATAGTCATCATTTTTAAAGTCATGGACAGTTATCTGACCACCCCCATGCCTTATCATCCAGTAACA
+GTCATGCAGAACCTAGAGGAGAAAATGCAGTATTATCTAGTGAAGACTTACACAAGCCTGGGCAAGTTAGCGTACAAC
+TACCCGGTACTAACTATGTTGGGCCTGGCAATGAGCTACAAGCTGGGCCCCCGCAAAGTGCTGTTGACAGTGCTGCAA
+GGATTCATGACTTTAGGTATAGCCAACTGGCTAAGTTGGGAATAAATCCATATACTCATTGGACTGTAGCAGATGAAG
+AGCTTTTAAAAAATATAAAAAATGAAACTGGGTTTCAAGCACAGGTGGTAAAAGACTACTTTACTTTAAAAGGTGCAG
+CTGCCCCTGTGGCCCATTTTCAAGGAAGTTTGCCGGAAGTTCCCGCTTACAACGCCTCAGAAAAATACCCAAGCATGA
+CTTCAGTTAATTCTGCAGAAGCCAGCACTGGTGCAGGAGGGGGGGGCAGTAATCCTGTTAAAAGCATGTGGAGTGAGG
+GGGCCACTTTTAGTGCCAACTCTGTAACCTGTACATTTCCCAGACAGTTTTTTATTCCTTATGACCCAGAGCACCATT
+ATAAGGTGTTTTCTCCCGCAGCAAGTAGCTGCCACAATGCCAGTGGAAAGGAGGCAAAGGTTTGCACCATTAGTCCCA
+TAATGGGATACTCAACCCCATGGAGATATTTAGATTTTAATGCTTTAAATTTGTTTTTTTCACCTTTAGAGTTTCAGC
+ATTTAATTGAAAACTATGGAAGTATAGCTCCTGATGCTTTAACTGTAACCATATCAGAAATTGCTGTTAAGGATGTTA
+CAGACAAAACTGGAGGGGGAGTACAAGTTACTGACAGCACTACCGGGCGCCTATGCATGTTAGTAGACCATGAATACA
+AGTACCCATATGTGTTAGGGCAAGGTCAGGATACTTTAGCCCCAGAACTTCCTATTTGGGTCTACTTTCCCCCTCAAT
+ATGCTTACTTGACAGTAGGAGATGTTAACACACAAGGAATTTCTGGAGACAGCAAAAAATTAGCAAGTGAAGAATCAG
+CATTTTATGTTTTGGAACACAGTTCTTTTCAGCTTTTAGGTACAGGAGGTACAGCAACTATGTCCTATAAGTTTCCTC
+CAGTGCCCCCAGAAAATTTAGAGGGCTGCAGTCAACACTTTTATGAAATGTACAATCCCTTATACGGATCTCGCTTAG
+GGGTTCCTGACACATTAGGAGGTGACCCAAAATTTAGATCTTTAACACATGAAGACCATGCAATTCAGCCCCAAAACT
+TTATGCCAGGGCCACTAGTAAACTCAGTGTCTACAAAGGAGGGAGACAGCTCTAGTACTGGAGCTGGAAAAGCCTTAA
+CAGGCCTTAGCACAGGTACCTCCCAAAACACTAGAATATCCTTACGCCCTGGGCCAGTGTCTCAGCCATATCACCACT
+GGGACACAGATAAATATGTCACAGGAATAAATGCCATTTCTCATGGTCAGACCACATATGGTAATGGTGAAGATAAAG
+AGTATCAGCAA" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 22 ,
+                    data
+                      gene {
+                        locus-tag "EOGNIMBH_00007" } ,
+                    location
+                      int {
+                        from 86 ,
+                        to 1249 ,
+                        strand plus ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_4" } } } ,
+                  {
+                    id
+                      local
+                        id 23 ,
+                    data
+                      gene {
+                        locus-tag "EOGNIMBH_00008" } ,
+                    location
+                      int {
+                        from 1242 ,
+                        to 1487 ,
+                        strand plus ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_4" } } } ,
+                  {
+                    id
+                      local
+                        id 24 ,
+                    data
+                      gene {
+                        locus-tag "EOGNIMBH_00009" } ,
+                    location
+                      int {
+                        from 1492 ,
+                        to 1737 ,
+                        strand plus ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_4" } } } } } } } ,
+        seq {
+          id {
+            general {
+              db "Prokka" ,
+              tag
+                str "EOGNIMBH_00007" } } ,
+          descr {
+            title "hypothetical protein EOGNIMBH_00007 [Genus species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 387 ,
+            seq-data
+              ncbieaa "MCIKDNKIVKLLLCQNYDPLLVGQHVLKWIDKKCGKKNTLWFYGPPSTGKTNLAM
+AIAKSVPVYGMVNWNNENFPFNDVAGKSLVVWDEGIIKSTIVEAAKAILGGQPTRVDQKMRGSVAVPGVPVVITSNGD
+ITFVVSGNTTTTVHAKALKERMVKLNFTVRCSPDMGLLTEADVQQWLTWCNAQSWDHYENWAINYTFDFPGINADALH
+PDLQTTPIVTDTSISSSGGESSEELSESSFFNLITPGAWNTETPRSSTPIPGTSSGESFVGSPVSSEVVAASWEEAFY
+TPLADQFRELLVGVDYVWDGVRGLPVCCVQHINNSGGGLGLCPHCINVGAWYNGWKFREFTPDLVRCSCHVGASNPFS
+VLTCKKCAYLSGLQSFVDYE" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 25 ,
+                    data
+                      prot {
+                        name {
+                          "hypothetical protein" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 386 ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_00007" } } } } } } } ,
+        seq {
+          id {
+            general {
+              db "Prokka" ,
+              tag
+                str "EOGNIMBH_00008" } } ,
+          descr {
+            title "hypothetical protein EOGNIMBH_00008 [Genus species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 81 ,
+            seq-data
+              ncbieaa "MSKESGKWWESDDKFAKAVYQQFVEFYEKLTGTDLELIQILKDHYNISLDNPLEN
+PSSLFDLVARIKNNLKNSPDLYSHHF" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 26 ,
+                    data
+                      prot {
+                        name {
+                          "hypothetical protein" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 80 ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_00008" } } } } } } } ,
+        seq {
+          id {
+            general {
+              db "Prokka" ,
+              tag
+                str "EOGNIMBH_00009" } } ,
+          descr {
+            title "hypothetical protein EOGNIMBH_00009 [Genus species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 81 ,
+            seq-data
+              ncbieaa "MDSYLTTPMPYHPVTVMQNLEEKMQYYLVKTYTSLGKLAYNYPVLTMLGLAMSYK
+LGPRKVLLTVLQGFMTLGIANWLSWE" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 27 ,
+                    data
+                      prot {
+                        name {
+                          "hypothetical protein" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 80 ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_00009" } } } } } } } } ,
+      annot {
+        {
+          data
+            ftable {
+              {
+                id
+                  local
+                    id 19 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 11 } } ,
+                product
+                  whole
+                    general {
+                      db "Prokka" ,
+                      tag
+                        str "EOGNIMBH_00007" } ,
+                location
+                  int {
+                    from 86 ,
+                    to 1249 ,
+                    strand plus ,
+                    id
+                      general {
+                        db "Prokka" ,
+                        tag
+                          str "EOGNIMBH_4" } } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } } } ,
+              {
+                id
+                  local
+                    id 20 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 11 } } ,
+                product
+                  whole
+                    general {
+                      db "Prokka" ,
+                      tag
+                        str "EOGNIMBH_00008" } ,
+                location
+                  int {
+                    from 1242 ,
+                    to 1487 ,
+                    strand plus ,
+                    id
+                      general {
+                        db "Prokka" ,
+                        tag
+                          str "EOGNIMBH_4" } } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } } } ,
+              {
+                id
+                  local
+                    id 21 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 11 } } ,
+                product
+                  whole
+                    general {
+                      db "Prokka" ,
+                      tag
+                        str "EOGNIMBH_00009" } ,
+                location
+                  int {
+                    from 1492 ,
+                    to 1737 ,
+                    strand plus ,
+                    id
+                      general {
+                        db "Prokka" ,
+                        tag
+                          str "EOGNIMBH_4" } } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } } } } } } } ,
+    set {
+      class nuc-prot ,
+      descr {
+        source {
+          org {
+            taxname "Genus species" ,
+            orgname {
+              mod {
+                {
+                  subtype strain ,
+                  subname "strain" } } ,
+              gcode 11 } } } ,
+        comment "Annotated using prokka 1.14.6 from
+ https://github.com/tseemann/prokka" ,
+        user {
+          type
+            str "NcbiCleanup" ,
+          data {
+            {
+              label
+                str "method" ,
+              data
+                str "SeriousSeqEntryCleanup" } ,
+            {
+              label
+                str "version" ,
+              data
+                int 8 } ,
+            {
+              label
+                str "month" ,
+              data
+                int 11 } ,
+            {
+              label
+                str "day" ,
+              data
+                int 2 } ,
+            {
+              label
+                str "year" ,
+              data
+                int 2025 } } } ,
+        create-date
+          std {
+            year 2025 ,
+            month 11 ,
+            day 2 } } ,
+      seq-set {
+        seq {
+          id {
+            general {
+              db "Prokka" ,
+              tag
+                str "EOGNIMBH_5" } } ,
+          descr {
+            molinfo {
+              biomol genomic } } ,
+          inst {
+            repr raw ,
+            mol dna ,
+            length 3030 ,
+            seq-data
+              iupacna "AAAGTGCACTAAAACTAGCAATTTATAAAGCAACTAATTTAGTGCCTACTAGTAC
+ATTTTTATTGCATTCAGACTTTGAGCACGTTATGTGTATTAAAGACAATAAAATAGTTAAATTGTTACTTTGTCAAAA
+CTATGACCCCCTATTGGTGGGGCAGCATGTGTTAAAGTGGATTGATAAAAAATGTGGCAAGAAAAATACACTGTGGTT
+TTATGGGCCGCCAAGTACAGGAAAAACAAACTTGGCAATGGCCATTGCTAAAAGTGTTCCAGTATATGGCATGGTTAA
+CTGGAATAATGAAAACTTTCCATTTAATGATGTGGCAGGGAAAAGCTTGGTGGTCTGGGATGAAGGTATTATTAAGTC
+CACAATTGTAGAAGCTGCAAAAGCCATTTTAGGCGGGCAACCTACCAGGGTAGATCAAAAAATGCGTGGAAGTGTAGC
+TGTGCCTGGAGTACCTGTGGTTATAACCAGCAATGGTGACATTACTTTTGTTGTAAGCGGGAACACTACAACAACTGT
+ACATGCTAAAGCCTTAAAAGAGCGCATGGTAAAGTTAAACTTTACTGTAAGATGCAGCCCTGACATGGGGTTACTAAC
+AGAGGCTGATGTACAACAGTGGCTTACATGGTGTAATGCACAAAGCTGGGACCACTATGAAAACTGGGCAATAAACTA
+CACTTTTGATTTCCCTGGAATTAATGCAGATGCCCTCCACCCAGACCTCCAAACCACCCCAATTGTCACAGACACCAG
+TATCAGCAGCAGTGGTGGTGAAAGCTCTGAAGAACTCAGTGAAAGCAGCTTTTTTAACCTCATCACCCCAGGCGCCTG
+GAACACTGAAACCCCGCGCTCTAGTACGCCCATCCCCGGGACCAGTTCAGGAGAATCATTTGTCGGAAGCCCAGTTTC
+CTCCGAAGTTGTAGCTGCATCGTGGGAAGAAGCCTTCTACACACCTTTGGCAGACCAGTTTCGTGAACTGTTAGTTGG
+GGTTGATTATGTGTGGGACGGTGTAAGGGGTTTACCTGTGTGTTGTGTGCAGCATATTAACAATAGTGGGGGAGGCTT
+GGGACTTTGTCCCCATTGCATTAATGTAGGGGCTTGGTATAATGGATGGAAATTTCGAGAATTTACCCCAGATTTGGT
+GCGGTGTAGCTGCCATGTGGGAGCTTCTAATCCCTTTTCTGTGCTAACCTGCAAAAAATGTGCTTACCTGTCTGGATT
+GCAAAGCTTTGTAGATTATGAGTAAAGAAAGTGGCAAATGGTGGGAAAGTGATGATAAATTTGCTAAAGCTGTGTATC
+AGCAATTTGTGGAATTTTATGAAAAGCTTACTGGAACAGACTTAGAGCTTATTCAAATATTAAAAGATCATTACAATA
+TTTCTTTAGATAATCCCCTAGAAAACCCATCCTCTCTGTTTGACTTAGTTGCTCGTATTAAAAATAACCTTAAAAACT
+CTCCAGACTTATATAGTCATCATTTTCAAAGTCATGGACAGTTATCTGACCACCCCCATGCCTTATCATCCAGTAACA
+GTCATGCAGAACCTAGAGGAGAAAATGCAGTATTATCTAGTGAAGACTTACACAAGCCTGGGCAAGTTAGCGTACAAC
+TACCCGGTACTAACTATGTTGGGCCTGGCAATGAGCTACAAGCTGGGCCCCCGCAAAGTGCTGTTGACAGTGCTGCAA
+GGATTCATGACTTTAGGTATAGCCAACTGGCTAAGTTGGGAATAAATCCATATACTCATTGGACTGTAGCAGATGAAG
+AGCTTTTAAAAAATATAAAAAATGAAACTGGGTTTCAAGCACAGGTGGTAAAAGACTACTTTACTTTAAAAGGTGCAG
+CTGCCCCTGTGGCCCATTTTCAAGGAAGTTTGCCGGAAGTTCCCGCTTACAACGCCTCAGAAAAATACCCAAGCATGA
+CTTCAGTTAATTCTGCAGAAGCCAGCACTGGTGCAGGAGGGGGGGGCAGTAATCCTGTTAAAAGCATGTGGAGTGAGG
+GGGCCACTTTTAGTGCCAACTCTGTAACCTGTACATTTTCCAGACAGTTTTTAATTCCATATGACCCAGAGCACCATT
+ATAAGGTGTTTTCTCCCGCAGCAAGTAGCTGCCACAATGCCAGTGGAAAGGAGGCAAAGGTTTGCACCATTAGTCCCA
+TAATGGGATACTCAACCCCATGGAGATATTTAGATTTTAATGCTTTAAATTTGTTTTTTTCACCTTTAGAGTTTCAGC
+ATTTAATTGAAAACTATGGAAGTATAGCTCCTGATGCTTTAACTGTAACCATATCAGAAATTGCTGTTAAGGATGTTA
+CAGACAAAACTGGAGGGGGAGTACAAGTTACTGACAGCACTACCGGGCGCCTATGCATGTTAGTAGACCATGAATACA
+AGTACCCATATGTGTTAGGGCAAGGTCAGGATACTTTAGCCCCAGAACTTCCTATTTGGGTCTACTTTCCCCCTCAAT
+ATGCTTACTTGACAGTAGGAGATGTTAACACACAAGGAATTTCTGGAGACAGCAAAAAATTAGCAAGTGAAGAATCAG
+CATTTTATGTTTTGGAACACAGTTCTTTTCAGCTTTTAGGTACAGGAGGTACAGCAACTATGTCCTATAAGTTTCCTC
+CAGTGCCCCCAGAAAATTTAGAGGGCTGCAGTCAACACTTTTATGAAATGTACAATCCCTTATACGGATCTCGCTTAG
+GGGTTCCTGACACATTAGGAGGTGACCCAAAATTTAGATCTTTAACACATGAAGACCATGCAATTCAGCCCCAAAACT
+TTATGCCAGGGCCACTAGTAAACTCAGTGTCTACAAAGGAGGGAGACAGCTCTAGTACTGGAGCTGGAAAAGCCTTAA
+CAGGCCTTAGCACAGGTACCTCCCAAAACACTAGAATATCCTTACGCCCTGGGCCAGTGTCTCAGCCATATCACCACT
+GGGACACAGATAAATATGTCACAGGAATAAATGCCATTTCTCATGGTCAGACCACATATGGTAATGGTGAAGATAAAG
+AGTATCAGCAA" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 30 ,
+                    data
+                      gene {
+                        locus-tag "EOGNIMBH_00010" } ,
+                    location
+                      int {
+                        from 86 ,
+                        to 1249 ,
+                        strand plus ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_5" } } } ,
+                  {
+                    id
+                      local
+                        id 31 ,
+                    data
+                      gene {
+                        locus-tag "EOGNIMBH_00011" } ,
+                    location
+                      int {
+                        from 1492 ,
+                        to 1737 ,
+                        strand plus ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_5" } } } } } } } ,
+        seq {
+          id {
+            general {
+              db "Prokka" ,
+              tag
+                str "EOGNIMBH_00010" } } ,
+          descr {
+            title "hypothetical protein EOGNIMBH_00010 [Genus species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 387 ,
+            seq-data
+              ncbieaa "MCIKDNKIVKLLLCQNYDPLLVGQHVLKWIDKKCGKKNTLWFYGPPSTGKTNLAM
+AIAKSVPVYGMVNWNNENFPFNDVAGKSLVVWDEGIIKSTIVEAAKAILGGQPTRVDQKMRGSVAVPGVPVVITSNGD
+ITFVVSGNTTTTVHAKALKERMVKLNFTVRCSPDMGLLTEADVQQWLTWCNAQSWDHYENWAINYTFDFPGINADALH
+PDLQTTPIVTDTSISSSGGESSEELSESSFFNLITPGAWNTETPRSSTPIPGTSSGESFVGSPVSSEVVAASWEEAFY
+TPLADQFRELLVGVDYVWDGVRGLPVCCVQHINNSGGGLGLCPHCINVGAWYNGWKFREFTPDLVRCSCHVGASNPFS
+VLTCKKCAYLSGLQSFVDYE" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 32 ,
+                    data
+                      prot {
+                        name {
+                          "hypothetical protein" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 386 ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_00010" } } } } } } } ,
+        seq {
+          id {
+            general {
+              db "Prokka" ,
+              tag
+                str "EOGNIMBH_00011" } } ,
+          descr {
+            title "hypothetical protein EOGNIMBH_00011 [Genus species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 81 ,
+            seq-data
+              ncbieaa "MDSYLTTPMPYHPVTVMQNLEEKMQYYLVKTYTSLGKLAYNYPVLTMLGLAMSYK
+LGPRKVLLTVLQGFMTLGIANWLSWE" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 33 ,
+                    data
+                      prot {
+                        name {
+                          "hypothetical protein" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 80 ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_00011" } } } } } } } } ,
+      annot {
+        {
+          data
+            ftable {
+              {
+                id
+                  local
+                    id 28 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 11 } } ,
+                product
+                  whole
+                    general {
+                      db "Prokka" ,
+                      tag
+                        str "EOGNIMBH_00010" } ,
+                location
+                  int {
+                    from 86 ,
+                    to 1249 ,
+                    strand plus ,
+                    id
+                      general {
+                        db "Prokka" ,
+                        tag
+                          str "EOGNIMBH_5" } } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } } } ,
+              {
+                id
+                  local
+                    id 29 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 11 } } ,
+                product
+                  whole
+                    general {
+                      db "Prokka" ,
+                      tag
+                        str "EOGNIMBH_00011" } ,
+                location
+                  int {
+                    from 1492 ,
+                    to 1737 ,
+                    strand plus ,
+                    id
+                      general {
+                        db "Prokka" ,
+                        tag
+                          str "EOGNIMBH_5" } } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } } } } } } } ,
+    set {
+      class nuc-prot ,
+      descr {
+        source {
+          org {
+            taxname "Genus species" ,
+            orgname {
+              mod {
+                {
+                  subtype strain ,
+                  subname "strain" } } ,
+              gcode 11 } } } ,
+        comment "Annotated using prokka 1.14.6 from
+ https://github.com/tseemann/prokka" ,
+        user {
+          type
+            str "NcbiCleanup" ,
+          data {
+            {
+              label
+                str "method" ,
+              data
+                str "SeriousSeqEntryCleanup" } ,
+            {
+              label
+                str "version" ,
+              data
+                int 8 } ,
+            {
+              label
+                str "month" ,
+              data
+                int 11 } ,
+            {
+              label
+                str "day" ,
+              data
+                int 2 } ,
+            {
+              label
+                str "year" ,
+              data
+                int 2025 } } } ,
+        create-date
+          std {
+            year 2025 ,
+            month 11 ,
+            day 2 } } ,
+      seq-set {
+        seq {
+          id {
+            general {
+              db "Prokka" ,
+              tag
+                str "EOGNIMBH_6" } } ,
+          descr {
+            molinfo {
+              biomol genomic } } ,
+          inst {
+            repr raw ,
+            mol dna ,
+            length 3029 ,
+            seq-data
+              iupacna "AAAGTGCACTAAAACTAGCAATTTATAAAGCAACTAATTTAGTGCCTACTAGTAC
+ATTTTTATTGCATTCAGACTTTGAGCACGTTATGTGTATTAAAGACAATAAAATAGTTAAATTGTTACTTTGTCAAAA
+CTATGACCCCCTATTGGTGGGGCAGCATGTGTTAAAGTGGATTGATAAAAAATGTGGCAAGAAAAATACACTGTGGTT
+TTATGGGCCGCCAAGTACAGGAAAAACAAACTTGGCAATGGCCATTGCTAAAAGTGTTCCAGTATATGGCATGGTTAA
+CTGGAATAATGAAAACTTTCCATTTAATGATGTGGCAGGGAAAAGCTTGGTGGTCTGGGATGAAGGTATTATTAAGTC
+CACAATTGTAGAAGCTGCAAAAGCCATTTTAGGCGGGCAACCTACCAGGGTAGATCAAAAAATGCGTGGAAGTGTAGC
+TGTGCCTGGAGTACCTGTGGTTATAACCAGCAATGGTGACATTACTTTTGTTGTAAGCGGGAACACTACAACAACTGT
+ACATGCTAAAGCCTTAAAAGAGCGCATGGTAAAGTTAAACTTTACTGTAAGATGCAGCCCTGACATGGGGTTACTAAC
+AGAGGCTGATGTACAACAGTGGCTTACATGGTGTAATGCACAAAGCTGGGACCACTATGAAAACTGGGCAATAAACTA
+CACTTTTGATTTCCCTGGAATTAATGCAGATGCCCTCCACCCAGACCTCCAAACCACCCCAATTGTCACAGACACCAG
+TATCAGCAGCAGTGGTGGTGAAAGCTCTGAAGAACTCAGTGAAAGCAGCTTTTTTAACCTCATCACCCCAGGCGCCTG
+GAACACTGAAACCCCGCGCTCTAGTACGCCCATCCCCGGGACCAGTTCAGGAGAATCATTTGTCGGAAGCCCAGTTTC
+CTCCGAAGTTGTAGCTGCATCGTGGGAAGAAGCCTTCTACACACCTTTGGCAGACCAGTTTCGTGAACTGTTAGTTGG
+GGTTGATTATGTGTGGGACGGTGTAAGGGGTTTACCTGTGTGTTGTGTGCAGCATATTAACAATAGTGGGGGAGGCTT
+GGGACTTTGTCCCCATTGCATTAATGTAGGGGCTTGGTATAATGGATGGAAATTTCGAGAATTTACCCCAGATTTGGT
+GCGGTGTAGCTGCCATGTGGGAGCTTCTAATCCCTTTTCTGTGCTAACCTGCAAAAAATGTGCTTACCTGTCTGGATT
+GCAAAGCTTTGTAGATTATGAGTAAAGAAAGTGGCAAATGGTGGGAAAGTGATGATAAATTTGCTAAAGCTGTGTATC
+AGCAATTTGTGGAATTTTATGAAAAGCTTACTGGAACAGACTTAGAGCTTATTCAAATATTAAAAGATCATTACAATA
+TTTCTTTAGATAATCCCCTAGAAAACCCATCCTCTCTGTTTGACTTAGTTGCTCGTATTAAAAATAACCTTAAAAACT
+CTCCAGACTTATATAGTCATCATTTTCAAAGTCATGGACAGTTATCTGACCACCCCCATGCCTTATCATCCAGTAACA
+GTCATGCAGAACCTAGAGGAGAAAATGCAGTATTATCTAGTGAAGACTTACACAAGCCTGGGCAAGTTAGCGTACAAC
+TACCCGGTACTAACTATGTTGGGCCTGGCAATGAGCTACAAGCTGGGCCCCCGCAAAGTGCTGTTGACAGTGCTGCAA
+GGATTCATGACTTTAGGTATAGCCAACTGGCTAAGTTGGGAATAAATCCATATACTCATTGGACTGTAGCAGATGAAG
+AGCTTTTAAAAAATATAAAAAATGAAACTGGGTTTCAAGCACAGGTGGTAAAAGACTACTTTACTTTAAAAGGTGCAG
+CTGCCCCTGTGGCCCATTTTCAAGGAAGTTTGCCGGAAGTTCCCGCTTACAACGCCTCAGAAAAATACCCAAGCATGA
+CTTCAGTTAATTCTGCAGAAGCCAGCACTGGTGCAGGAGGGGGGGGCAGTAATCCTGTTAAAAGCATGTGGAGTGAGG
+GGGCCACTTTTAGTGCCAACTCTGTAACCTGTACATTTTCCAGACAGTTTTAATTCCATATGACCCAGAGCACCATTA
+TAAGGTGTTTTCTCCCGCAGCAAGTAGCTGCCACAATGCCAGTGGAAAGGAGGCAAAGGTTTGCACCATTAGTCCCAT
+AATGGGATACTCAACCCCATGGAGATATTTAGATTTTAATGCTTTAAATTTGTTTTTTTCACCTTTAGAGTTTCAGCA
+TTTAATTGAAAACTATGGAAGTATAGCTCCTGATGCTTTAACTGTAACCATATCAGAAATTGCTGTTAAGGATGTTAC
+AGACAAAACTGGAGGGGGAGTACAAGTTACTGACAGCACTACCGGGCGCCTATGCATGTTAGTAGACCATGAATACAA
+GTACCCATATGTGTTAGGGCAAGGTCAGGATACTTTAGCCCCAGAACTTCCTATTTGGGTCTACTTTCCCCCTCAATA
+TGCTTACTTGACAGTAGGAGATGTTAACACACAAGGAATTTCTGGAGACAGCAAAAAATTAGCAAGTGAAGAATCAGC
+ATTTTATGTTTTGGAACACAGTTCTTTTCAGCTTTTAGGTACAGGAGGTACAGCAACTATGTCCTATAAGTTTCCTCC
+AGTGCCCCCAGAAAATTTAGAGGGCTGCAGTCAACACTTTTATGAAATGTACAATCCCTTATACGGATCTCGCTTAGG
+GGTTCCTGACACATTAGGAGGTGACCCAAAATTTAGATCTTTAACACATGAAGACCATGCAATTCAGCCCCAAAACTT
+TATGCCAGGGCCACTAGTAAACTCAGTGTCTACAAAGGAGGGAGACAGCTCTAGTACTGGAGCTGGAAAAGCCTTAAC
+AGGCCTTAGCACAGGTACCTCCCAAAACACTAGAATATCCTTACGCCCTGGCCAAGTGTCTCAGCCATATCACCACTG
+GGACACAGATAAATATGTCACAGGAATAAATGCCATTTCTCATGGTCAGACCACATATGGTAATGGTGAAGATAAGAA
+GTATCAGCAA" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 36 ,
+                    data
+                      gene {
+                        locus-tag "EOGNIMBH_00012" } ,
+                    location
+                      int {
+                        from 86 ,
+                        to 1249 ,
+                        strand plus ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_6" } } } ,
+                  {
+                    id
+                      local
+                        id 37 ,
+                    data
+                      gene {
+                        locus-tag "EOGNIMBH_00013" } ,
+                    location
+                      int {
+                        from 1242 ,
+                        to 2057 ,
+                        strand plus ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_6" } } } } } } } ,
+        seq {
+          id {
+            general {
+              db "Prokka" ,
+              tag
+                str "EOGNIMBH_00012" } } ,
+          descr {
+            title "hypothetical protein EOGNIMBH_00012 [Genus species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 387 ,
+            seq-data
+              ncbieaa "MCIKDNKIVKLLLCQNYDPLLVGQHVLKWIDKKCGKKNTLWFYGPPSTGKTNLAM
+AIAKSVPVYGMVNWNNENFPFNDVAGKSLVVWDEGIIKSTIVEAAKAILGGQPTRVDQKMRGSVAVPGVPVVITSNGD
+ITFVVSGNTTTTVHAKALKERMVKLNFTVRCSPDMGLLTEADVQQWLTWCNAQSWDHYENWAINYTFDFPGINADALH
+PDLQTTPIVTDTSISSSGGESSEELSESSFFNLITPGAWNTETPRSSTPIPGTSSGESFVGSPVSSEVVAASWEEAFY
+TPLADQFRELLVGVDYVWDGVRGLPVCCVQHINNSGGGLGLCPHCINVGAWYNGWKFREFTPDLVRCSCHVGASNPFS
+VLTCKKCAYLSGLQSFVDYE" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 38 ,
+                    data
+                      prot {
+                        name {
+                          "hypothetical protein" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 386 ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_00012" } } } } } } } ,
+        seq {
+          id {
+            general {
+              db "Prokka" ,
+              tag
+                str "EOGNIMBH_00013" } } ,
+          descr {
+            title "hypothetical protein EOGNIMBH_00013 [Genus species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 271 ,
+            seq-data
+              ncbieaa "MSKESGKWWESDDKFAKAVYQQFVEFYEKLTGTDLELIQILKDHYNISLDNPLEN
+PSSLFDLVARIKNNLKNSPDLYSHHFQSHGQLSDHPHALSSSNSHAEPRGENAVLSSEDLHKPGQVSVQLPGTNYVGP
+GNELQAGPPQSAVDSAARIHDFRYSQLAKLGINPYTHWTVADEELLKNIKNETGFQAQVVKDYFTLKGAAAPVAHFQG
+SLPEVPAYNASEKYPSMTSVNSAEASTGAGGGGSNPVKSMWSEGATFSANSVTCTFSRQF" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 39 ,
+                    data
+                      prot {
+                        name {
+                          "hypothetical protein" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 270 ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_00013" } } } } } } } } ,
+      annot {
+        {
+          data
+            ftable {
+              {
+                id
+                  local
+                    id 34 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 11 } } ,
+                product
+                  whole
+                    general {
+                      db "Prokka" ,
+                      tag
+                        str "EOGNIMBH_00012" } ,
+                location
+                  int {
+                    from 86 ,
+                    to 1249 ,
+                    strand plus ,
+                    id
+                      general {
+                        db "Prokka" ,
+                        tag
+                          str "EOGNIMBH_6" } } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } } } ,
+              {
+                id
+                  local
+                    id 35 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 11 } } ,
+                product
+                  whole
+                    general {
+                      db "Prokka" ,
+                      tag
+                        str "EOGNIMBH_00013" } ,
+                location
+                  int {
+                    from 1242 ,
+                    to 2057 ,
+                    strand plus ,
+                    id
+                      general {
+                        db "Prokka" ,
+                        tag
+                          str "EOGNIMBH_6" } } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } } } } } } } ,
+    set {
+      class nuc-prot ,
+      descr {
+        source {
+          org {
+            taxname "Genus species" ,
+            orgname {
+              mod {
+                {
+                  subtype strain ,
+                  subname "strain" } } ,
+              gcode 11 } } } ,
+        comment "Annotated using prokka 1.14.6 from
+ https://github.com/tseemann/prokka" ,
+        user {
+          type
+            str "NcbiCleanup" ,
+          data {
+            {
+              label
+                str "method" ,
+              data
+                str "SeriousSeqEntryCleanup" } ,
+            {
+              label
+                str "version" ,
+              data
+                int 8 } ,
+            {
+              label
+                str "month" ,
+              data
+                int 11 } ,
+            {
+              label
+                str "day" ,
+              data
+                int 2 } ,
+            {
+              label
+                str "year" ,
+              data
+                int 2025 } } } ,
+        create-date
+          std {
+            year 2025 ,
+            month 11 ,
+            day 2 } } ,
+      seq-set {
+        seq {
+          id {
+            general {
+              db "Prokka" ,
+              tag
+                str "EOGNIMBH_7" } } ,
+          descr {
+            molinfo {
+              biomol genomic } } ,
+          inst {
+            repr raw ,
+            mol dna ,
+            length 3030 ,
+            seq-data
+              iupacna "AAAGTGCACTAAAACTAGCAATTTATAAAGCAACTAATTTAGTGCCTACTAGCAC
+ATTTTTATTGCATACAGACTTTGAGCAGGTTCTGTGTATTAAAGACAATAAAATTGTTAAATTGTTACTTTGTCAAAA
+CTATGACCCCCTATTGGTGGGGCAGCATGTGTTAAAGTGGATTGATAAAAAATGTGGCAAGAAAAATACACTGTGGTT
+TTATGGGCCGCCAAGTACAGGAAAAACAAACTTGGCAATGGCCATTGCTAAAAGTGTTCCAGTATATGGCATGGTTAA
+CTGGAATAATGAAAACTTTCCATTTAATGATGTAGCAGGGAAAAGCTTGGTGGTCTGGGATGAAGGTATTATTAAGTC
+TACAATTGTAGAAGCTGCAAAAGCCATTTTAGGCGGGCAACCTACCAGGGTAGATCAAAAAATGCGTGGAAGTGTAGC
+TGTGCCTGGAGTACCTGTGGTTATAACCAGCAATGGTGACATTACTTTTGTTGTAAGCGGGAACACTACAACAACTGT
+ACATGCTAAAGCCTTAAAAGAGCGCATGGTAAAGTTAAACTTTACTGTAAGATGCAGCCCTGACATGGGGTTACTAAC
+AGAGGCTGATGTACAACAGTGGCTTACATGGTGTAATGCACAAAGCTGGGACCACTATGAAAACTGGGCAATAAACTA
+CACTTTTGATTTCCCTGGAATTAATGCAGATGCCCTCCACCCAGACCTCCAAACCACCCCAATTGTCACAGACACCAG
+TATCAGCAGCAGTGGTGGTGAAAGCTCTGAAGAACTCAGTGAAAGCAGCTTTTTTAACCTCATCACCCCAGGCGCCTG
+GAACACTGAAACCCCGCGCTCTAGTACGCCCATCCCCGGGACCAGTTCAGGAGAATCATCTGTCGGAAGCCCAGTTTC
+CTCCGAAGTTGTAGCTGCATCGTGGGAAGAAGCCTTCTACACACCTTTGGCAGACCAGTTTCGTGAACTGTTAGTTGG
+GGTTGATTATGTGTGGGACGGTGTAAGGGGATTACCTGTGTGTTGTGTGCAGCATATTAACAATAGTGGGGGAGGCTT
+GGGACTTTGTCCCCATTGCATTAATGTAGGGGCTTGGTATAATGGATGGAAATTTCGAGAATTTACCCCAGATTTGGT
+GCGGTGTAGCTGCCATGTGGGAGCTTCTAATCCCTTTTCTGTGCTAACCTGCAAAAAATGTGCTTACCTGTCTGGATT
+GCAAAGCTTTGTAGATTATGAGTAAAGAAAGTGGCAAATGGTGGGAAAGTGATGACAAATTTGCTAAAGCTGTGTATC
+GGCAGTTTGTGGAATTTTATGAAAAGCTTACTGGAACAGACTTAGAGCTTATTCAAATATTAAAAGATCATTACAATA
+TTTCTTTAGATAATCCCCTAGAAAACCCATCCTCTCTGTTTGACTTAGTTACTCGTATTAAAAATAACCTTAAAAACT
+CTCCAGACTTATATAGTCATCATTTTCAAAGTCATGGACAGTTATCTGACCACCCCCATGCCTTATCATCCAGTAACA
+GTCATGCAGAACCTAGAGGAGAAAATGCAGTATTATCTAGTGAAGACTTACACAAGCCTGGGCAAGTTAGCGTACAAC
+TACCCGGTACTAACTATGTTGGGCCTGGCAATGAGCTACAAGCTGGGCCCCCGCAAAGTGCTGTTGACAGTGCTGCAA
+GGATTCATGACTTTAGGTATAGCCAACTGGCTAAGTTGGGAATAAATCCATATACTCATTGGACTGTAGCAGATGAAG
+AGCTTTTAAAAAATATAAAAAATGAAACTGGGTTTCAAGCACAAGTAGTAAAAGACTACTTTACTTTAAAAGGTGCAG
+CTGCCCCTGTGGCTCATTTTCAAGGAAGTTTGCCGGAAGTTCCCGCTTACAACGCCTCAGAAAAATACCCAAGCATGA
+CTTCAGTTAATTCTGCAGAAGCCAGCACTGGTGCAGGAGGGGGGGGCAGTAATCCTGTTAAGAGCATGTGGATCGAGG
+GGGCCACTTTTAGTGCCAACTCTGTAACTTGTACATTTTGTAGACAGTTTTTAATTCCATATGAACCAGAGCACCATT
+ATAAAGTGTTTTCTCCCGCAGCAAGTAGCTGCCACAATGCCAGTGGAAAGGAGGCAAAGGTTTGCACCATTAGTCCCA
+TAATGGGATACTCAACCCCATGGAGATATTTAGATTTTAATGCTTTAAATTTGTTTTTTTCACCTTTAGAATTTCAGC
+ATTTAGTTGAAAACTATGGAAGTATAGCTCCTGATGCTTTAACTGTAACCATATCAGAAATTGCTGTTAAGGATGTTA
+CAGACAAAACTGGAGGGGGAGTACAAGTTACTGACAGCACTACCGGGCGCCTATGCGTGTTAGTAGACCATGAATACA
+AGTACCCATATGTGTTAGGGCAAGGTCAGGACACTTTAGCCCCAGAACTTCCTATTTGGGTATACTTTCCCCCTCAAT
+ATGCTTACTTGACAGTAGGAGATGTTAACACACAAGGAATTTCTGGAGACAGCAAAAAATTAGCCAGTGAAGAATCAG
+CATTTTATGTTTTGGAACACAGTTCTTTTCAGCTTTTAGGTACAGGAGGTACAGCAACTATGTCCTATAAGTTTCCTC
+CAGTGCCCCCAGAAAATTTAGAGGGCTGCAGTCAACACTTTTATGAAATGTACAATCCCTTATACGGATCTCGCTTAG
+GGGTCCCTGACACATTAGGAGGTGACCCAAAATTTAGATCTTTAACACATGAAGACCATGCAATTCAGCCCCAAAACT
+TTATGCCAGGGCCACTAGTAAACTCAGTGTCTACAAAGGAGGGAGACAGCTCTAGTACTGGAGCTGCAAAAGCCTTAA
+CAGGCCTTAGCACAGGTACCTCTCAGAACACTAGAATATCCTTACGCCCTGGGCCAGTGTCTCAGCCATATCACCACT
+GGGACACAGATAAATATGTCACAGGAATAAATGCCATTTCTCATGATCAGACCACATATGGTGATGCGGAAGATAAAG
+AGTATCAGCAA" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 42 ,
+                    data
+                      gene {
+                        locus-tag "EOGNIMBH_00014" } ,
+                    location
+                      int {
+                        from 41 ,
+                        to 1249 ,
+                        strand plus ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_7" } } } ,
+                  {
+                    id
+                      local
+                        id 43 ,
+                    data
+                      gene {
+                        locus-tag "EOGNIMBH_00015" } ,
+                    location
+                      int {
+                        from 1492 ,
+                        to 1737 ,
+                        strand plus ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_7" } } } } } } } ,
+        seq {
+          id {
+            general {
+              db "Prokka" ,
+              tag
+                str "EOGNIMBH_00014" } } ,
+          descr {
+            title "hypothetical protein EOGNIMBH_00014 [Genus species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 402 ,
+            seq-data
+              ncbieaa "MPTSTFLLHTDFEQVLCIKDNKIVKLLLCQNYDPLLVGQHVLKWIDKKCGKKNTL
+WFYGPPSTGKTNLAMAIAKSVPVYGMVNWNNENFPFNDVAGKSLVVWDEGIIKSTIVEAAKAILGGQPTRVDQKMRGS
+VAVPGVPVVITSNGDITFVVSGNTTTTVHAKALKERMVKLNFTVRCSPDMGLLTEADVQQWLTWCNAQSWDHYENWAI
+NYTFDFPGINADALHPDLQTTPIVTDTSISSSGGESSEELSESSFFNLITPGAWNTETPRSSTPIPGTSSGESSVGSP
+VSSEVVAASWEEAFYTPLADQFRELLVGVDYVWDGVRGLPVCCVQHINNSGGGLGLCPHCINVGAWYNGWKFREFTPD
+LVRCSCHVGASNPFSVLTCKKCAYLSGLQSFVDYE" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 44 ,
+                    data
+                      prot {
+                        name {
+                          "hypothetical protein" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 401 ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_00014" } } } } } } } ,
+        seq {
+          id {
+            general {
+              db "Prokka" ,
+              tag
+                str "EOGNIMBH_00015" } } ,
+          descr {
+            title "hypothetical protein EOGNIMBH_00015 [Genus species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 81 ,
+            seq-data
+              ncbieaa "MDSYLTTPMPYHPVTVMQNLEEKMQYYLVKTYTSLGKLAYNYPVLTMLGLAMSYK
+LGPRKVLLTVLQGFMTLGIANWLSWE" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 45 ,
+                    data
+                      prot {
+                        name {
+                          "hypothetical protein" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 80 ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_00015" } } } } } } } } ,
+      annot {
+        {
+          data
+            ftable {
+              {
+                id
+                  local
+                    id 40 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 11 } } ,
+                product
+                  whole
+                    general {
+                      db "Prokka" ,
+                      tag
+                        str "EOGNIMBH_00014" } ,
+                location
+                  int {
+                    from 41 ,
+                    to 1249 ,
+                    strand plus ,
+                    id
+                      general {
+                        db "Prokka" ,
+                        tag
+                          str "EOGNIMBH_7" } } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } } } ,
+              {
+                id
+                  local
+                    id 41 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 11 } } ,
+                product
+                  whole
+                    general {
+                      db "Prokka" ,
+                      tag
+                        str "EOGNIMBH_00015" } ,
+                location
+                  int {
+                    from 1492 ,
+                    to 1737 ,
+                    strand plus ,
+                    id
+                      general {
+                        db "Prokka" ,
+                        tag
+                          str "EOGNIMBH_7" } } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } } } } } } } ,
+    set {
+      class nuc-prot ,
+      descr {
+        source {
+          org {
+            taxname "Genus species" ,
+            orgname {
+              mod {
+                {
+                  subtype strain ,
+                  subname "strain" } } ,
+              gcode 11 } } } ,
+        comment "Annotated using prokka 1.14.6 from
+ https://github.com/tseemann/prokka" ,
+        user {
+          type
+            str "NcbiCleanup" ,
+          data {
+            {
+              label
+                str "method" ,
+              data
+                str "SeriousSeqEntryCleanup" } ,
+            {
+              label
+                str "version" ,
+              data
+                int 8 } ,
+            {
+              label
+                str "month" ,
+              data
+                int 11 } ,
+            {
+              label
+                str "day" ,
+              data
+                int 2 } ,
+            {
+              label
+                str "year" ,
+              data
+                int 2025 } } } ,
+        create-date
+          std {
+            year 2025 ,
+            month 11 ,
+            day 2 } } ,
+      seq-set {
+        seq {
+          id {
+            general {
+              db "Prokka" ,
+              tag
+                str "EOGNIMBH_8" } } ,
+          descr {
+            molinfo {
+              biomol genomic } } ,
+          inst {
+            repr raw ,
+            mol dna ,
+            length 3030 ,
+            seq-data
+              iupacna "AAAGTGCACTAAAACTAGCAATTTATAAAGCAACTAATTTAGTGCCTACTAGCAC
+ATTTTTATTGCATACAGACTTTGAGCAGGTTATGTGTATTAAAGACAATAAAATTGTTAAATTGTTACTTTGTCAAAA
+CTATGACCCCCTATTGGTGGGGCAGCATGTGTTAAAGTGGATTGATAAAAAATGTGGCAAGAAAAATACACTGTGGTT
+TTATGGGCCGCCAAGTACAGGAAAAACAAACTTGGCAATGGCCATTGCTAAAAGTGTTCCAGTATATGGTATGGTTAA
+CTGGAATAATGAAAACTTTCCATTTAATGATGTAGCAGGGAAAAGCTTGGTGGTCTGGGATGAAGGTATTATTAAGTC
+TACAATTGTAGAAGCTGCAAAAGCCATTTTAGGCGGGCAACCTACCAGGGTAGATCAAAAAATGCGTGGAAGTGTAGC
+TGTGCCTGGAGTACCTGTGGTTATAACCAGCAATGGTGACATTACTTTTGTTGTAAGCGGGAACACTACAACAACTGT
+ACATGCTAAAGCCTTAAAAGAGCGCATGGTAAAGTTAAACTTTACTGTAAGATGCAGCCCTGACATGGGGTTACTAAC
+AGAGGCTGATGTACAACAGTGGCTTACATGGTGTAATGCACAAAGCTGGGACCACTATGAAAACTGGGCAATAAACTA
+CACTTTTGATTTCCCTGGAATTAATGCAGATGCCCTCCACCCAGACCTCCAAACCACCCCAATTGTCACAGACACCAG
+TATCAGCAGCAGTGGTGGTGAAAGCTCTGAAGAACTCAGTGAAAGCAGCTTTTTTAACCTCATCACCCCAGGCGCCTG
+GAACACTGAAACCCCGCGCTCTAGTACGCCCATCCCCGGGACCAGTTCAGGAGAATCATCTGTCGGAAGCCCAGTTTC
+CTCCGAAGTTGTAGCTGCATCGTGGGAAGAAGCCTTCTACACACCTTTGGCAGACCAGTTTCGTGAACTGTTAGTTGG
+GGTTGATTATGTGTGGGACGGTGTAAGGGGTTTACCTGTGTGTTGTGTGCAGCATATTAACAATAGTGGGGGAGGCTT
+GGGACTTTGTCCCCATTGCATTAATGTAGGGGCTTGGTATAATGGATGGAAATTTCGAGAATTTACCCCAGATTTGGT
+GCGGTGTAGCTGCCATGTGGGAGCTTCTAATCCCTTTTCTGTGCTAACCTGCAAAAAATGTGCTTACCTGTCTGGATT
+GCAAAGCTTTGTAGATTATGAGTAAAGAAAGTGGCAAATGGTGGGAAAGTGATGATAAATTTGCTAAAGCTGTGTATC
+AGCAGTTTGTGGAATTTTATGAAAAGCTTACTGGAACAGACTTAGAGCTTATTCAAATATTAAAAGATCATTACAATA
+TTTCTTTAGATAATCCCCTAGAAAACCCATCCTCTCTGTTTGACTTAGTTGCTCGTATTAAAAATAACCTTAAAAACT
+CTCCAGACTTATATAGTCATCATTTTCAAAGTCATGGACAGTTATCTGACCACCCCCATGCCTTATCATCCAGTAACA
+GTCATGCAGAACCTAGAGGAGAAAATGCAGTATTATCTAGTGAAGACTTACACAAGCCTGGGCAAGTTAGCGTACAAC
+TACCCGGTACTAACTATGTTGGGCCTGGCAATGAGCTACAAGCTGGGCCCCCGCAAAGTGCTGTTGACAGTGCTGCAA
+GGATTCATGACTTTAGGTATAGCCAACTGGCTAAGTTGGGAATAAATCCATATACTCATTGGACTGTAGCAGATGAAG
+AGCTTTTAAAAAATATAAAAAATGAAACTGGGTTTCAAGCACAAGTAGTAAAAGACTACTTTACTTTAAAAGGTGCAG
+CTGCCCCTGTGGCCCATTTTCAAGGAAGTTTGCCGGAAGTTCCCGCTTACAACGCCTCAGAAAAATACCCAAGCATGA
+CTTCAGTTAATTCTGCAGAAGCCAGCACTGGTGCAGGAGGGGGGGGCAGTAATCCTGTTAAGAGCATGTGGAGTGAGG
+GGGCCACTTTTAGTGCCAACTCTGTAACTTGTACATTTTCTAGACAGTTTTTAATTCCATATGACCCAGAGCACCATT
+ATAAGGTGTTTTCTCCCGCAGCAAGTAGCTGCCACAATGCCAGTGGAAAGGAGGCAAAGGTTTGCACCATTAGTCCCA
+TAATGGGATACTCAACCCCATGGAGATATTTAGATTTTAATGCTTTAAATTTGTTTTTTTCACCTTTAGAATTTCAGC
+ATTTAATTGAAAACTATGGAAGTATAGCTCCTGATGCTTTAACTGTAACCATATCAGAAATTGCTGTTAAGGATGTTA
+CAGACAAAACTGGAGGGGGAGTACAAGTTACTGACAGCACTACCGGGCGCCTATGCATGTTAGTAGACCATGAATACA
+AGTACCCATATGTGTTAGGGCAAGGTCAGGACACTTTAGCCCCAGAACTTCCTATTTGGGTATACTTTCCCCCTCAAT
+ATGCTTACTTGACAGTAGGAGATGTTAACACACAAGGAATTTCTGGAGACAGCAAAAAATTAGCAAGTGAAGAATCAG
+CATTTTATGTTTTGGAACACAGTTCTTTTCAGCTTTTAGGTACAGGAGGTACAGCAACTATGTCCTATAAGTTTCCTC
+CAGTGCCCCCAGAAAATTTAGAGGGCTGCAGTCAACACTTTTATGAAATGTACAATCCCTTATACGGATCTCGCTTAG
+GGGTCCCTGACACATTAGGAGGTGACCCAAAATTTAGATCTTTAACACATGAAGACCATGCAATTCAGCCCCAAAACT
+TTATGCCAGGGCCACTAGTAAACTCAGTGTCTACAAAGGAGGGAGACAGCTCTAGTACTGGAGCTGCAAAAGCCTTAA
+CAGGCCTTAGCACAGGTACCTCTCAGAACACTAGAATATCCTTACGCCCTGGGCCAGTGTCTCAGCCATATCACCACT
+GGGACACAGATAAATATGTTACAGGAATAAATGCCATTTCTCATGGTCAGACCACATATGGTAATGCTGAAGATAAAG
+AGTATCAGCAA" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 48 ,
+                    data
+                      gene {
+                        locus-tag "EOGNIMBH_00016" } ,
+                    location
+                      int {
+                        from 86 ,
+                        to 1249 ,
+                        strand plus ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_8" } } } ,
+                  {
+                    id
+                      local
+                        id 49 ,
+                    data
+                      gene {
+                        locus-tag "EOGNIMBH_00017" } ,
+                    location
+                      int {
+                        from 1492 ,
+                        to 1737 ,
+                        strand plus ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_8" } } } } } } } ,
+        seq {
+          id {
+            general {
+              db "Prokka" ,
+              tag
+                str "EOGNIMBH_00016" } } ,
+          descr {
+            title "hypothetical protein EOGNIMBH_00016 [Genus species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 387 ,
+            seq-data
+              ncbieaa "MCIKDNKIVKLLLCQNYDPLLVGQHVLKWIDKKCGKKNTLWFYGPPSTGKTNLAM
+AIAKSVPVYGMVNWNNENFPFNDVAGKSLVVWDEGIIKSTIVEAAKAILGGQPTRVDQKMRGSVAVPGVPVVITSNGD
+ITFVVSGNTTTTVHAKALKERMVKLNFTVRCSPDMGLLTEADVQQWLTWCNAQSWDHYENWAINYTFDFPGINADALH
+PDLQTTPIVTDTSISSSGGESSEELSESSFFNLITPGAWNTETPRSSTPIPGTSSGESSVGSPVSSEVVAASWEEAFY
+TPLADQFRELLVGVDYVWDGVRGLPVCCVQHINNSGGGLGLCPHCINVGAWYNGWKFREFTPDLVRCSCHVGASNPFS
+VLTCKKCAYLSGLQSFVDYE" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 50 ,
+                    data
+                      prot {
+                        name {
+                          "hypothetical protein" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 386 ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_00016" } } } } } } } ,
+        seq {
+          id {
+            general {
+              db "Prokka" ,
+              tag
+                str "EOGNIMBH_00017" } } ,
+          descr {
+            title "hypothetical protein EOGNIMBH_00017 [Genus species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 81 ,
+            seq-data
+              ncbieaa "MDSYLTTPMPYHPVTVMQNLEEKMQYYLVKTYTSLGKLAYNYPVLTMLGLAMSYK
+LGPRKVLLTVLQGFMTLGIANWLSWE" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 51 ,
+                    data
+                      prot {
+                        name {
+                          "hypothetical protein" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 80 ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_00017" } } } } } } } } ,
+      annot {
+        {
+          data
+            ftable {
+              {
+                id
+                  local
+                    id 46 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 11 } } ,
+                product
+                  whole
+                    general {
+                      db "Prokka" ,
+                      tag
+                        str "EOGNIMBH_00016" } ,
+                location
+                  int {
+                    from 86 ,
+                    to 1249 ,
+                    strand plus ,
+                    id
+                      general {
+                        db "Prokka" ,
+                        tag
+                          str "EOGNIMBH_8" } } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } } } ,
+              {
+                id
+                  local
+                    id 47 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 11 } } ,
+                product
+                  whole
+                    general {
+                      db "Prokka" ,
+                      tag
+                        str "EOGNIMBH_00017" } ,
+                location
+                  int {
+                    from 1492 ,
+                    to 1737 ,
+                    strand plus ,
+                    id
+                      general {
+                        db "Prokka" ,
+                        tag
+                          str "EOGNIMBH_8" } } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } } } } } } } ,
+    set {
+      class nuc-prot ,
+      descr {
+        source {
+          org {
+            taxname "Genus species" ,
+            orgname {
+              mod {
+                {
+                  subtype strain ,
+                  subname "strain" } } ,
+              gcode 11 } } } ,
+        comment "Annotated using prokka 1.14.6 from
+ https://github.com/tseemann/prokka" ,
+        user {
+          type
+            str "NcbiCleanup" ,
+          data {
+            {
+              label
+                str "method" ,
+              data
+                str "SeriousSeqEntryCleanup" } ,
+            {
+              label
+                str "version" ,
+              data
+                int 8 } ,
+            {
+              label
+                str "month" ,
+              data
+                int 11 } ,
+            {
+              label
+                str "day" ,
+              data
+                int 2 } ,
+            {
+              label
+                str "year" ,
+              data
+                int 2025 } } } ,
+        create-date
+          std {
+            year 2025 ,
+            month 11 ,
+            day 2 } } ,
+      seq-set {
+        seq {
+          id {
+            general {
+              db "Prokka" ,
+              tag
+                str "EOGNIMBH_9" } } ,
+          descr {
+            molinfo {
+              biomol genomic } } ,
+          inst {
+            repr raw ,
+            mol dna ,
+            length 3030 ,
+            seq-data
+              iupacna "AAAGTGCACTAAAACTAGCAATTTATAAAGCAACTAATTTAGTGCCTACTAGCAC
+ATTTTTATTGCATACAGACTTTGAGCAGGTTATGTGTATTAAAGACAATAAAATTGTTAAATTGTTACTTTGTCAAAA
+CTATGACCCCCTATTGGTGGGGCAGCATGTGTTAAAGTGGATTGATAAAAAATGTGGCAAGAAAAATACACTGTGGTT
+TTATGGGCCGCCAAGTACAGGAAAAACAAACTTGGCAATGGCCATTGCTAAAAGTGTTCCAGTATATGGCATGGTTAA
+CTGGAATAATGAAAACTTTCCATTTAATGATGTAGCAGGGAAAAGCTTGGTGGTCTGGGATGAAGGTATTATTAAGTC
+TACAATTGTAGAAGCTGCAAAAGCCATTTTAGGCGGGCAACCTACCAGGGTAGATCAAAAAATGCGTGGAAGTGTAGC
+TGTGCCTGGAGTACCTGTGGTTATAACCAGCAATGGTGACATTACTTTTGTTGTAAGCGGGAACACTACAACAACTGT
+ACATGCTAAAGCCTTAAAAGAGCGCATGGTAAAGTTAAACTTTACTGTAAGATGCAGCCCTGACATGGGGTTACTAAC
+AGAGGCTGATGTACAACAGTGGCTTACATGGTGTAATGCACAAAGCTGGGACCACTATGAAAACTGGGCAATAAACTA
+CACTTTTGATTTCCCTGGAATTAATGCAGATGCCCTCCACCCAGACCTCCAAACCACCCCAATTGTCACAGACACCAG
+TATCAGCAGCAGCGGTGGTGAAAGCTCTGAAGAACTCAGTGAAAGCAGCTTTTTTAACCTCATCACCCCAGGCGCCTG
+GAACACTGAAACCCCGCGCTCTAGTACGCCCATCCCCGGGACCAGTTCAGGAGAATCATCTGTCGGAAGCCCAGTTTC
+CTCCGAAGTTGTAACTGCATCGTGGGAAGAAGCCTTCTACACACCTTTGGCAGACCAGTTTCGTGAACTGTTAGTTGG
+GGTTGATTATGTGTGGGACGGTATAAGGGGTTTACCTGTGTGTTGTGTGCAGCATATTAACAATAGTGGGGGAGGCTT
+GGGACTTTGTCCCCATTGCATTAATGTAGGGGCTTGGTATAATGGATGGAAATTTCGAGAATTTACCCCAGATTTGGT
+GCGGTGTAGCTGCCATGTGGGAGCTTCTAATCCCTTTTCTGTGCTAACCTGCAAAAAATGTGCTTACCTGTCTGGATT
+GCAAAGCTTTGTAGATTATGAGTAAAGAAAGTGGCAAATGGTGGGAAAGTGATGATAAATTTGCTAAAGCTGTGTATC
+AGCAGTTTGTGGAATTTTATGAAAAGCTTACTGGAACAGACTTAGAGCTTATTCAAATATTAAAAGATCATTACAATA
+TTTCTTTAGATAATCCCCTAGAAAACCCATCCTCTCTGTTTGACTTAGTTGCTCGTATTAAAAATAACCTTAAAAACT
+CTCCAGACTTATATAGTCATCATTTTCAAAGTCATGGACAGTTATCTGACCACCCCCATGCCTTATCATCCAGTAACA
+GTCATGCAGAACCTAGAGGAGAAAATGCAGTATTATCTAGTGAAGACTTACACAAGCCTGGGCAAGTTAGCGTACAAC
+TACCCGGTACTAACTATGTTGGGCCTGGCAATGAGCTACAAGCTGGGCCCCCGCAAAGTGCTGTTGACAGTGCTGCAA
+GGATTCATGACTTTAGGTATAGCCAACTGGCTAAGTTGGGAATAAATCCATATACTCATTGGACTGTAGCAGATGAAG
+AGCTTTTAAAAAATATAAAGAATGAAACTGGGTTTCAAGCACAAGTAGTAAAAGACTACTTTACTTTAAAAGGTGCAG
+CTGCCCCTGTGGCCCATTTTCAAGGAAGTTTGCCGGAAGTTCCCGCTTACAACGCCTCAGAAAAATACCCAAGCATGA
+CTTCAGTTAATTCTGCAGAAGCCAGCACTGGTGCAGGAGGGGGGGGCAGTAATCCTGTTAAGAGCATGTGGAGTGAGG
+GGGCCACTTTTAGTGCCAACTCTGTAACTTGTACATTTTCTAGACAGTTTTTAATTCCTTATGACCCAGAGCACCATT
+ATAAGGTGTTTTCTCCCGCAGCAAGTAGCTGCCACAATGCCAGTGGAAAGGAGGCAAAGGTTTGCACCATTAGTCCCA
+TAATGGGATACTCAACCCCATGGAGATATTTAGATTTTAATGCTTTAAATTTGTTTTTTTCACCTTTAGAATTTCAGC
+ATTTAATTGAAAACTATGGAAGTATAGCTCCTGATGCTTTAACTGTAACCATATCAGAAATTGCTGTTAAGGATGTTA
+CAGACAAAACTGGAGGGGGAGTACAAGTTACTGACAGCACTACCGGGCGCCTATGCATGTTAGTAGACCATGAATACA
+AGTACCCATATGTGTTAGGGCAAGGTCAGGACACTTTAGCCCCAGAACTTCCTATTTGGGTATACTTTCCCCCTCAAT
+ATGCTTACTTGACAGTAGGAGATGTTAACACACAAGGAATTTCTGGAGACAGCAAAAAATTAGCAAGTGAAGAATCAG
+CATTTTATGTTTTGGAACACAGTTCTTTTCAGCTTTTAGGTACAGGAGGTACAGCAACTATGTCCTATAAGTTTCCTC
+CAGTGCCCCCAGAAAATTTAGAGGGCTGCAGTCAACACTTTTATGAAATGTACAATCCCTTATACGGATCTCGCTTAG
+GGGTCCCTGACACATTAGGAGGTGACCCAAAATTTAGATCTTTAACACATGAAGACCATGCAATTCAGCCCCAAAACT
+TTATGCCAGGGCCACTAGTAAACTCAGTGTCTACAAAGGAGGGAGACAGCTCTAGTACTGGAGCTGCAAAAGCCTTAA
+CAGGCCTTAGCACAGGTACCTCTCAGAACACTAGAATATCCTTACGCCCTGGGCCAGTGTCTCAGCCATATCACCACT
+GGGACACAGATAAATATGTCACAGGAATAAATGCCATTTCTCATGGTCAGACCACATATGGTAATGCTGAAGATAAAG
+AGTATCAGCAA" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 54 ,
+                    data
+                      gene {
+                        locus-tag "EOGNIMBH_00018" } ,
+                    location
+                      int {
+                        from 86 ,
+                        to 1249 ,
+                        strand plus ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_9" } } } ,
+                  {
+                    id
+                      local
+                        id 55 ,
+                    data
+                      gene {
+                        locus-tag "EOGNIMBH_00019" } ,
+                    location
+                      int {
+                        from 1492 ,
+                        to 1737 ,
+                        strand plus ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_9" } } } } } } } ,
+        seq {
+          id {
+            general {
+              db "Prokka" ,
+              tag
+                str "EOGNIMBH_00018" } } ,
+          descr {
+            title "hypothetical protein EOGNIMBH_00018 [Genus species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 387 ,
+            seq-data
+              ncbieaa "MCIKDNKIVKLLLCQNYDPLLVGQHVLKWIDKKCGKKNTLWFYGPPSTGKTNLAM
+AIAKSVPVYGMVNWNNENFPFNDVAGKSLVVWDEGIIKSTIVEAAKAILGGQPTRVDQKMRGSVAVPGVPVVITSNGD
+ITFVVSGNTTTTVHAKALKERMVKLNFTVRCSPDMGLLTEADVQQWLTWCNAQSWDHYENWAINYTFDFPGINADALH
+PDLQTTPIVTDTSISSSGGESSEELSESSFFNLITPGAWNTETPRSSTPIPGTSSGESSVGSPVSSEVVTASWEEAFY
+TPLADQFRELLVGVDYVWDGIRGLPVCCVQHINNSGGGLGLCPHCINVGAWYNGWKFREFTPDLVRCSCHVGASNPFS
+VLTCKKCAYLSGLQSFVDYE" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 56 ,
+                    data
+                      prot {
+                        name {
+                          "hypothetical protein" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 386 ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_00018" } } } } } } } ,
+        seq {
+          id {
+            general {
+              db "Prokka" ,
+              tag
+                str "EOGNIMBH_00019" } } ,
+          descr {
+            title "hypothetical protein EOGNIMBH_00019 [Genus species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 81 ,
+            seq-data
+              ncbieaa "MDSYLTTPMPYHPVTVMQNLEEKMQYYLVKTYTSLGKLAYNYPVLTMLGLAMSYK
+LGPRKVLLTVLQGFMTLGIANWLSWE" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 57 ,
+                    data
+                      prot {
+                        name {
+                          "hypothetical protein" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 80 ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "EOGNIMBH_00019" } } } } } } } } ,
+      annot {
+        {
+          data
+            ftable {
+              {
+                id
+                  local
+                    id 52 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 11 } } ,
+                product
+                  whole
+                    general {
+                      db "Prokka" ,
+                      tag
+                        str "EOGNIMBH_00018" } ,
+                location
+                  int {
+                    from 86 ,
+                    to 1249 ,
+                    strand plus ,
+                    id
+                      general {
+                        db "Prokka" ,
+                        tag
+                          str "EOGNIMBH_9" } } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } } } ,
+              {
+                id
+                  local
+                    id 53 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 11 } } ,
+                product
+                  whole
+                    general {
+                      db "Prokka" ,
+                      tag
+                        str "EOGNIMBH_00019" } ,
+                location
+                  int {
+                    from 1492 ,
+                    to 1737 ,
+                    strand plus ,
+                    id
+                      general {
+                        db "Prokka" ,
+                        tag
+                          str "EOGNIMBH_9" } } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } } } } } } } } }

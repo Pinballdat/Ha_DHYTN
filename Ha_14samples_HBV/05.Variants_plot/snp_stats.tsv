@@ -1,0 +1,30 @@
+Vị trí base	Số đột biến	Tỷ lệ đột biến	Base tham chiếu	Base đột biến	Loại đột biến	Acid amin đột biến	L1-145	L1-218	L1-26	L1-62	L1-82	L2-130	L2-170	L2-175	L2-24	L2-26	L2-39	L2-50	L2-53	L2-71
+513	1	1/14	C	A	synonymous	T171T	0	0	0	0	0	0	0	0	0	0	1	0	0	0
+516	1	1/14	C	T	synonymous	S172S	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+519	9	9/14	C	G	synonymous	T173T	1	1	0	0	1	1	1	1	0	0	0	1	1	1
+530	4	4/14	A	G	missense	K177R	0	0	0	1	0	0	0	0	1	1	1	0	0	0
+531	8	8/14	A	G	synonymous	K177K	1	1	0	0	1	1	0	1	0	0	0	1	1	1
+534	1	1/14	C	A	synonymous	T178T	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+540	1	1/14	G	A	synonymous	T180T	0	0	1	0	0	0	0	0	0	0	0	0	0	0
+542	7	7/14	C	T	missense	T181I	1	1	0	0	1	1	0	1	0	0	0	0	1	1
+555	1	1/14	A	C	synonymous	G185G	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+557	1	1/14	C	A	missense	T186N	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+566	1	1/14	T	A	missense	F189Y	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+573	-	-	A	T	synonymous	S191S	1	1	0	0	1	1	0	1	0	0	0	- (W)	1	1
+585	1	1/14	A	C	synonymous	T195T	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+592	8	8/14	A	T	missense	T198S	1	1	0	0	1	1	0	1	0	0	0	1	1	1
+603	9	9/14	C	T	synonymous	N201N	1	1	0	0	1	1	1	1	0	0	0	1	1	1
+609	7	7/14	C	T	synonymous	T203T	1	0	0	0	1	1	0	1	0	0	0	1	1	1
+630	1	1/14	T	C	synonymous	S210S	0	0	0	0	0	0	0	0	0	0	1	0	0	0
+638	1	1/14	T	C	missense	F213S	0	0	0	0	0	0	0	0	1	0	0	0	0	0
+644	8	8/14	A	G	missense	K215R	1	1	0	0	1	1	0	1	0	0	0	1	1	1
+647	9	9/14	A	T	missense	Y216F	1	1	0	0	1	1	1	1	0	0	0	1	1	1
+668	1	1/14	T	C	missense	V223A	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+678	9	9/14	T	C	synonymous	S226S	1	1	0	0	1	1	1	1	0	0	0	1	1	1
+695	1	1/14	T	C	missense	V232A	0	0	0	0	0	0	0	0	0	0	0	1	0	0
+699	1	1/14	A	G	synonymous	P233P	0	0	0	1	0	0	0	0	0	0	0	0	0	0
+735	8	8/14	C	T	synonymous	V245V	1	1	0	0	1	1	0	1	0	0	0	1	1	1
+764	11	11/14	T	A	missense	F255Y	1	1	0	1	1	1	1	0	1	1	0	1	1	1
+765	1	1/14	T	C	synonymous	F255F	0	0	0	0	0	0	0	0	0	0	1	0	0	0
+771	1	1/14	G	T	synonymous	G257G	0	0	0	0	0	0	0	0	1	0	0	0	0	0
+773	1	1/14	C	G	missense	P258R	0	0	0	0	0	0	0	0	0	0	0	1	0	0

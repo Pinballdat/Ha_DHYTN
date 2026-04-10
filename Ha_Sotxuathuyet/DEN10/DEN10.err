@@ -1,0 +1,65 @@
+Discrepancy Report Results
+
+Summary
+DISC_SOURCE_QUALS_ASNDISC:strain (all present, all unique)
+DISC_SOURCE_QUALS_ASNDISC:taxname (all present, all unique)
+DISC_FEATURE_COUNT:gene: 2 present
+DISC_FEATURE_COUNT:CDS: 2 present
+DISC_COUNT_NUCLEOTIDES:1 nucleotide Bioseqs are present
+OVERLAPPING_GENES:2 genes overlap another gene on the same strand.
+DISC_QUALITY_SCORES:Quality scores are missing on all sequences.
+DISC_BAD_BACTERIAL_GENE_NAME:1 bacterial genes do not start with lowercase letters
+ONCALLER_COMMENT_PRESENT:1 comment descriptors were found (all same)
+MISSING_GENOMEASSEMBLY_COMMENTS:1 bioseqs are missing GenomeAssembly structured comments
+MOLTYPE_NOT_MRNA:1 molecule types are not set as mRNA.
+TECHNIQUE_NOT_TSA:1 technique are not set as TSA
+MISSING_STRUCTURED_COMMENT:1 sequences do not include structured comments.
+MISSING_PROJECT:3 sequences do not include project.
+DISC_INCONSISTENT_MOLINFO_TECH:Molinfo Technique Report (some missing, all same)
+
+
+Detailed Report
+
+DiscRep_ALL:DISC_SOURCE_QUALS_ASNDISC::strain (all present, all unique)
+DiscRep_SUB:DISC_SOURCE_QUALS_ASNDISC::1 sources have unique values for strain
+DiscRep_ALL:DISC_SOURCE_QUALS_ASNDISC::taxname (all present, all unique)
+DiscRep_SUB:DISC_SOURCE_QUALS_ASNDISC::1 sources have unique values for taxname
+DiscRep_ALL:DISC_FEATURE_COUNT::gene: 2 present
+DiscRep_ALL:DISC_FEATURE_COUNT::CDS: 2 present
+DiscRep_ALL:DISC_COUNT_NUCLEOTIDES::1 nucleotide Bioseqs are present
+DEN10/DEN10:Prokka:LMKJACKC_1 (length 3030)
+
+DiscRep_ALL:OVERLAPPING_GENES::2 genes overlap another gene on the same strand.
+DEN10/DEN10:Gene	NS1	LMKJACKC_1:87-1250	LMKJACKC_00001
+DEN10/DEN10:Gene	vp	LMKJACKC_1:1243-2085	LMKJACKC_00002
+
+DiscRep_ALL:DISC_QUALITY_SCORES::Quality scores are missing on all sequences.
+
+DiscRep_ALL:DISC_BAD_BACTERIAL_GENE_NAME::1 bacterial genes do not start with lowercase letters
+DEN10/DEN10:Gene	NS1	LMKJACKC_1:87-1250	LMKJACKC_00001
+
+DiscRep_ALL:ONCALLER_COMMENT_PRESENT::1 comment descriptors were found (all same)
+DEN10/DEN10:Prokka:LMKJACKC_1:Annotated using prokka 1.14.6 from https://github.com/tseemann/prokka
+
+DiscRep_ALL:MISSING_GENOMEASSEMBLY_COMMENTS::1 bioseqs are missing GenomeAssembly structured comments
+DEN10/DEN10:Prokka:LMKJACKC_1 (length 3030)
+
+DiscRep_ALL:MOLTYPE_NOT_MRNA::1 molecule types are not set as mRNA.
+DEN10/DEN10:Prokka:LMKJACKC_1 (length 3030)
+
+DiscRep_ALL:TECHNIQUE_NOT_TSA::1 technique are not set as TSA
+DEN10/DEN10:Prokka:LMKJACKC_1 (length 3030)
+
+DiscRep_ALL:MISSING_STRUCTURED_COMMENT::1 sequences do not include structured comments.
+DEN10/DEN10:Prokka:LMKJACKC_1 (length 3030)
+
+DiscRep_ALL:MISSING_PROJECT::3 sequences do not include project.
+DEN10/DEN10:Prokka:LMKJACKC_1 (length 3030)
+DEN10/DEN10:Prokka:LMKJACKC_00001 (length 387)
+DEN10/DEN10:Prokka:LMKJACKC_00002 (length 280)
+
+DiscRep_ALL:DISC_INCONSISTENT_MOLINFO_TECH::Molinfo Technique Report (some missing, all same)
+DiscRep_SUB:DISC_INCONSISTENT_MOLINFO_TECH::technique (all missing)
+DiscRep_SUB:DISC_INCONSISTENT_MOLINFO_TECH::1 Molinfos are missing field technique
+DEN10/DEN10:Prokka:LMKJACKC_1 (length 3030)
+

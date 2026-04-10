@@ -1,0 +1,51 @@
+##fileformat=VCFv4.2
+##FILTER=<ID=PASS,Description="All filters passed">
+##bcftoolsVersion=1.22+htslib-1.22.1
+##bcftoolsCommand=mpileup -f DQ141628.1.fasta -o test.mpileup.sorted.bam P145.sorted.bam P218.sorted.bam P26.sorted.bam P62.sorted.bam P76.sorted.bam P77.sorted.bam P82.sorted.bam
+##reference=file://DQ141628.1.fasta
+##contig=<ID=DQ141628.1,length=846>
+##ALT=<ID=*,Description="Represents allele(s) other than observed.">
+##INFO=<ID=INDEL,Number=0,Type=Flag,Description="Indicates that the variant is an INDEL.">
+##INFO=<ID=IDV,Number=1,Type=Integer,Description="Maximum number of raw reads supporting an indel">
+##INFO=<ID=IMF,Number=1,Type=Float,Description="Maximum fraction of raw reads supporting an indel">
+##INFO=<ID=DP,Number=1,Type=Integer,Description="Raw read depth">
+##INFO=<ID=VDB,Number=1,Type=Float,Description="Variant Distance Bias for filtering splice-site artefacts in RNA-seq data (bigger is better)",Version="3">
+##INFO=<ID=RPBZ,Number=1,Type=Float,Description="Mann-Whitney U-z test of Read Position Bias (closer to 0 is better)">
+##INFO=<ID=MQBZ,Number=1,Type=Float,Description="Mann-Whitney U-z test of Mapping Quality Bias (closer to 0 is better)">
+##INFO=<ID=BQBZ,Number=1,Type=Float,Description="Mann-Whitney U-z test of Base Quality Bias (closer to 0 is better)">
+##INFO=<ID=MQSBZ,Number=1,Type=Float,Description="Mann-Whitney U-z test of Mapping Quality vs Strand Bias (closer to 0 is better)">
+##INFO=<ID=SCBZ,Number=1,Type=Float,Description="Mann-Whitney U-z test of Soft-Clip Length Bias (closer to 0 is better)">
+##INFO=<ID=SGB,Number=1,Type=Float,Description="Segregation based metric, http://samtools.github.io/bcftools/rd-SegBias.pdf">
+##INFO=<ID=MQ0F,Number=1,Type=Float,Description="Fraction of MQ0 reads (smaller is better)">
+##FORMAT=<ID=PL,Number=G,Type=Integer,Description="List of Phred-scaled genotype likelihoods">
+##FORMAT=<ID=AD,Number=R,Type=Integer,Description="Allelic depths (high-quality bases)">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+##INFO=<ID=AC,Number=A,Type=Integer,Description="Allele count in genotypes for each ALT allele, in the same order as listed">
+##INFO=<ID=AN,Number=1,Type=Integer,Description="Total number of alleles in called genotypes">
+##INFO=<ID=DP4,Number=4,Type=Integer,Description="Number of high-quality ref-forward , ref-reverse, alt-forward and alt-reverse bases">
+##INFO=<ID=MQ,Number=1,Type=Integer,Description="Average mapping quality">
+##bcftools_callVersion=1.22+htslib-1.22.1
+##bcftools_callCommand=call -mv -Ov -o test.vcf --ploidy 1 test.mpileup.sorted.bam; Date=Mon Sep  1 09:32:23 2025
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	P145.sorted.bam	P218.sorted.bam	P26.sorted.bam	P62.sorted.bam	P76.sorted.bam	P77.sorted.bam	P82.sorted.bam
+DQ141628.1	491	.	T	C	21.8665	.	DP=7;SGB=-0.600633;RPBZ=0;MQBZ=0;BQBZ=0;SCBZ=0;MQ0F=0;AC=1;AN=7;DP4=6,0,1,0;MQ=60	GT:PL:AD	0:0,60:1,0	0:0,60:1,0	1:60,0:0,1	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0
+DQ141628.1	493	.	A	C	133.546	.	DP=7;VDB=0.0221621;SGB=-1.60106;RPBZ=0;MQBZ=0;BQBZ=0;SCBZ=0;MQ0F=0;AC=3;AN=7;DP4=4,0,3,0;MQ=60	GT:PL:AD	1:60,0:0,1	1:60,0:0,1	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	1:60,0:0,1
+DQ141628.1	502	.	T	A	133.546	.	DP=7;VDB=0.0221621;SGB=-1.60106;RPBZ=0;MQBZ=0;BQBZ=0;SCBZ=0;MQ0F=0;AC=3;AN=7;DP4=4,0,3,0;MQ=60	GT:PL:AD	1:60,0:0,1	1:60,0:0,1	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	1:60,0:0,1
+DQ141628.1	510	.	C	T,G	158.112	.	DP=7;VDB=0.00671048;SGB=-1.9919;RPBZ=0.866025;MQBZ=0;BQBZ=0;SCBZ=0;MQ0F=0;AC=3,1;AN=7;DP4=3,0,4,0;MQ=60	GT:PL:AD	1:60,0,60:0,1,0	1:60,0,60:0,1,0	2:60,60,0:0,0,1	0:0,60,60:1,0,0	0:0,60,60:1,0,0	0:0,60,60:1,0,0	1:60,0,60:0,1,0
+DQ141628.1	515	.	G	A	21.8665	.	DP=7;SGB=-0.600633;RPBZ=0;MQBZ=0;BQBZ=0;SCBZ=0;MQ0F=0;AC=1;AN=7;DP4=6,0,1,0;MQ=60	GT:PL:AD	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	1:60,0:0,1	0:0,60:1,0	0:0,60:1,0
+DQ141628.1	519	.	C	G	133.546	.	DP=7;VDB=0.0221621;SGB=-1.60106;RPBZ=0;MQBZ=0;BQBZ=0;SCBZ=0;MQ0F=0;AC=3;AN=7;DP4=4,0,3,0;MQ=60	GT:PL:AD	1:60,0:0,1	1:60,0:0,1	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	1:60,0:0,1
+DQ141628.1	530	.	A	G	133.546	.	DP=7;VDB=0.0221621;SGB=-1.60106;RPBZ=-0.866025;MQBZ=0;BQBZ=0;SCBZ=0;MQ0F=0;AC=3;AN=7;DP4=4,0,3,0;MQ=60	GT:PL:AD	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	1:60,0:0,1	1:60,0:0,1	1:60,0:0,1	0:0,60:1,0
+DQ141628.1	531	.	A	G	133.546	.	DP=7;VDB=0.0221621;SGB=-1.60106;RPBZ=0;MQBZ=0;BQBZ=0;SCBZ=0;MQ0F=0;AC=3;AN=7;DP4=4,0,3,0;MQ=60	GT:PL:AD	1:60,0:0,1	1:60,0:0,1	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	1:60,0:0,1
+DQ141628.1	540	.	G	A	21.8665	.	DP=7;SGB=-0.600633;RPBZ=-0.408248;MQBZ=0;BQBZ=0;SCBZ=0;MQ0F=0;AC=1;AN=7;DP4=6,0,1,0;MQ=60	GT:PL:AD	0:0,60:1,0	0:0,60:1,0	1:60,0:0,1	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0
+DQ141628.1	542	.	C	T	133.546	.	DP=7;VDB=0.0221621;SGB=-1.60106;RPBZ=0;MQBZ=0;BQBZ=0;SCBZ=0;MQ0F=0;AC=3;AN=7;DP4=4,0,3,0;MQ=60	GT:PL:AD	1:60,0:0,1	1:60,0:0,1	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	1:60,0:0,1
+DQ141628.1	573	.	A	T	133.546	.	DP=7;VDB=0.0249187;SGB=-1.60106;RPBZ=1.1547;MQBZ=0;BQBZ=0;SCBZ=0;MQ0F=0;AC=3;AN=7;DP4=4,0,3,0;MQ=60	GT:PL:AD	1:60,0:0,1	1:60,0:0,1	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	1:60,0:0,1
+DQ141628.1	592	.	A	T	133.546	.	DP=7;VDB=0.0221621;SGB=-1.60106;RPBZ=0;MQBZ=0;BQBZ=0;SCBZ=0;MQ0F=0;AC=3;AN=7;DP4=4,0,3,0;MQ=60	GT:PL:AD	1:60,0:0,1	1:60,0:0,1	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	1:60,0:0,1
+DQ141628.1	603	.	C	T	133.546	.	DP=7;VDB=0.0249187;SGB=-1.60106;RPBZ=1.1547;MQBZ=0;BQBZ=0;SCBZ=0;MQ0F=0;AC=3;AN=7;DP4=4,0,3,0;MQ=60	GT:PL:AD	1:60,0:0,1	1:60,0:0,1	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	1:60,0:0,1
+DQ141628.1	609	.	C	T	76.1188	.	DP=7;VDB=0.02;SGB=-1.13572;RPBZ=1.58114;MQBZ=0;BQBZ=0;SCBZ=0;MQ0F=0;AC=2;AN=7;DP4=5,0,2,0;MQ=60	GT:PL:AD	1:60,0:0,1	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	1:60,0:0,1
+DQ141628.1	644	.	A	G	133.546	.	DP=7;VDB=0.0249187;SGB=-1.60106;RPBZ=1.1547;MQBZ=0;BQBZ=0;SCBZ=0;MQ0F=0;AC=3;AN=7;DP4=4,0,3,0;MQ=60	GT:PL:AD	1:60,0:0,1	1:60,0:0,1	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	1:60,0:0,1
+DQ141628.1	647	.	A	T	133.546	.	DP=7;VDB=0.0249187;SGB=-1.60106;RPBZ=1.1547;MQBZ=0;BQBZ=0;SCBZ=0;MQ0F=0;AC=3;AN=7;DP4=4,0,3,0;MQ=60	GT:PL:AD	1:60,0:0,1	1:60,0:0,1	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	1:60,0:0,1
+DQ141628.1	678	.	T	C	133.546	.	DP=7;VDB=0.0249187;SGB=-1.60106;RPBZ=1.1547;MQBZ=0;BQBZ=0;SCBZ=0;MQ0F=0;AC=3;AN=7;DP4=4,0,3,0;MQ=60	GT:PL:AD	1:60,0:0,1	1:60,0:0,1	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	1:60,0:0,1
+DQ141628.1	699	.	A	G	133.546	.	DP=7;VDB=0.0221621;SGB=-1.60106;RPBZ=-0.866025;MQBZ=0;BQBZ=0;SCBZ=0;MQ0F=0;AC=3;AN=7;DP4=4,0,3,0;MQ=60	GT:PL:AD	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	1:60,0:0,1	1:60,0:0,1	1:60,0:0,1	0:0,60:1,0
+DQ141628.1	735	.	C	T	133.546	.	DP=7;VDB=0.0249187;SGB=-1.60106;RPBZ=1.1547;MQBZ=0;BQBZ=0;SCBZ=0;MQ0F=0;AC=3;AN=7;DP4=4,0,3,0;MQ=60	GT:PL:AD	1:60,0:0,1	1:60,0:0,1	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	0:0,60:1,0	1:60,0:0,1
+DQ141628.1	764	.	T	A	321.842	.	DP=7;VDB=0.000560625;SGB=-2.52765;RPBZ=0.408248;MQBZ=0;BQBZ=0;SCBZ=0;MQ0F=0;AC=6;AN=7;DP4=1,0,6,0;MQ=60	GT:PL:AD	1:60,0:0,1	1:60,0:0,1	0:0,60:1,0	1:60,0:0,1	1:60,0:0,1	1:60,0:0,1	1:60,0:0,1
+DQ141628.1	782	.	A	G	394.311	.	DP=7;VDB=7.99768e-05;SGB=-2.6592;MQ0F=0;AC=7;AN=7;DP4=0,0,7,0;MQ=60	GT:PL:AD	1:60,0:0,1	1:60,0:0,1	1:60,0:0,1	1:60,0:0,1	1:60,0:0,1	1:60,0:0,1	1:60,0:0,1
+DQ141628.1	785	.	A	G	193.547	.	DP=7;VDB=0.0058656;SGB=-1.9919;RPBZ=-1.1547;MQBZ=0;BQBZ=0;SCBZ=0.866025;MQ0F=0;AC=4;AN=7;DP4=3,0,4,0;MQ=60	GT:PL:AD	0:0,60:1,0	0:0,60:1,0	1:60,0:0,1	1:60,0:0,1	1:60,0:0,1	1:60,0:0,1	0:0,60:1,0

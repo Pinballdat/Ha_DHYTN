@@ -1,0 +1,17 @@
+Sample	Filename	File type	Encoding	Total Sequences	Total Bases	Sequences flagged as poor quality	Sequence length	%GC	total_deduplicated_percentage	avg_sequence_length	median_sequence_length	basic_statistics	per_base_sequence_quality	per_sequence_quality_scores	per_base_sequence_content	per_sequence_gc_content	per_base_n_content	sequence_length_distribution	sequence_duplication_levels	overrepresented_sequences	adapter_content
+122_HBV-24F	122_HBV-24F.fastq	Conventional base calls	Sanger / Illumina 1.9	1.0	295 bp	0.0	295.0	50.0	100.0	295.0	295	pass	pass	pass	fail	pass	pass	pass	pass	fail	pass
+128_HBV-24F	128_HBV-24F.fastq	Conventional base calls	Sanger / Illumina 1.9	1.0	292 bp	0.0	292.0	50.0	100.0	292.0	292	pass	pass	pass	fail	pass	pass	pass	pass	fail	pass
+130_HBV-24F	130_HBV-24F.fastq	Conventional base calls	Sanger / Illumina 1.9	1.0	294 bp	0.0	294.0	50.0	100.0	294.0	294	pass	pass	pass	fail	pass	pass	pass	pass	fail	pass
+156_HBV-24F	156_HBV-24F.fastq	Conventional base calls	Sanger / Illumina 1.9	1.0	294 bp	0.0	294.0	50.0	100.0	294.0	294	pass	pass	pass	fail	pass	pass	pass	pass	fail	pass
+163_HBV-24F	163_HBV-24F.fastq	Conventional base calls	Sanger / Illumina 1.9	1.0	293 bp	0.0	293.0	49.0	100.0	293.0	293	pass	pass	pass	fail	pass	pass	pass	pass	fail	pass
+170_HBV-24F	170_HBV-24F.fastq	Conventional base calls	Sanger / Illumina 1.9	1.0	296 bp	0.0	296.0	50.0	100.0	296.0	296	pass	pass	pass	fail	pass	pass	pass	pass	fail	pass
+175_HBV-24F	175_HBV-24F.fastq	Conventional base calls	Sanger / Illumina 1.9	1.0	295 bp	0.0	295.0	49.0	100.0	295.0	295	pass	pass	pass	fail	pass	pass	pass	pass	fail	pass
+177_HBV-24F	177_HBV-24F.fastq	Conventional base calls	Sanger / Illumina 1.9	1.0	294 bp	0.0	294.0	49.0	100.0	294.0	294	pass	pass	pass	fail	pass	pass	pass	pass	fail	pass
+180_HBV-24F	180_HBV-24F.fastq	Conventional base calls	Sanger / Illumina 1.9	1.0	292 bp	0.0	292.0	49.0	100.0	292.0	292	pass	pass	pass	fail	pass	pass	pass	pass	fail	pass
+24_HBV-24F	24_HBV-24F.fastq	Conventional base calls	Sanger / Illumina 1.9	1.0	294 bp	0.0	294.0	50.0	100.0	294.0	294	pass	pass	pass	fail	pass	pass	pass	pass	fail	pass
+26_HBV-24F	26_HBV-24F.fastq	Conventional base calls	Sanger / Illumina 1.9	1.0	296 bp	0.0	296.0	51.0	100.0	296.0	296	pass	pass	pass	fail	pass	pass	pass	pass	fail	pass
+35_HBV-24F	35_HBV-24F.fastq	Conventional base calls	Sanger / Illumina 1.9	1.0	294 bp	0.0	294.0	50.0	100.0	294.0	294	pass	pass	pass	fail	pass	pass	pass	pass	fail	pass
+39_HBV-24F	39_HBV-24F.fastq	Conventional base calls	Sanger / Illumina 1.9	1.0	294 bp	0.0	294.0	51.0	100.0	294.0	294	pass	pass	pass	fail	pass	pass	pass	pass	fail	pass
+50_HBV-24F	50_HBV-24F.fastq	Conventional base calls	Sanger / Illumina 1.9	1.0	293 bp	0.0	293.0	50.0	100.0	293.0	293	pass	pass	pass	fail	pass	pass	pass	pass	fail	pass
+53_HBV-24F	53_HBV-24F.fastq	Conventional base calls	Sanger / Illumina 1.9	1.0	293 bp	0.0	293.0	49.0	100.0	293.0	293	pass	pass	pass	fail	pass	pass	pass	pass	fail	pass
+71_HBV-24F	71_HBV-24F.fastq	Conventional base calls	Sanger / Illumina 1.9	1.0	294 bp	0.0	294.0	49.0	100.0	294.0	294	pass	pass	pass	fail	pass	pass	pass	pass	fail	pass

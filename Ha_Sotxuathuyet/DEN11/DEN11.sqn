@@ -1,0 +1,302 @@
+Seq-entry ::= set {
+  class genbank ,
+  seq-set {
+    set {
+      class nuc-prot ,
+      descr {
+        source {
+          org {
+            taxname "Genus species" ,
+            orgname {
+              mod {
+                {
+                  subtype strain ,
+                  subname "strain" } } ,
+              gcode 1 } } } ,
+        comment "Annotated using prokka 1.14.6 from
+ https://github.com/tseemann/prokka" ,
+        user {
+          type
+            str "NcbiCleanup" ,
+          data {
+            {
+              label
+                str "method" ,
+              data
+                str "SeriousSeqEntryCleanup" } ,
+            {
+              label
+                str "version" ,
+              data
+                int 8 } ,
+            {
+              label
+                str "month" ,
+              data
+                int 11 } ,
+            {
+              label
+                str "day" ,
+              data
+                int 28 } ,
+            {
+              label
+                str "year" ,
+              data
+                int 2025 } } } ,
+        create-date
+          std {
+            year 2025 ,
+            month 11 ,
+            day 28 } } ,
+      seq-set {
+        seq {
+          id {
+            general {
+              db "Prokka" ,
+              tag
+                str "IMBBAACK_1" } } ,
+          descr {
+            molinfo {
+              biomol genomic } } ,
+          inst {
+            repr raw ,
+            mol dna ,
+            length 3030 ,
+            seq-data
+              iupacna "AAAGTGCACTAAAACTAGCAATTTATAAAGCAACTAATTTAGTGCCTACTAGCAC
+ATTTTTATTGCATACAGACTTTGAGCAGGTTATGTGTATTAAAGACAATAAAATTGTTAAATTGTTACTTTGTCAAAA
+CTATGACCCCCTATTGGTGGGGCAGCATGTGTTAAAGTGGATTGATAAAAAATGTGGCAAGAAAAATACACTGTGGTT
+TTATGGGCCGCCAAGTACAGGAAAAACAAACTTGGCAATGGCCATTGCTAAAAGTGTTCCAGTATATGGCATGGTTAA
+CTGGAATAATGAAAACTTTCCATTTAATGATGTAGCAGGGAAAAGCTTGGTGGTCTGGGATGAAGGTATTATTAAGTC
+TACAATTGTAGAAGCTGCAAAAGCCATTTTAGGCGGGCAACCTACCAGGGTAGATCAAAAAATGCGTGGAAGTGTAGC
+TGTGCCTGGAGTACCTGTGGTTATAACCAGCAATGGTGACATTACTTTTGTTGTAAGCGGGAACACTACAACAACTGT
+ACATGCTAAAGCCTTAAAAGAGCGCATGGTAAAGTTAAACTTTACTGTAAGATGCAGCCCTGACATGGGGTTACTAAC
+AGAGGCTGATGTACAACAGTGGCTTACATGGTGTAATGCACAAAGCTGGGACCACTATGAAAACTGGGCAATAAACTA
+CACTTTTGATTTCCCTGGAATTAATGCAGATGCCCTCCACCCAGACCTCCAAACCACCCCAATTGTCACAGACACCAG
+TATCAGCAGCAGTGGTGGTGAAAGCTCTGAAGAACTCAGTGAAAGCAGCTTTTTTAACCTCATCACCCCAGGCGCCTG
+GAACACTGAAACCCCGCGCTCTAGTACGCCCATCCCCGGGACCAGTTCAGGAGAATCATCTGTCGGAAGCCCAGTTTC
+CTCCGAAGTTGTAACTGCATCGTGGGAAGAAGCCTTCTACACACCTTTGGCAGACCAGTTTCGTGAACTGTTAGTTGG
+GGTTGATTATGTGTGGGACGGTATAAGGGGTTTACCTGTGTGTTGTGTGCAGCATATTAACAATAGTGGGGGAGGCTT
+GGGACTTTGTCCCCATTGCATTAATGTAGGGGCTTGGTATAATGGATGGAAATTTCGAGAATTTACCCCAGATTTGGT
+GCGGTGTAGCTGCCATGTGGGAGCTTCTAATCCCTTTTCTGTGCTAACCTGCAAAAAATGTGCTTACCTGTCTGGATT
+GCAAAGCTTTGTAGATTATGAGTAAAGAAAGTGGCAAATGGTGGGAAAGTGATGATAAATTTGCTAAAGCTGTGTATC
+AGCAGTTTGTGGAATTTTATGAAAAGCTTACTGGAACAGACTTAGAGCTTATTCAAATATTAAAAGATCATTACAATA
+TTTCTTTAGATAATCCCCTAGAAAACCCATCCTCTCTGTTTGACTTAGTTGCTCGTATTAAAAATAACCTTAAAAACT
+CTCCAGACTTATATAGTCATCATTTTCAAAGTCATGGACAGTTATCTGACCACCCCCATGCCTTATCATCCAGTAACA
+GTCATGCAGAACCTAGAGGAGAAAATGCAGTATTATCTAGTGAAGACTTACACAAGCCTGGGCAAGTTAGCGTACAAC
+TACCCGGTACTAACTATGTTGGGCCTGGCAATGAGCTACAAGCTGGGCCCCCGCAAAGTGCTGTTGACAGTGCTGCAA
+GGATTCATGACTTTAGGTATAGCCAACTGGCTAAGTTGGGAATAAATCCATATACTCATTGGACTGTAGCAGATGAAG
+AGCTTTTAAAAAATATAAAGAATGAAACTGGGTTTCAAGCACAAGTAGTAAAAGACTACTTTACTTTAAAAGGTGCAG
+CTGCCCCTGTGGCCCATTTTCAAGGAAGTTTGCCGGAAGTTCCCGCTTACAACGCCTCAGAAAAATACCCAAGCATGA
+CTTCAGTTAATTCTGCAGAAGCCAGCACTGGTGCAGGAGGGGGGGGCAGTAATCCTGTTAAGAGCATGTGGAGTGAGG
+GGGCCACTTTTAGTGCCAACTCTGTAACTTGTACATTTTCTAGACAGTTTTAAATTCCTTATGACCCAGAGCACCATT
+ATAAGGTGTTTTCTCCCGCAGCAAGTAGCTGCCACAATGCCAGTGGAAAGGAGGCAAAGGTTTGCACCATTAGTCCCA
+TAATGGGATACTCAACCCCATGGAGATATTTAGATTTTAATGCTTTAAATTTGTTTTTTTCACCTTTAGAATTTCAGC
+ATTTAATTGAAAACTATGGAAGTATAGCTCCTGATGCTTTAACTGTAACCATATCAGAAATTGCTGTTAAGGATGTTA
+CAGACAAAACTGGAGGGGGAGTACAAGTTACTGACAGCACTACCGGGCGCCTATGCATGTTAGTAGACCATGAATACA
+AGTACCCATATGTGTTAGGGCAAGGTCAGGACACTTTAGCCCCAGAACTTCCTATTTGGGTATACTTTCCCCCTCAAT
+ATGCTTACTTGACAGTAGGAGATGTTAACACACAAGGAATTTCTGGAGACAGCAAAAAATTAGCAAGTGAAGAATCAG
+CATTTTATGTTTTGGAACACAGTTCTTTTCAGCTTTTAGGTACAGGAGGTACAGCAACTATGTCCTATAAGTTTCCTC
+CAGTGCCCCCAGAAAATTTAGAGGGCTGCAGTCAACACTTTTATGAAATGTACAATCCCTTATACGGATCTCGCTTAG
+GGGTCCCTGACACATTAGGAGGTGACCCAAAATTTAGATCTTTAACACATGAAGACCATGCAATTCAGCCCCAAAACT
+TTATGCCAGGGCCACTAGTAAACTCAGTGTCTACAAAGGAGGGAGACAGCTCTAGTACTGGAGCTGCAAAAGCCTTAA
+CAGGCCTTAGCACAGGTACCTCTCAGAACACTAGAATATCCTTACGCCCTGGGCCAGTGTCTCAGCCATATCACCACT
+GGGACACAGATAAATATGTCACAGGAATAAATGCCATTTCTCATGGTCAGACCACATATGGTAATGCTGAAGATAAAG
+AGTATCAGCAA" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 3 ,
+                    data
+                      gene {
+                        locus "NS1" ,
+                        locus-tag "IMBBAACK_00001" } ,
+                    location
+                      int {
+                        from 86 ,
+                        to 1249 ,
+                        strand plus ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "IMBBAACK_1" } } } ,
+                  {
+                    id
+                      local
+                        id 4 ,
+                    data
+                      gene {
+                        locus "vp" ,
+                        locus-tag "IMBBAACK_00002" } ,
+                    location
+                      int {
+                        from 1242 ,
+                        to 2057 ,
+                        strand plus ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "IMBBAACK_1" } } } } } } } ,
+        seq {
+          id {
+            general {
+              db "Prokka" ,
+              tag
+                str "IMBBAACK_00001" } } ,
+          descr {
+            title "Initiator protein NS1 [Genus species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 387 ,
+            seq-data
+              ncbieaa "MCIKDNKIVKLLLCQNYDPLLVGQHVLKWIDKKCGKKNTLWFYGPPSTGKTNLAM
+AIAKSVPVYGMVNWNNENFPFNDVAGKSLVVWDEGIIKSTIVEAAKAILGGQPTRVDQKMRGSVAVPGVPVVITSNGD
+ITFVVSGNTTTTVHAKALKERMVKLNFTVRCSPDMGLLTEADVQQWLTWCNAQSWDHYENWAINYTFDFPGINADALH
+PDLQTTPIVTDTSISSSGGESSEELSESSFFNLITPGAWNTETPRSSTPIPGTSSGESSVGSPVSSEVVTASWEEAFY
+TPLADQFRELLVGVDYVWDGIRGLPVCCVQHINNSGGGLGLCPHCINVGAWYNGWKFREFTPDLVRCSCHVGASNPFS
+VLTCKKCAYLSGLQSFVDYE" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 5 ,
+                    data
+                      prot {
+                        name {
+                          "Initiator protein NS1" } ,
+                        ec {
+                          "3.1.21.-" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 386 ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "IMBBAACK_00001" } } } } } } } ,
+        seq {
+          id {
+            general {
+              db "Prokka" ,
+              tag
+                str "IMBBAACK_00002" } } ,
+          descr {
+            title "Minor capsid protein VP1 [Genus species]" ,
+            molinfo {
+              biomol peptide ,
+              tech concept-trans } } ,
+          inst {
+            repr raw ,
+            mol aa ,
+            length 271 ,
+            seq-data
+              ncbieaa "MSKESGKWWESDDKFAKAVYQQFVEFYEKLTGTDLELIQILKDHYNISLDNPLEN
+PSSLFDLVARIKNNLKNSPDLYSHHFQSHGQLSDHPHALSSSNSHAEPRGENAVLSSEDLHKPGQVSVQLPGTNYVGP
+GNELQAGPPQSAVDSAARIHDFRYSQLAKLGINPYTHWTVADEELLKNIKNETGFQAQVVKDYFTLKGAAAPVAHFQG
+SLPEVPAYNASEKYPSMTSVNSAEASTGAGGGGSNPVKSMWSEGATFSANSVTCTFSRQF" } ,
+          annot {
+            {
+              data
+                ftable {
+                  {
+                    id
+                      local
+                        id 6 ,
+                    data
+                      prot {
+                        name {
+                          "Minor capsid protein VP1" } ,
+                        ec {
+                          "3.1.1.4" } } ,
+                    location
+                      int {
+                        from 0 ,
+                        to 270 ,
+                        id
+                          general {
+                            db "Prokka" ,
+                            tag
+                              str "IMBBAACK_00002" } } } } } } } } ,
+      annot {
+        {
+          data
+            ftable {
+              {
+                id
+                  local
+                    id 1 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 1 } } ,
+                product
+                  whole
+                    general {
+                      db "Prokka" ,
+                      tag
+                        str "IMBBAACK_00001" } ,
+                location
+                  int {
+                    from 86 ,
+                    to 1249 ,
+                    strand plus ,
+                    id
+                      general {
+                        db "Prokka" ,
+                        tag
+                          str "IMBBAACK_1" } } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } ,
+                  {
+                    qual "inference" ,
+                    val "similar to AA sequence:UniProtKB:Q9PZT1" } } } ,
+              {
+                id
+                  local
+                    id 2 ,
+                data
+                  cdregion {
+                    frame one ,
+                    code {
+                      id 1 } } ,
+                product
+                  whole
+                    general {
+                      db "Prokka" ,
+                      tag
+                        str "IMBBAACK_00002" } ,
+                location
+                  int {
+                    from 1242 ,
+                    to 2057 ,
+                    strand plus ,
+                    id
+                      general {
+                        db "Prokka" ,
+                        tag
+                          str "IMBBAACK_1" } } ,
+                qual {
+                  {
+                    qual "inference" ,
+                    val "ab initio prediction:Prodigal:002006" } ,
+                  {
+                    qual "inference" ,
+                    val "similar to AA sequence:UniProtKB:Q9PZT0" } } } } } } } } }

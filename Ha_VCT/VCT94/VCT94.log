@@ -1,0 +1,110 @@
+[15:45:51] This is prokka 1.14.6
+[15:45:51] Written by Torsten Seemann <torsten.seemann@gmail.com>
+[15:45:51] Homepage is https://github.com/tseemann/prokka
+[15:45:51] Local time is Thu Nov 27 15:45:51 2025
+[15:45:51] You are datnguyen
+[15:45:51] Operating system is linux
+[15:45:51] You have BioPerl 1.7.8
+[15:45:51] System has 80 cores.
+[15:45:51] Will use maximum of 20 cores.
+[15:45:51] Annotating as >>> Viruses <<<
+[15:45:51] Generating locus_tag from 'VCT94.fas' contents.
+[15:45:51] Setting --locustag GDOJECOB from MD5 0d83ec8be08aa1edfd9ebcae32568059
+[15:45:51] Enabling options to ensure Genbank/ENA/DDJB submission compliance.
+[15:45:51] Creating new output folder: VCT94
+[15:45:51] Running: mkdir -p VCT94
+[15:45:51] Using filename prefix: VCT94.XXX
+[15:45:51] Setting HMMER_NCPU=1
+[15:45:51] Writing log to: VCT94/VCT94.log
+[15:45:51] Command: /home/datnguyen/anaconda3/envs/prokka/bin/prokka --prefix VCT94 --compliant --kingdom Viruses --cpus 20 VCT94.fas
+[15:45:51] Appending to PATH: /home/datnguyen/anaconda3/envs/prokka/bin
+[15:45:51] Looking for 'aragorn' - found /home/datnguyen/anaconda3/envs/prokka/bin/aragorn
+[15:45:51] Determined aragorn version is 001002 from 'ARAGORN v1.2.41 Dean Laslett'
+[15:45:51] Looking for 'barrnap' - found /home/datnguyen/anaconda3/envs/prokka/bin/barrnap
+[15:45:51] Determined barrnap version is 000009 from 'barrnap 0.9'
+[15:45:51] Looking for 'blastp' - found /home/datnguyen/anaconda3/envs/prokka/bin/blastp
+[15:45:52] Determined blastp version is 002015 from 'blastp: 2.15.0+'
+[15:45:52] Looking for 'cmpress' - found /home/datnguyen/anaconda3/envs/prokka/bin/cmpress
+[15:45:52] Determined cmpress version is 001001 from '# INFERNAL 1.1.5 (Sep 2023)'
+[15:45:52] Looking for 'cmscan' - found /home/datnguyen/anaconda3/envs/prokka/bin/cmscan
+[15:45:52] Determined cmscan version is 001001 from '# INFERNAL 1.1.5 (Sep 2023)'
+[15:45:52] Looking for 'egrep' - found /usr/bin/egrep
+[15:45:52] Looking for 'find' - found /usr/bin/find
+[15:45:52] Looking for 'grep' - found /usr/bin/grep
+[15:45:52] Looking for 'hmmpress' - found /home/datnguyen/anaconda3/envs/prokka/bin/hmmpress
+[15:45:52] Determined hmmpress version is 003004 from '# HMMER 3.4 (Aug 2023); http://hmmer.org/'
+[15:45:52] Looking for 'hmmscan' - found /home/datnguyen/anaconda3/envs/prokka/bin/hmmscan
+[15:45:52] Determined hmmscan version is 003004 from '# HMMER 3.4 (Aug 2023); http://hmmer.org/'
+[15:45:52] Looking for 'java' - found /home/datnguyen/anaconda3/envs/prokka/bin/java
+[15:45:52] Looking for 'makeblastdb' - found /home/datnguyen/anaconda3/envs/prokka/bin/makeblastdb
+[15:45:52] Determined makeblastdb version is 002015 from 'makeblastdb: 2.15.0+'
+[15:45:52] Looking for 'minced' - found /home/datnguyen/anaconda3/envs/prokka/bin/minced
+[15:45:52] Determined minced version is 004002 from 'minced 0.4.2'
+[15:45:52] Looking for 'parallel' - found /home/datnguyen/anaconda3/envs/prokka/bin/parallel
+[15:45:52] Determined parallel version is 20240322 from 'GNU parallel 20240322'
+[15:45:52] Looking for 'prodigal' - found /home/datnguyen/anaconda3/envs/prokka/bin/prodigal
+[15:45:52] Determined prodigal version is 002006 from 'Prodigal V2.6.3: February, 2016'
+[15:45:52] Looking for 'prokka-genbank_to_fasta_db' - found /home/datnguyen/anaconda3/envs/prokka/bin/prokka-genbank_to_fasta_db
+[15:45:52] Looking for 'sed' - found /usr/bin/sed
+[15:45:52] Looking for 'tbl2asn' - found /home/datnguyen/anaconda3/envs/prokka/bin/tbl2asn
+[15:45:52] Determined tbl2asn version is 025008 from 'tbl2asn 25.8   arguments:'
+[15:45:52] Using genetic code table 1.
+[15:45:52] Loading and checking input file: VCT94.fas
+[15:45:52] Wrote 1 contigs totalling 3030 bp.
+[15:45:52] Predicting tRNAs and tmRNAs
+[15:45:52] Running: aragorn -l -gc1  -w VCT94\/VCT94\.fna
+[15:45:52] Found 0 tRNAs
+[15:45:52] Disabling rRNA search: --kingdom=Viruses or --norrna=0
+[15:45:52] Skipping ncRNA search, enable with --rfam if desired.
+[15:45:52] Total of 0 tRNA + rRNA features
+[15:45:52] Searching for CRISPR repeats
+[15:45:52] Found 0 CRISPRs
+[15:45:52] Predicting coding sequences
+[15:45:52] Contigs total 3030 bp, so using meta mode
+[15:45:52] Running: prodigal -i VCT94\/VCT94\.fna -c -m -g 1 -p meta -f sco -q
+[15:45:52] Found 2 CDS
+[15:45:52] Connecting features back to sequences
+[15:45:52] Not using genus-specific database. Try --usegenus to enable it.
+[15:45:52] Annotating CDS, please be patient.
+[15:45:52] Will use 20 CPUs for similarity searching.
+[15:45:52] There are still 2 unannotated CDS left (started with 2)
+[15:45:52] Will use blast to search against /home/datnguyen/anaconda3/envs/prokka/db/kingdom/Viruses/sprot with 20 CPUs
+[15:45:52] Running: cat VCT94\/VCT94\.sprot\.tmp\.2489146\.faa | parallel --gnu --plain -j 20 --block 11 --recstart '>' --pipe blastp -query - -db /home/datnguyen/anaconda3/envs/prokka/db/kingdom/Viruses/sprot -evalue 1e-09 -qcov_hsp_perc 80 -num_threads 1 -num_descriptions 1 -num_alignments 1 -seg no > VCT94\/VCT94\.sprot\.tmp\.2489146\.blast 2> /dev/null
+[15:45:53] Deleting unwanted file: VCT94/VCT94.sprot.tmp.2489146.faa
+[15:45:53] Deleting unwanted file: VCT94/VCT94.sprot.tmp.2489146.blast
+[15:45:53] Labelling remaining 1 proteins as 'hypothetical protein'
+[15:45:53] Found 1 unique /gene codes.
+[15:45:53] Fixed 0 colliding /gene names.
+[15:45:53] Adding /locus_tag identifiers
+[15:45:53] Assigned 2 locus_tags to CDS and RNA features.
+[15:45:53] Writing outputs to VCT94/
+[15:45:53] Generating annotation statistics file
+[15:45:53] Generating Genbank and Sequin files
+[15:45:53] Running: tbl2asn -V b -a r10k -l paired-ends -M n -N 1 -y 'Annotated using prokka 1.14.6 from https://github.com/tseemann/prokka' -Z VCT94\/VCT94\.err -i VCT94\/VCT94\.fsa 2> /dev/null
+[15:45:53] Deleting unwanted file: VCT94/errorsummary.val
+[15:45:53] Deleting unwanted file: VCT94/VCT94.dr
+[15:45:53] Deleting unwanted file: VCT94/VCT94.fixedproducts
+[15:45:53] Deleting unwanted file: VCT94/VCT94.ecn
+[15:45:53] Deleting unwanted file: VCT94/VCT94.val
+[15:45:53] Repairing broken .GBK output that tbl2asn produces...
+[15:45:53] Running: sed 's/COORDINATES: profile/COORDINATES:profile/' < VCT94\/VCT94\.gbf > VCT94\/VCT94\.gbk
+[15:45:53] Deleting unwanted file: VCT94/VCT94.gbf
+[15:45:53] Output files:
+[15:45:53] VCT94/VCT94.ffn
+[15:45:53] VCT94/VCT94.gbk
+[15:45:53] VCT94/VCT94.gff
+[15:45:53] VCT94/VCT94.fna
+[15:45:53] VCT94/VCT94.fsa
+[15:45:53] VCT94/VCT94.err
+[15:45:53] VCT94/VCT94.tsv
+[15:45:53] VCT94/VCT94.tbl
+[15:45:53] VCT94/VCT94.txt
+[15:45:53] VCT94/VCT94.faa
+[15:45:53] VCT94/VCT94.log
+[15:45:53] VCT94/VCT94.sqn
+[15:45:53] Annotation finished successfully.
+[15:45:53] Walltime used: 0.03 minutes
+[15:45:53] If you use this result please cite the Prokka paper:
+[15:45:53] Seemann T (2014) Prokka: rapid prokaryotic genome annotation. Bioinformatics. 30(14):2068-9.
+[15:45:53] Type 'prokka --citation' for more details.
+[15:45:53] Thank you, come again.

@@ -1,0 +1,7 @@
+locus_tag	ftype	length_bp	gene	EC_number	COG	product
+NBKEOKPL_00001	gene	1164	NS1			
+NBKEOKPL_00001	CDS	1164	NS1	3.1.21.-		Initiator protein NS1
+NBKEOKPL_00002	gene	246				
+NBKEOKPL_00002	CDS	246				hypothetical protein
+NBKEOKPL_00003	gene	267				
+NBKEOKPL_00003	CDS	267				hypothetical protein

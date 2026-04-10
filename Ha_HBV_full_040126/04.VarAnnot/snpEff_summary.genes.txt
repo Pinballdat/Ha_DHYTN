@@ -1,0 +1,3 @@
+# The following table is formatted as tab separated values. 
+#GeneName	GeneId	TranscriptId	BioType	variants_impact_HIGH	variants_impact_LOW	variants_impact_MODERATE	variants_effect_frameshift_variant	variants_effect_missense_variant	variants_effect_synonymous_variant
+Gene_0_845	Gene_0_845	ABA18670.1	protein_coding	1	20	24	1	24	20

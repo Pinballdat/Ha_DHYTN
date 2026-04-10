@@ -1,0 +1,12 @@
+>Feature VKDK
+87	1250	CDS
+			EC_number	3.1.21.-
+			gene	NS1
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:Q9PZT1
+			locus_tag	HMEIPEEL_00001
+			product	Initiator protein NS1
+1493	1738	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	HMEIPEEL_00002
+			product	hypothetical protein

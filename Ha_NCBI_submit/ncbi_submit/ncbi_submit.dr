@@ -1,0 +1,73 @@
+Discrepancy Report Results
+
+Summary
+COUNT_NUCLEOTIDES: 9 nucleotide Bioseqs are present
+SOURCE_QUALS: taxname (all present, all same)
+SOURCE_QUALS: 9 sources have taxname = Hepatitis B virus
+SOURCE_QUALS: taxid (all present, all same)
+SOURCE_QUALS: 9 sources have taxid = 10407
+FEATURE_COUNT: CDS: 19 present
+FEATURE_COUNT: gene: 19 present
+ALL_SEQS_SHORTER_THAN_20kb: No sequences longer than 20,000 nt found
+FEATURE_LIST: Feature List
+
+Detailed Report
+
+COUNT_NUCLEOTIDES: 9 nucleotide Bioseqs are present
+BDNT_annot.sqn:Prokka:EOGNIMBH_1 (length 3030)
+BDNT_annot.sqn:Prokka:EOGNIMBH_2 (length 3030)
+BDNT_annot.sqn:Prokka:EOGNIMBH_3 (length 3030)
+BDNT_annot.sqn:Prokka:EOGNIMBH_4 (length 3030)
+BDNT_annot.sqn:Prokka:EOGNIMBH_5 (length 3030)
+BDNT_annot.sqn:Prokka:EOGNIMBH_6 (length 3029)
+BDNT_annot.sqn:Prokka:EOGNIMBH_7 (length 3030)
+BDNT_annot.sqn:Prokka:EOGNIMBH_8 (length 3030)
+BDNT_annot.sqn:Prokka:EOGNIMBH_9 (length 3030)
+SOURCE_QUALS: taxname (all present, all same)
+SOURCE_QUALS: 9 sources have taxname = Hepatitis B virus
+SOURCE_QUALS: taxid (all present, all same)
+SOURCE_QUALS: 9 sources have taxid = 10407
+FEATURE_COUNT: CDS: 19 present
+FEATURE_COUNT: gene: 19 present
+ALL_SEQS_SHORTER_THAN_20kb: No sequences longer than 20,000 nt found
+FEATURE_LIST: Feature List
+FEATURE_LIST: 19 CDS features
+BDNT_annot.sqn:CDS	hypothetical protein	gnl|Prokka|EOGNIMBH_1:87-1250	EOGNIMBH_00001
+BDNT_annot.sqn:CDS	hypothetical protein	gnl|Prokka|EOGNIMBH_1:1493-1738	EOGNIMBH_00002
+BDNT_annot.sqn:CDS	hypothetical protein	gnl|Prokka|EOGNIMBH_2:87-1250	EOGNIMBH_00003
+BDNT_annot.sqn:CDS	hypothetical protein	gnl|Prokka|EOGNIMBH_2:1493-1738	EOGNIMBH_00004
+BDNT_annot.sqn:CDS	hypothetical protein	gnl|Prokka|EOGNIMBH_3:87-1250	EOGNIMBH_00005
+BDNT_annot.sqn:CDS	hypothetical protein	gnl|Prokka|EOGNIMBH_3:1493-1738	EOGNIMBH_00006
+BDNT_annot.sqn:CDS	hypothetical protein	gnl|Prokka|EOGNIMBH_4:87-1250	EOGNIMBH_00007
+BDNT_annot.sqn:CDS	hypothetical protein	gnl|Prokka|EOGNIMBH_4:1243-1488	EOGNIMBH_00008
+BDNT_annot.sqn:CDS	hypothetical protein	gnl|Prokka|EOGNIMBH_4:1493-1738	EOGNIMBH_00009
+BDNT_annot.sqn:CDS	hypothetical protein	gnl|Prokka|EOGNIMBH_5:87-1250	EOGNIMBH_00010
+BDNT_annot.sqn:CDS	hypothetical protein	gnl|Prokka|EOGNIMBH_5:1493-1738	EOGNIMBH_00011
+BDNT_annot.sqn:CDS	hypothetical protein	gnl|Prokka|EOGNIMBH_6:87-1250	EOGNIMBH_00012
+BDNT_annot.sqn:CDS	hypothetical protein	gnl|Prokka|EOGNIMBH_6:1243-2058	EOGNIMBH_00013
+BDNT_annot.sqn:CDS	hypothetical protein	gnl|Prokka|EOGNIMBH_7:42-1250	EOGNIMBH_00014
+BDNT_annot.sqn:CDS	hypothetical protein	gnl|Prokka|EOGNIMBH_7:1493-1738	EOGNIMBH_00015
+BDNT_annot.sqn:CDS	hypothetical protein	gnl|Prokka|EOGNIMBH_8:87-1250	EOGNIMBH_00016
+BDNT_annot.sqn:CDS	hypothetical protein	gnl|Prokka|EOGNIMBH_8:1493-1738	EOGNIMBH_00017
+BDNT_annot.sqn:CDS	hypothetical protein	gnl|Prokka|EOGNIMBH_9:87-1250	EOGNIMBH_00018
+BDNT_annot.sqn:CDS	hypothetical protein	gnl|Prokka|EOGNIMBH_9:1493-1738	EOGNIMBH_00019
+FEATURE_LIST: 19 Gene features
+BDNT_annot.sqn:Gene	EOGNIMBH_00001	gnl|Prokka|EOGNIMBH_1:87-1250	EOGNIMBH_00001
+BDNT_annot.sqn:Gene	EOGNIMBH_00002	gnl|Prokka|EOGNIMBH_1:1493-1738	EOGNIMBH_00002
+BDNT_annot.sqn:Gene	EOGNIMBH_00003	gnl|Prokka|EOGNIMBH_2:87-1250	EOGNIMBH_00003
+BDNT_annot.sqn:Gene	EOGNIMBH_00004	gnl|Prokka|EOGNIMBH_2:1493-1738	EOGNIMBH_00004
+BDNT_annot.sqn:Gene	EOGNIMBH_00005	gnl|Prokka|EOGNIMBH_3:87-1250	EOGNIMBH_00005
+BDNT_annot.sqn:Gene	EOGNIMBH_00006	gnl|Prokka|EOGNIMBH_3:1493-1738	EOGNIMBH_00006
+BDNT_annot.sqn:Gene	EOGNIMBH_00007	gnl|Prokka|EOGNIMBH_4:87-1250	EOGNIMBH_00007
+BDNT_annot.sqn:Gene	EOGNIMBH_00008	gnl|Prokka|EOGNIMBH_4:1243-1488	EOGNIMBH_00008
+BDNT_annot.sqn:Gene	EOGNIMBH_00009	gnl|Prokka|EOGNIMBH_4:1493-1738	EOGNIMBH_00009
+BDNT_annot.sqn:Gene	EOGNIMBH_00010	gnl|Prokka|EOGNIMBH_5:87-1250	EOGNIMBH_00010
+BDNT_annot.sqn:Gene	EOGNIMBH_00011	gnl|Prokka|EOGNIMBH_5:1493-1738	EOGNIMBH_00011
+BDNT_annot.sqn:Gene	EOGNIMBH_00012	gnl|Prokka|EOGNIMBH_6:87-1250	EOGNIMBH_00012
+BDNT_annot.sqn:Gene	EOGNIMBH_00013	gnl|Prokka|EOGNIMBH_6:1243-2058	EOGNIMBH_00013
+BDNT_annot.sqn:Gene	EOGNIMBH_00014	gnl|Prokka|EOGNIMBH_7:42-1250	EOGNIMBH_00014
+BDNT_annot.sqn:Gene	EOGNIMBH_00015	gnl|Prokka|EOGNIMBH_7:1493-1738	EOGNIMBH_00015
+BDNT_annot.sqn:Gene	EOGNIMBH_00016	gnl|Prokka|EOGNIMBH_8:87-1250	EOGNIMBH_00016
+BDNT_annot.sqn:Gene	EOGNIMBH_00017	gnl|Prokka|EOGNIMBH_8:1493-1738	EOGNIMBH_00017
+BDNT_annot.sqn:Gene	EOGNIMBH_00018	gnl|Prokka|EOGNIMBH_9:87-1250	EOGNIMBH_00018
+BDNT_annot.sqn:Gene	EOGNIMBH_00019	gnl|Prokka|EOGNIMBH_9:1493-1738	EOGNIMBH_00019

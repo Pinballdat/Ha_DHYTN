@@ -1,0 +1,23 @@
+>Feature gnl|Prokka|IMBBAACK_1
+87	1250	gene
+			gene	NS1
+			locus_tag	IMBBAACK_00001
+87	1250	CDS
+			EC_number	3.1.21.-
+			gene	NS1
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:Q9PZT1
+			locus_tag	IMBBAACK_00001
+			product	Initiator protein NS1
+			protein_id	gnl|Prokka|IMBBAACK_00001
+1243	2058	gene
+			gene	vp
+			locus_tag	IMBBAACK_00002
+1243	2058	CDS
+			EC_number	3.1.1.4
+			gene	vp
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:Q9PZT0
+			locus_tag	IMBBAACK_00002
+			product	Minor capsid protein VP1
+			protein_id	gnl|Prokka|IMBBAACK_00002

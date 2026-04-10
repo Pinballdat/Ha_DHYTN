@@ -1,0 +1,110 @@
+[19:14:59] This is prokka 1.14.6
+[19:14:59] Written by Torsten Seemann <torsten.seemann@gmail.com>
+[19:14:59] Homepage is https://github.com/tseemann/prokka
+[19:14:59] Local time is Fri Nov 28 19:14:59 2025
+[19:14:59] You are datnguyen
+[19:14:59] Operating system is linux
+[19:14:59] You have BioPerl 1.7.8
+[19:14:59] System has 80 cores.
+[19:14:59] Will use maximum of 20 cores.
+[19:14:59] Annotating as >>> Viruses <<<
+[19:14:59] Generating locus_tag from 'DEN97.fas' contents.
+[19:14:59] Setting --locustag OCLIBJIP from MD5 8c52b329a47a09501316b4bb5ae9abc2
+[19:14:59] Enabling options to ensure Genbank/ENA/DDJB submission compliance.
+[19:14:59] Creating new output folder: DEN97
+[19:14:59] Running: mkdir -p DEN97
+[19:14:59] Using filename prefix: DEN97.XXX
+[19:14:59] Setting HMMER_NCPU=1
+[19:14:59] Writing log to: DEN97/DEN97.log
+[19:14:59] Command: /home/datnguyen/anaconda3/envs/prokka/bin/prokka --prefix DEN97 --compliant --kingdom Viruses --cpus 20 DEN97.fas
+[19:14:59] Appending to PATH: /home/datnguyen/anaconda3/envs/prokka/bin
+[19:14:59] Looking for 'aragorn' - found /home/datnguyen/anaconda3/envs/prokka/bin/aragorn
+[19:14:59] Determined aragorn version is 001002 from 'ARAGORN v1.2.41 Dean Laslett'
+[19:14:59] Looking for 'barrnap' - found /home/datnguyen/anaconda3/envs/prokka/bin/barrnap
+[19:14:59] Determined barrnap version is 000009 from 'barrnap 0.9'
+[19:14:59] Looking for 'blastp' - found /home/datnguyen/anaconda3/envs/prokka/bin/blastp
+[19:14:59] Determined blastp version is 002015 from 'blastp: 2.15.0+'
+[19:14:59] Looking for 'cmpress' - found /home/datnguyen/anaconda3/envs/prokka/bin/cmpress
+[19:14:59] Determined cmpress version is 001001 from '# INFERNAL 1.1.5 (Sep 2023)'
+[19:14:59] Looking for 'cmscan' - found /home/datnguyen/anaconda3/envs/prokka/bin/cmscan
+[19:14:59] Determined cmscan version is 001001 from '# INFERNAL 1.1.5 (Sep 2023)'
+[19:14:59] Looking for 'egrep' - found /usr/bin/egrep
+[19:14:59] Looking for 'find' - found /usr/bin/find
+[19:14:59] Looking for 'grep' - found /usr/bin/grep
+[19:14:59] Looking for 'hmmpress' - found /home/datnguyen/anaconda3/envs/prokka/bin/hmmpress
+[19:14:59] Determined hmmpress version is 003004 from '# HMMER 3.4 (Aug 2023); http://hmmer.org/'
+[19:14:59] Looking for 'hmmscan' - found /home/datnguyen/anaconda3/envs/prokka/bin/hmmscan
+[19:14:59] Determined hmmscan version is 003004 from '# HMMER 3.4 (Aug 2023); http://hmmer.org/'
+[19:14:59] Looking for 'java' - found /home/datnguyen/anaconda3/envs/prokka/bin/java
+[19:14:59] Looking for 'makeblastdb' - found /home/datnguyen/anaconda3/envs/prokka/bin/makeblastdb
+[19:14:59] Determined makeblastdb version is 002015 from 'makeblastdb: 2.15.0+'
+[19:14:59] Looking for 'minced' - found /home/datnguyen/anaconda3/envs/prokka/bin/minced
+[19:14:59] Determined minced version is 004002 from 'minced 0.4.2'
+[19:14:59] Looking for 'parallel' - found /home/datnguyen/anaconda3/envs/prokka/bin/parallel
+[19:14:59] Determined parallel version is 20240322 from 'GNU parallel 20240322'
+[19:14:59] Looking for 'prodigal' - found /home/datnguyen/anaconda3/envs/prokka/bin/prodigal
+[19:14:59] Determined prodigal version is 002006 from 'Prodigal V2.6.3: February, 2016'
+[19:14:59] Looking for 'prokka-genbank_to_fasta_db' - found /home/datnguyen/anaconda3/envs/prokka/bin/prokka-genbank_to_fasta_db
+[19:14:59] Looking for 'sed' - found /usr/bin/sed
+[19:14:59] Looking for 'tbl2asn' - found /home/datnguyen/anaconda3/envs/prokka/bin/tbl2asn
+[19:14:59] Determined tbl2asn version is 025008 from 'tbl2asn 25.8   arguments:'
+[19:14:59] Using genetic code table 1.
+[19:14:59] Loading and checking input file: DEN97.fas
+[19:14:59] Wrote 1 contigs totalling 3008 bp.
+[19:14:59] Predicting tRNAs and tmRNAs
+[19:14:59] Running: aragorn -l -gc1  -w DEN97\/DEN97\.fna
+[19:14:59] Found 0 tRNAs
+[19:14:59] Disabling rRNA search: --kingdom=Viruses or --norrna=0
+[19:14:59] Skipping ncRNA search, enable with --rfam if desired.
+[19:14:59] Total of 0 tRNA + rRNA features
+[19:14:59] Searching for CRISPR repeats
+[19:15:00] Found 0 CRISPRs
+[19:15:00] Predicting coding sequences
+[19:15:00] Contigs total 3008 bp, so using meta mode
+[19:15:00] Running: prodigal -i DEN97\/DEN97\.fna -c -m -g 1 -p meta -f sco -q
+[19:15:00] Found 2 CDS
+[19:15:00] Connecting features back to sequences
+[19:15:00] Not using genus-specific database. Try --usegenus to enable it.
+[19:15:00] Annotating CDS, please be patient.
+[19:15:00] Will use 20 CPUs for similarity searching.
+[19:15:00] There are still 2 unannotated CDS left (started with 2)
+[19:15:00] Will use blast to search against /home/datnguyen/anaconda3/envs/prokka/db/kingdom/Viruses/sprot with 20 CPUs
+[19:15:00] Running: cat DEN97\/DEN97\.sprot\.tmp\.2550747\.faa | parallel --gnu --plain -j 20 --block 11 --recstart '>' --pipe blastp -query - -db /home/datnguyen/anaconda3/envs/prokka/db/kingdom/Viruses/sprot -evalue 1e-09 -qcov_hsp_perc 80 -num_threads 1 -num_descriptions 1 -num_alignments 1 -seg no > DEN97\/DEN97\.sprot\.tmp\.2550747\.blast 2> /dev/null
+[19:15:00] Deleting unwanted file: DEN97/DEN97.sprot.tmp.2550747.faa
+[19:15:00] Deleting unwanted file: DEN97/DEN97.sprot.tmp.2550747.blast
+[19:15:00] Labelling remaining 1 proteins as 'hypothetical protein'
+[19:15:00] Found 1 unique /gene codes.
+[19:15:00] Fixed 0 colliding /gene names.
+[19:15:00] Adding /locus_tag identifiers
+[19:15:00] Assigned 2 locus_tags to CDS and RNA features.
+[19:15:00] Writing outputs to DEN97/
+[19:15:00] Generating annotation statistics file
+[19:15:00] Generating Genbank and Sequin files
+[19:15:00] Running: tbl2asn -V b -a r10k -l paired-ends -M n -N 1 -y 'Annotated using prokka 1.14.6 from https://github.com/tseemann/prokka' -Z DEN97\/DEN97\.err -i DEN97\/DEN97\.fsa 2> /dev/null
+[19:15:00] Deleting unwanted file: DEN97/errorsummary.val
+[19:15:00] Deleting unwanted file: DEN97/DEN97.dr
+[19:15:00] Deleting unwanted file: DEN97/DEN97.fixedproducts
+[19:15:00] Deleting unwanted file: DEN97/DEN97.ecn
+[19:15:00] Deleting unwanted file: DEN97/DEN97.val
+[19:15:00] Repairing broken .GBK output that tbl2asn produces...
+[19:15:00] Running: sed 's/COORDINATES: profile/COORDINATES:profile/' < DEN97\/DEN97\.gbf > DEN97\/DEN97\.gbk
+[19:15:00] Deleting unwanted file: DEN97/DEN97.gbf
+[19:15:00] Output files:
+[19:15:00] DEN97/DEN97.tbl
+[19:15:00] DEN97/DEN97.txt
+[19:15:00] DEN97/DEN97.fsa
+[19:15:00] DEN97/DEN97.err
+[19:15:00] DEN97/DEN97.sqn
+[19:15:00] DEN97/DEN97.gff
+[19:15:00] DEN97/DEN97.fna
+[19:15:00] DEN97/DEN97.tsv
+[19:15:00] DEN97/DEN97.gbk
+[19:15:00] DEN97/DEN97.ffn
+[19:15:00] DEN97/DEN97.log
+[19:15:00] DEN97/DEN97.faa
+[19:15:00] Annotation finished successfully.
+[19:15:00] Walltime used: 0.02 minutes
+[19:15:00] If you use this result please cite the Prokka paper:
+[19:15:00] Seemann T (2014) Prokka: rapid prokaryotic genome annotation. Bioinformatics. 30(14):2068-9.
+[19:15:00] Type 'prokka --citation' for more details.
+[19:15:00] Share and enjoy!

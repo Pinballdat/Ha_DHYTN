@@ -1,0 +1,26 @@
+>Feature gnl|Prokka|NBKEOKPL_1
+87	1250	gene
+			gene	NS1
+			locus_tag	NBKEOKPL_00001
+87	1250	CDS
+			EC_number	3.1.21.-
+			gene	NS1
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:Q9PZT1
+			locus_tag	NBKEOKPL_00001
+			product	Initiator protein NS1
+			protein_id	gnl|Prokka|NBKEOKPL_00001
+1493	1738	gene
+			locus_tag	NBKEOKPL_00002
+1493	1738	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	NBKEOKPL_00002
+			product	hypothetical protein
+			protein_id	gnl|Prokka|NBKEOKPL_00002
+2162	1896	gene
+			locus_tag	NBKEOKPL_00003
+2162	1896	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	NBKEOKPL_00003
+			product	hypothetical protein
+			protein_id	gnl|Prokka|NBKEOKPL_00003

@@ -1,0 +1,7 @@
+# The following table is formatted as tab separated values. 
+#GeneName	GeneId	TranscriptId	BioType	variants_impact_HIGH	variants_impact_LOW	variants_impact_MODERATE	variants_impact_MODIFIER	variants_effect_frameshift_variant	variants_effect_missense_variant	variants_effect_non_coding_transcript_variant	variants_effect_synonymous_variant
+P	HBVgp1	HBVgp1	protein_coding	1	18	21	0	1	21	0	18
+P	HBVgp1	HBVgp1.2	protein_coding	1	18	21	0	1	21	0	18
+P	HBVgp1	pgRNA		0	0	0	40	0	0	40	0
+S	HBVgp2	HBVgp2	protein_coding	1	18	21	0	1	21	0	18
+S	HBVgp2	HBVgp2.2	protein_coding	1	18	21	0	1	21	0	18

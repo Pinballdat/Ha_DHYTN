@@ -1,0 +1,5 @@
+locus_tag	ftype	length_bp	gene	EC_number	COG	product
+KFKMEKNE_00001	gene	1164	NS1			
+KFKMEKNE_00001	CDS	1164	NS1	3.1.21.-		Initiator protein NS1
+KFKMEKNE_00002	gene	246				
+KFKMEKNE_00002	CDS	246				hypothetical protein
